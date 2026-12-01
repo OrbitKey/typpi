@@ -87,7 +87,7 @@ export default function PurposeStep() {
             title={p.id === "daily" ? t("onbDailyLife") : t("onbAtWork")}
             description={p.id === "daily" ? t("onbDailyLifeDesc") : t("onbAtWorkDesc")}
             selected={purpose === p.id}
-            disabled={p.id === "daily"}
+            disabled={p.id === "work"}
             soonLabel={t("pathComingSoon")}
             media={<PurposeMedia id={p.id} />}
           />

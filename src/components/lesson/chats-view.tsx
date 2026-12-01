@@ -1,6 +1,7 @@
 "use client";
 
-import { Bell, UserRound } from "lucide-react";
+// import { Bell } from "lucide-react";
+import { UserRound } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -61,9 +62,11 @@ export function ChatsView() {
             {t("chats")}
           </h1>
           <div className="flex items-center gap-3">
+            {/*
             <span className="flex size-9 items-center justify-center text-text-primary" aria-hidden>
               <Bell className="size-5" strokeWidth={1.75} />
             </span>
+            */}
             <Link
               href="/settings"
               aria-label={t("profile")}

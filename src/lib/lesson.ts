@@ -133,11 +133,37 @@ export function toKana(romaji: string) {
   return gojuon[romaji.toLowerCase()];
 }
 
-/** Hiragana shown on the vowel keys of the on-screen keyboard. */
-export const vowelKana: Record<string, string> = {
+/** Hiragana printed under each on-screen key.
+ *  A vowel is the kana that key types. A consonant shows its あ-row
+ *  (K → か), and N is ん. The remaining keys use the kana they stand
+ *  for when typing romaji: C ち, F ふ, J じ, V ゔ, L ぁ, X っ, Q くぁ, - ー.
+ */
+export const keyKana: Record<string, string> = {
   A: "あ",
-  I: "い",
-  U: "う",
+  B: "ば",
+  C: "ち",
+  D: "だ",
   E: "え",
+  F: "ふ",
+  G: "が",
+  H: "は",
+  I: "い",
+  J: "じ",
+  K: "か",
+  L: "ぁ",
+  M: "ま",
+  N: "ん",
   O: "お",
+  P: "ぱ",
+  Q: "くぁ",
+  R: "ら",
+  S: "さ",
+  T: "た",
+  U: "う",
+  V: "ゔ",
+  W: "わ",
+  X: "っ",
+  Y: "や",
+  Z: "ざ",
+  "-": "ー",
 };

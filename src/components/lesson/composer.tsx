@@ -3,7 +3,7 @@
 import { ArrowUp, Check, Delete, Lightbulb, Send, Star, Target, X } from "lucide-react";
 
 import type { KanjiOption } from "@/lib/lesson";
-import { vowelKana } from "@/lib/lesson";
+import { keyKana } from "@/lib/lesson";
 import { cn } from "@/lib/utils";
 
 /* ------------------------------------------------------------------------ */
@@ -358,12 +358,12 @@ export function Keyboard({
 }
 
 function Key({ label, state, onPress }: { label: string; state?: KeyState; onPress: () => void }) {
-  const kana = vowelKana[label];
+  const kana = keyKana[label];
   return (
     <button
       type="button"
       tabIndex={-1}
-      aria-label={label}
+      aria-label={kana ? `${label} ${kana}` : label}
       onClick={onPress}
       className={cn(
         "relative flex h-9 min-w-0 flex-1 flex-col items-center justify-center rounded-[10px] border font-display text-[13px] leading-4 transition-[box-shadow,background-color] duration-150 md:size-10 md:flex-none md:rounded-[12px] md:text-sm md:leading-5",
@@ -378,7 +378,7 @@ function Key({ label, state, onPress }: { label: string; state?: KeyState; onPre
         <span
           lang="ja"
           className={cn(
-            "-mt-1 font-jp text-[8px] leading-[9px]",
+            "-mt-1 font-jp text-[8px] leading-[9px] whitespace-nowrap",
             state === "next" ? "text-action-accent" : state === "error" ? "text-error" : "text-text-secondary"
           )}
         >

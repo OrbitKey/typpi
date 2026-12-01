@@ -43,21 +43,28 @@ export function OptionCard({
   description,
   media,
   selected,
+  disabled = false,
+  soonLabel,
 }: {
   value: string;
   title: string;
   description: string;
   media: React.ReactNode;
   selected: boolean;
+  disabled?: boolean;
+  soonLabel?: string;
 }) {
   return (
     <RadioGroupPrimitive.Item
       value={value}
+      disabled={disabled}
       className={cn(
         "flex w-full items-center justify-between rounded-2xl border-2 p-[18px] text-left drop-shadow-[0px_1px_1px_rgba(0,0,0,0.05)] transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
+        disabled && "cursor-default opacity-60",
         selected
           ? "border-ink-strong bg-card-selected"
-          : "border-line-panel bg-white hover:bg-surface-page"
+          : "border-line-panel bg-white hover:bg-surface-page",
+        disabled && "hover:bg-white"
       )}
     >
       <span className="flex min-w-0 flex-1 items-center gap-4">
@@ -68,7 +75,9 @@ export function OptionCard({
         </span>
       </span>
       <span className="pl-3">
-        {selected ? (
+        {disabled ? (
+          <span className="font-display text-xs font-semibold whitespace-nowrap text-text-secondary">{soonLabel}</span>
+        ) : selected ? (
           <span className="flex size-6 items-center justify-center rounded-full bg-brand-primary text-white">
             <Check className="size-[13px]" strokeWidth={3} aria-hidden />
           </span>

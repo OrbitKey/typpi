@@ -1,6 +1,7 @@
 "use client";
 
-import { Bell, ChevronLeft, ChevronRight, CreditCard, Globe, Languages, Lightbulb, User, UserRound } from "lucide-react";
+// import { Bell } from "lucide-react";
+import { ChevronLeft, ChevronRight, CreditCard, Globe, Languages, Lightbulb, User, UserRound } from "lucide-react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -199,9 +200,11 @@ export function MobileSettingsHome() {
       <header className="flex items-center justify-between">
         <h1 className="font-display text-[22px] leading-7 font-bold text-text-primary">{t("profile")}</h1>
         <div className="flex items-center gap-3">
+          {/*
           <span className="flex size-9 items-center justify-center text-text-primary" aria-hidden>
             <Bell className="size-5" strokeWidth={1.75} />
           </span>
+          */}
           <Link
             href="/settings/account"
             aria-label={t("profile")}

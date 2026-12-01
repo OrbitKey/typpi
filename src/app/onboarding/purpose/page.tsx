@@ -1,8 +1,10 @@
 "use client";
 
-import { Bell, Plane } from "lucide-react";
-import { useState } from "react";
+// import { Bell, Plane } from "lucide-react";
+// import { useState } from "react";
 import { useRouter } from "next/navigation";
+
+// import { createClient } from "@/lib/supabase/client";
 
 import { Avatar } from "@/components/chat/avatar";
 import { GuideBubble, GuideMessageGroup, UserBubble } from "@/components/chat/bubbles";
@@ -13,33 +15,32 @@ import { useOnboarding } from "@/components/onboarding/onboarding-context";
 import { ChatStack, OnboardingShell } from "@/components/onboarding/onboarding-shell";
 import { characters } from "@/lib/characters";
 import { languages, purposes, type PurposeId } from "@/lib/onboarding";
-import { createClient } from "@/lib/supabase/client";
 
 /** D-ONB-02 · Purpose */
 export default function PurposeStep() {
   const router = useRouter();
-  const { language, purpose, setPurpose, travelNotify, setTravelNotify } = useOnboarding();
-  const [notifyError, setNotifyError] = useState("");
+  const { language, purpose, setPurpose /* , travelNotify, setTravelNotify */ } = useOnboarding();
+  // const [notifyError, setNotifyError] = useState("");
   const { t } = useLocale();
   const hana = characters.hana;
   const languageName = languages.find((l) => l.code === language)?.native ?? "English";
 
-  const notify = async () => {
-    if (travelNotify) return;
-    setNotifyError("");
-    const supabase = createClient();
-    const {
-      data: { user },
-    } = await supabase.auth.getUser();
-    if (user) {
-      const { error } = await supabase.from("profiles").update({ travel_notify: true }).eq("id", user.id);
-      if (error) {
-        setNotifyError(t("onbNotifyError"));
-        return;
-      }
-    }
-    setTravelNotify(true);
-  };
+  // const notify = async () => {
+  //   if (travelNotify) return;
+  //   setNotifyError("");
+  //   const supabase = createClient();
+  //   const {
+  //     data: { user },
+  //   } = await supabase.auth.getUser();
+  //   if (user) {
+  //     const { error } = await supabase.from("profiles").update({ travel_notify: true }).eq("id", user.id);
+  //     if (error) {
+  //       setNotifyError(t("onbNotifyError"));
+  //       return;
+  //     }
+  //   }
+  //   setTravelNotify(true);
+  // };
 
   return (
     <OnboardingShell
@@ -86,11 +87,14 @@ export default function PurposeStep() {
             title={p.id === "daily" ? t("onbDailyLife") : t("onbAtWork")}
             description={p.id === "daily" ? t("onbDailyLifeDesc") : t("onbAtWorkDesc")}
             selected={purpose === p.id}
+            disabled={p.id === "work"}
+            soonLabel={t("pathComingSoon")}
             media={<PurposeMedia id={p.id} />}
           />
         ))}
       </ChoiceGroup>
 
+      {/*
       <p className="flex flex-col gap-1 py-3 pb-6 text-sm leading-[18px] text-muted-ink md:items-center md:py-2">
         <span className="flex items-center justify-between gap-3 md:justify-center">
           <span className="flex items-center gap-2">
@@ -119,6 +123,7 @@ export default function PurposeStep() {
           </span>
         ) : null}
       </p>
+      */}
     </OnboardingShell>
   );
 }

@@ -29,11 +29,11 @@ type OnboardingContextValue = OnboardingState & {
 
 const STORAGE_KEY = "typpi.onboarding";
 
-/* Daily life is the default purpose. Travel notify is only a saved flag. */
+/* Work is the only purpose that can be chosen. Daily life is coming soon. */
 const defaults: OnboardingState = {
   language: "en",
   detectedLanguage: "en",
-  purpose: "daily",
+  purpose: "work",
   level: "never",
   travelNotify: false,
 };
@@ -59,6 +59,7 @@ export function OnboardingProvider({ children }: { children: React.ReactNode }) 
       ...s,
       language: detected,
       ...saved,
+      purpose: "work",
       detectedLanguage: detected,
     }));
     setReady(true);

@@ -16,6 +16,7 @@ import {
   TaskCard,
   type KeyState,
 } from "@/components/lesson/composer";
+import { LanguageNotice } from "@/components/language/language-notice";
 import { LessonHeader } from "@/components/lesson/lesson-header";
 import {
   CharacterMessage,
@@ -182,7 +183,7 @@ export function LessonChat({ lesson }: { lesson: Lesson }) {
   useEffect(() => {
     const handler = (e: KeyboardEvent) => {
       const target = e.target as HTMLElement;
-      if (target.closest("input, textarea, [contenteditable]")) return;
+      if (target.closest("input, textarea, [contenteditable], [role=\"dialog\"]")) return;
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       if (e.key === "Tab" && phase !== "sent") {
         e.preventDefault();
@@ -267,6 +268,7 @@ export function LessonChat({ lesson }: { lesson: Lesson }) {
           translations={translations}
           onToggleTranslations={() => setTranslations((v) => !v)}
         />
+        <LanguageNotice />
 
         {/* Message stream */}
         <div ref={streamRef} className="flex-1 overflow-y-auto overscroll-contain px-4 py-4 md:px-8 md:py-6">

@@ -1,0 +1,896 @@
+{
+  "section": {
+    "number": 1,
+    "title": "Friends"
+  },
+  "lesson": {
+    "number": 2,
+    "title": "Running late"
+  },
+  "description": "Tell your friend you will be a little late.",
+  "taskGoal": "Say sorry, tell Ren you'll be about 10 minutes late, and say you're almost there.",
+  "newWords": [
+    {
+      "text": "ごめんね",
+      "meaning": "sorry"
+    },
+    {
+      "text": "ちょっと",
+      "meaning": "a little"
+    },
+    {
+      "text": "遅れる",
+      "reading": "おくれる",
+      "meaning": "to be late"
+    },
+    {
+      "text": "10分",
+      "reading": "じゅっぷん",
+      "meaning": "10 minutes"
+    },
+    {
+      "text": "着く",
+      "reading": "つく",
+      "meaning": "to arrive"
+    }
+  ],
+  "reviewWords": "駅 · うん · いいね · ありがとう",
+  "hanaTip": "Typing tip: small っ doubles the next letter – ちょっと = cho-tto, 10分 = ju-ppu-nn. And ごめんね needs nn before ね: go-me-nn-ne.",
+  "cultureTip": "Being late matters in Japan, even with friends. Send a message before the meeting time and say how many minutes you'll be late.",
+  "saveToPhrases": [
+    1,
+    2,
+    3,
+    7
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "character": {
+        "text": "今どこ？もう駅に着いたよ！",
+        "segments": [
+          {
+            "text": "今",
+            "ruby": "いま"
+          },
+          {
+            "text": "どこ？もう"
+          },
+          {
+            "text": "駅",
+            "ruby": "えき"
+          },
+          {
+            "text": "に"
+          },
+          {
+            "text": "着",
+            "ruby": "つ"
+          },
+          {
+            "text": "いたよ！"
+          }
+        ],
+        "romaji": "Ima doko? Mō eki ni tsuita yo!",
+        "translation": "Where are you? I'm already at the station!"
+      },
+      "guidance": "Say sorry, casually.",
+      "reply": {
+        "text": "ごめんね！",
+        "segments": [
+          {
+            "text": "ごめんね！"
+          }
+        ],
+        "kana": "ごめんね！",
+        "romaji": "Gomen ne!",
+        "keys": "gomennne!",
+        "syllables": [
+          {
+            "kana": "ご",
+            "romaji": "go"
+          },
+          {
+            "kana": "め",
+            "romaji": "me"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "ね",
+            "romaji": "ne"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Sorry!"
+      },
+      "alsoAccept": [
+        "ごめん！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "gomenne! → ごめんえ！ (ん before ね needs nn)"
+      ],
+      "tag": "NEW",
+      "react": null
+    },
+    {
+      "id": 2,
+      "character": {
+        "text": "どうしたの？",
+        "segments": [
+          {
+            "text": "どうしたの？"
+          }
+        ],
+        "romaji": "Dō shita no?",
+        "translation": "What happened?"
+      },
+      "guidance": "Say you'll be a little late.",
+      "reply": {
+        "text": "ちょっと遅れる！",
+        "segments": [
+          {
+            "text": "ちょっと"
+          },
+          {
+            "text": "遅",
+            "ruby": "おく"
+          },
+          {
+            "text": "れる！"
+          }
+        ],
+        "kana": "ちょっとおくれる！",
+        "romaji": "Chotto okureru!",
+        "keys": "chottookureru!",
+        "syllables": [
+          {
+            "kana": "ちょ",
+            "romaji": "cho"
+          },
+          {
+            "kana": "っ",
+            "romaji": "t"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "お",
+            "romaji": "o"
+          },
+          {
+            "kana": "く",
+            "romaji": "ku"
+          },
+          {
+            "kana": "れ",
+            "romaji": "re"
+          },
+          {
+            "kana": "る",
+            "romaji": "ru"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "I'll be a little late!"
+      },
+      "alsoAccept": [
+        "ごめん、ちょっと遅れる！"
+      ],
+      "choice": {
+        "kana": "おくれる",
+        "options": [
+          {
+            "text": "遅れる",
+            "meaning": "to be late",
+            "correct": true
+          },
+          {
+            "text": "送れる",
+            "meaning": "can send",
+            "why": "送 is \"send\", not \"late\"",
+            "correct": false
+          },
+          {
+            "text": "後れる",
+            "meaning": "to fall behind",
+            "why": "used for progress, not for time",
+            "correct": false
+          }
+        ]
+      },
+      "commonMistakes": [
+        "chotookureru! → ちょとおくれる！ (small っ is missing – double the t)"
+      ],
+      "tag": "NEW",
+      "react": {
+        "text": "そっか！",
+        "romaji": "Sokka!",
+        "translation": "I see!"
+      }
+    },
+    {
+      "id": 3,
+      "character": {
+        "text": "何分くらい？",
+        "segments": [
+          {
+            "text": "何分",
+            "ruby": "なんぷん"
+          },
+          {
+            "text": "くらい？"
+          }
+        ],
+        "romaji": "Nanpun kurai?",
+        "translation": "About how many minutes?"
+      },
+      "guidance": "Say about 10 minutes.",
+      "reply": {
+        "text": "10分くらい！",
+        "segments": [
+          {
+            "text": "10分",
+            "ruby": "じゅっぷん"
+          },
+          {
+            "text": "くらい！"
+          }
+        ],
+        "kana": "じゅっぷんくらい！",
+        "romaji": "Juppun kurai!",
+        "keys": "juppunnkurai!",
+        "syllables": [
+          {
+            "kana": "じゅ",
+            "romaji": "ju"
+          },
+          {
+            "kana": "っ",
+            "romaji": "p"
+          },
+          {
+            "kana": "ぷ",
+            "romaji": "pu"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "く",
+            "romaji": "ku"
+          },
+          {
+            "kana": "ら",
+            "romaji": "ra"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "About 10 minutes!"
+      },
+      "alsoAccept": [
+        "10分！",
+        "10分くらい！(10分 read as じっぷん)"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "juupunnkurai! → じゅうぷんくらい！ (じゅうぷん is wrong – 10分 has a small っ)"
+      ],
+      "tag": "NEW",
+      "react": null
+    },
+    {
+      "id": 4,
+      "character": {
+        "text": "電車？",
+        "segments": [
+          {
+            "text": "電車",
+            "ruby": "でんしゃ"
+          },
+          {
+            "text": "？"
+          }
+        ],
+        "romaji": "Densha?",
+        "translation": "Is it the train?"
+      },
+      "guidance": "Say yeah, it's running late.",
+      "reply": {
+        "text": "うん、遅れてる。",
+        "segments": [
+          {
+            "text": "うん、"
+          },
+          {
+            "text": "遅",
+            "ruby": "おく"
+          },
+          {
+            "text": "れてる。"
+          }
+        ],
+        "kana": "うん、おくれてる。",
+        "romaji": "Un, okureteru.",
+        "keys": "unn,okureteru.",
+        "syllables": [
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "お",
+            "romaji": "o"
+          },
+          {
+            "kana": "く",
+            "romaji": "ku"
+          },
+          {
+            "kana": "れ",
+            "romaji": "re"
+          },
+          {
+            "kana": "て",
+            "romaji": "te"
+          },
+          {
+            "kana": "る",
+            "romaji": "ru"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "translation": "Yeah, it's late."
+      },
+      "alsoAccept": [
+        "うん、電車が遅れてる。"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "unokureteru. → うのくれてる。 (without the comma, n joins the next お)"
+      ],
+      "tag": "REVIEW",
+      "tagNote": "遅れる",
+      "react": null
+    },
+    {
+      "id": 5,
+      "character": {
+        "text": "大丈夫！カフェで待ってるね☕",
+        "segments": [
+          {
+            "text": "大丈夫",
+            "ruby": "だいじょうぶ"
+          },
+          {
+            "text": "！カフェで"
+          },
+          {
+            "text": "待",
+            "ruby": "ま"
+          },
+          {
+            "text": "ってるね☕"
+          }
+        ],
+        "romaji": "Daijōbu! Kafe de matteru ne.",
+        "translation": "No problem! I'll wait at the café."
+      },
+      "guidance": "Say thanks.",
+      "reply": {
+        "text": "ありがとう！",
+        "segments": [
+          {
+            "text": "ありがとう！"
+          }
+        ],
+        "kana": "ありがとう！",
+        "romaji": "Arigatō!",
+        "keys": "arigatou!",
+        "syllables": [
+          {
+            "kana": "あ",
+            "romaji": "a"
+          },
+          {
+            "kana": "り",
+            "romaji": "ri"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Thanks!"
+      },
+      "alsoAccept": [
+        "ありがとう、ごめんね！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "arigato! → ありがと！ (the long う is missing)"
+      ],
+      "tag": "REVIEW",
+      "react": null
+    },
+    {
+      "id": 6,
+      "character": {
+        "text": "何か飲む？",
+        "segments": [
+          {
+            "text": "何",
+            "ruby": "なに"
+          },
+          {
+            "text": "か"
+          },
+          {
+            "text": "飲",
+            "ruby": "の"
+          },
+          {
+            "text": "む？"
+          }
+        ],
+        "romaji": "Nanika nomu?",
+        "translation": "Want something to drink?"
+      },
+      "guidance": "Say coffee would be great.",
+      "reply": {
+        "text": "コーヒーがいい！",
+        "segments": [
+          {
+            "text": "コーヒーがいい！"
+          }
+        ],
+        "kana": "コーヒーがいい！",
+        "romaji": "Kōhī ga ii!",
+        "keys": "ko-hi-gaii!",
+        "syllables": [
+          {
+            "kana": "コ",
+            "romaji": "ko"
+          },
+          {
+            "kana": "ー",
+            "romaji": "-"
+          },
+          {
+            "kana": "ヒ",
+            "romaji": "hi"
+          },
+          {
+            "kana": "ー",
+            "romaji": "-"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Coffee would be great!"
+      },
+      "alsoAccept": [
+        "コーヒー！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "ko-higaii! → こーひがいい！ (the last ー is missing – コーヒー has two)"
+      ],
+      "tag": "REVIEW",
+      "tagNote": "いい",
+      "react": {
+        "text": "OK！",
+        "romaji": "Ōkē!",
+        "translation": "OK!"
+      }
+    },
+    {
+      "id": 7,
+      "character": {
+        "text": "あと何分？",
+        "segments": [
+          {
+            "text": "あと"
+          },
+          {
+            "text": "何分",
+            "ruby": "なんぷん"
+          },
+          {
+            "text": "？"
+          }
+        ],
+        "romaji": "Ato nanpun?",
+        "translation": "How many more minutes?"
+      },
+      "guidance": "Say you'll arrive soon.",
+      "reply": {
+        "text": "もうすぐ着く！",
+        "segments": [
+          {
+            "text": "もうすぐ"
+          },
+          {
+            "text": "着",
+            "ruby": "つ"
+          },
+          {
+            "text": "く！"
+          }
+        ],
+        "kana": "もうすぐつく！",
+        "romaji": "Mō sugu tsuku!",
+        "keys": "mousugutsuku!",
+        "syllables": [
+          {
+            "kana": "も",
+            "romaji": "mo"
+          },
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "す",
+            "romaji": "su"
+          },
+          {
+            "kana": "ぐ",
+            "romaji": "gu"
+          },
+          {
+            "kana": "つ",
+            "romaji": "tsu"
+          },
+          {
+            "kana": "く",
+            "romaji": "ku"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "I'll be there soon!"
+      },
+      "alsoAccept": [
+        "もうすぐ！"
+      ],
+      "choice": {
+        "kana": "つく",
+        "options": [
+          {
+            "text": "着く",
+            "meaning": "to arrive",
+            "correct": true
+          },
+          {
+            "text": "付く",
+            "meaning": "to be attached",
+            "why": "付 is for things that stick to something",
+            "correct": false
+          },
+          {
+            "text": "突く",
+            "meaning": "to poke",
+            "why": "突 is \"poke\", not arriving",
+            "correct": false
+          }
+        ]
+      },
+      "commonMistakes": [
+        "mosugutsuku! → もすぐつく！ (the long う in もう is missing)"
+      ],
+      "tag": "NEW",
+      "react": null
+    },
+    {
+      "id": 8,
+      "character": {
+        "text": "あ、見えた！👋",
+        "segments": [
+          {
+            "text": "あ、"
+          },
+          {
+            "text": "見",
+            "ruby": "み"
+          },
+          {
+            "text": "えた！👋"
+          }
+        ],
+        "romaji": "A, mieta!",
+        "translation": "Oh, I can see you!"
+      },
+      "guidance": "Say sorry again.",
+      "reply": {
+        "text": "ごめんね！",
+        "segments": [
+          {
+            "text": "ごめんね！"
+          }
+        ],
+        "kana": "ごめんね！",
+        "romaji": "Gomen ne!",
+        "keys": "gomennne!",
+        "syllables": [
+          {
+            "kana": "ご",
+            "romaji": "go"
+          },
+          {
+            "kana": "め",
+            "romaji": "me"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "ね",
+            "romaji": "ne"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Sorry!"
+      },
+      "alsoAccept": [
+        "ごめん！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "gomenne! → ごめんえ！ (ん before ね needs nn)"
+      ],
+      "tag": "REVIEW",
+      "tagNote": "ごめんね",
+      "react": {
+        "text": "ぜんぜん大丈夫だよ😊",
+        "romaji": "Zenzen daijōbu da yo.",
+        "translation": "It's totally fine."
+      }
+    },
+    {
+      "id": 9,
+      "character": {
+        "text": "コーヒー、買っといたよ。",
+        "segments": [
+          {
+            "text": "コーヒー、"
+          },
+          {
+            "text": "買",
+            "ruby": "か"
+          },
+          {
+            "text": "っといたよ。"
+          }
+        ],
+        "romaji": "Kōhī, kattoita yo.",
+        "translation": "I bought you a coffee."
+      },
+      "guidance": "Say thanks.",
+      "reply": {
+        "text": "ありがとう！",
+        "segments": [
+          {
+            "text": "ありがとう！"
+          }
+        ],
+        "kana": "ありがとう！",
+        "romaji": "Arigatō!",
+        "keys": "arigatou!",
+        "syllables": [
+          {
+            "kana": "あ",
+            "romaji": "a"
+          },
+          {
+            "kana": "り",
+            "romaji": "ri"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Thanks!"
+      },
+      "alsoAccept": [
+        "やった、ありがとう！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "arigato! → ありがと！ (the long う is missing)"
+      ],
+      "tag": "REVIEW",
+      "react": null
+    },
+    {
+      "id": 10,
+      "character": {
+        "text": "じゃあ、行こう！",
+        "segments": [
+          {
+            "text": "じゃあ、"
+          },
+          {
+            "text": "行",
+            "ruby": "い"
+          },
+          {
+            "text": "こう！"
+          }
+        ],
+        "romaji": "Jā, ikō!",
+        "translation": "OK, let's go!"
+      },
+      "guidance": "Say \"sounds good!\"",
+      "reply": {
+        "text": "いいね！",
+        "segments": [
+          {
+            "text": "いいね！"
+          }
+        ],
+        "kana": "いいね！",
+        "romaji": "Ii ne!",
+        "keys": "iine!",
+        "syllables": [
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "ね",
+            "romaji": "ne"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Sounds good!"
+      },
+      "alsoAccept": [
+        "うん！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "ine! → いね！ (いい has two i's)"
+      ],
+      "tag": "REVIEW",
+      "react": {
+        "text": "😄"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "type": "Meaning → kanji",
+      "question": "Which one means \"to be late\"?",
+      "correct": "遅れる (おくれる)",
+      "wrong": [
+        {
+          "text": "送れる (おくれる)",
+          "why": "means \"can send\""
+        },
+        {
+          "text": "後れる (おくれる)",
+          "why": "means \"to fall behind\""
+        }
+      ],
+      "explanation": "遅 is the kanji for \"late\".",
+      "fromLesson": 2
+    },
+    {
+      "type": "Typing keys",
+      "question": "Which keys type ごめんね?",
+      "correct": "gomennne",
+      "wrong": [
+        {
+          "text": "gomenne",
+          "why": "gives ごめんえ – nn makes ん, then e makes え"
+        },
+        {
+          "text": "gomene",
+          "why": "gives ごめね – the ん is missing"
+        }
+      ],
+      "explanation": "ん before ね: type nn, then ne.",
+      "fromLesson": 2
+    },
+    {
+      "type": "Kanji → reading",
+      "question": "10分 is read…?",
+      "correct": "じゅっぷん",
+      "wrong": [
+        {
+          "text": "じゅうぷん",
+          "why": "10分 has a small っ, not a long う"
+        },
+        {
+          "text": "じゅうふん",
+          "why": "after じゅっ, 分 becomes ぷん"
+        }
+      ],
+      "explanation": "10分 = じゅっぷん (じっぷん is also OK).",
+      "fromLesson": 2
+    }
+  ]
+}

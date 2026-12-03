@@ -8,7 +8,7 @@ import { AppRail } from "@/components/app/app-rail";
 import { Avatar } from "@/components/chat/avatar";
 import { useLocale } from "@/components/i18n/locale-provider";
 import { RubyText } from "@/components/lesson/messages";
-import { normalise } from "@/lib/onboarding";
+import { normalise } from "@/lib/languages";
 import { phraseGroups } from "@/lib/phrases";
 import { loadProfile } from "@/lib/profile";
 import { loadLessonProgress } from "@/lib/progress";

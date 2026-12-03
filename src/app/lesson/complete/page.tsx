@@ -50,7 +50,7 @@ const questions: { question: string; options: Option[] }[] = [
 
 const XP_PER_ANSWER = 5;
 
-/** D-END-01 (quick check) → D-END-02 (after quiz) → D-PAY-01 (paywall) */
+/** D-END-01 (quick check) → D-END-02 (after quiz) → sign up (guests) or D-PAY-01 (paywall, signed-in free plan) */
 export default function LessonCompletePage() {
   const router = useRouter();
   const { t } = useLocale();
@@ -64,6 +64,8 @@ export default function LessonCompletePage() {
   const [saveError, setSaveError] = useState("");
   const [paywall, setPaywall] = useState(false);
   const [plan, setPlan] = useState<PlanId | null>(null);
+  /** null = still checking. Signed-out learners are asked to save progress (sign up), not shown the paywall. */
+  const [signedIn, setSignedIn] = useState<boolean | null>(null);
   const [translations, setTranslations] = useState(true);
 
   const current = questions[q];
@@ -92,6 +94,16 @@ export default function LessonCompletePage() {
 
   useEffect(() => {
     let cancelled = false;
+    loadProfile().then((result) => {
+      if (!cancelled) setSignedIn(!!result);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  useEffect(() => {
+    let cancelled = false;
     loadSavedPhraseIds().then((ids) => {
       if (!cancelled && ids.includes(cultureTipPhraseId)) setSaved(true);
     });
@@ -108,6 +120,11 @@ export default function LessonCompletePage() {
   };
 
   const toggleSavedPhrase = async () => {
+    // Saved phrases live in the account – guests sign up first.
+    if (signedIn === false) {
+      router.push("/signup");
+      return;
+    }
     const next = !saved;
     setSaved(next);
     setSaveError("");
@@ -167,7 +184,30 @@ export default function LessonCompletePage() {
     </>
   );
 
-  const finishActions = (
+  const finishActions =
+    signedIn === false ? (
+      /* First lesson as a guest: save progress first. The paywall comes when a free learner opens a paid lesson. */
+      <>
+        <div className="flex flex-col items-center gap-1 text-center">
+          <p className="font-display text-[15px] leading-6 font-bold text-text-primary">{t("saveProgressTitle")}</p>
+          <p className="max-w-[420px] text-sm leading-[21px] text-text-secondary">{t("saveProgressDesc")}</p>
+        </div>
+        <button
+          type="button"
+          onClick={() => router.push("/signup")}
+          className="flex h-12 w-full items-center justify-center gap-1.5 rounded-[12px] bg-brand-primary font-display text-sm font-semibold text-white outline-none hover:bg-brand-primary/90 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+        >
+          {t("saveProgressCta")}
+          <ArrowRight className="size-4" aria-hidden />
+        </button>
+        <Link
+          href="/"
+          className="rounded-sm py-1 text-center font-display text-sm font-medium text-text-secondary outline-none hover:underline focus-visible:ring-2 focus-visible:ring-ring"
+        >
+          {t("notNow")}
+        </Link>
+      </>
+    ) : (
     <>
       <button
         type="button"
@@ -185,7 +225,7 @@ export default function LessonCompletePage() {
         Back to pathway
       </Link>
     </>
-  );
+    );
 
   return (
     <div className="flex min-h-dvh bg-surface-page md:min-h-screen md:bg-white">

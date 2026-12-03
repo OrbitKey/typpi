@@ -1,0 +1,331 @@
+{
+  "section": {
+    "number": 1,
+    "title": "Friends"
+  },
+  "quiz": [
+    {
+      "type": "Meaning → kanji",
+      "question": "Which one means \"station\"?",
+      "correct": "駅 (えき)",
+      "wrong": [
+        {
+          "text": "液 (えき)",
+          "why": "means \"liquid\""
+        },
+        {
+          "text": "益 (えき)",
+          "why": "means \"benefit\""
+        }
+      ],
+      "explanation": "駅 is the kanji for station.",
+      "fromLesson": 1
+    },
+    {
+      "type": "Kana → meaning",
+      "question": "What does 「ひま？」 mean?",
+      "correct": "Are you free?",
+      "wrong": [
+        {
+          "text": "Are you busy?",
+          "why": "that's いそがしい？"
+        },
+        {
+          "text": "Are you OK?",
+          "why": "that's 大丈夫？"
+        }
+      ],
+      "explanation": "ひま = free, not busy.",
+      "fromLesson": 1
+    },
+    {
+      "type": "Typing keys",
+      "question": "Which keys type うん、いいね！?",
+      "correct": "unn,iine!",
+      "wrong": [
+        {
+          "text": "uniine!",
+          "why": "gives うにいね！ – n joins the next い"
+        },
+        {
+          "text": "unn,ine!",
+          "why": "gives うん、いね！ – いい has two i's"
+        }
+      ],
+      "explanation": "nn for ん, and type every kana you see.",
+      "fromLesson": 1
+    },
+    {
+      "type": "Meaning → kanji",
+      "question": "Which one means \"to be late\"?",
+      "correct": "遅れる",
+      "wrong": [
+        {
+          "text": "送れる",
+          "why": "means \"can send\""
+        },
+        {
+          "text": "後れる",
+          "why": "means \"to fall behind\""
+        }
+      ],
+      "explanation": "遅 = late.",
+      "fromLesson": 2
+    },
+    {
+      "type": "Typing keys",
+      "question": "Which keys type ごめんね?",
+      "correct": "gomennne",
+      "wrong": [
+        {
+          "text": "gomenne",
+          "why": "gives ごめんえ"
+        },
+        {
+          "text": "gomene",
+          "why": "gives ごめね – the ん is missing"
+        }
+      ],
+      "explanation": "ん before ね: nn, then ne.",
+      "fromLesson": 2
+    },
+    {
+      "type": "Kanji → reading",
+      "question": "10分 is read…?",
+      "correct": "じゅっぷん",
+      "wrong": [
+        {
+          "text": "じゅうぷん",
+          "why": "10分 has a small っ"
+        },
+        {
+          "text": "じゅうふん",
+          "why": "after じゅっ, 分 becomes ぷん"
+        }
+      ],
+      "explanation": "10分 = じゅっぷん (じっぷん is also OK).",
+      "fromLesson": 2
+    },
+    {
+      "type": "Katakana choice",
+      "question": "Which one is \"ramen\"?",
+      "correct": "ラーメン",
+      "wrong": [
+        {
+          "text": "ラメン",
+          "why": "the ー is missing"
+        },
+        {
+          "text": "ラーメソ",
+          "why": "ソ instead of ン"
+        }
+      ],
+      "explanation": "ラーメン = ra-ー-me-n.",
+      "fromLesson": 3
+    },
+    {
+      "type": "Kanji → meaning",
+      "question": "What does 一緒に mean?",
+      "correct": "together",
+      "wrong": [
+        {
+          "text": "alone",
+          "why": "that's ひとりで"
+        },
+        {
+          "text": "again",
+          "why": "that's また"
+        }
+      ],
+      "explanation": "一緒にランチ行かない？ = Want to get lunch together?",
+      "fromLesson": 3
+    },
+    {
+      "type": "Meaning → kanji",
+      "question": "Which one means \"next week\"?",
+      "correct": "来週",
+      "wrong": [
+        {
+          "text": "来襲",
+          "why": "means \"attack\""
+        },
+        {
+          "text": "来周",
+          "why": "not a word"
+        }
+      ],
+      "explanation": "来 = coming, 週 = week.",
+      "fromLesson": 4
+    },
+    {
+      "type": "Fill the gap",
+      "question": "ごめん、土曜日は＿＿＿なんだ。",
+      "correct": "だめ",
+      "wrong": [
+        {
+          "text": "大丈夫",
+          "why": "means it's OK – the opposite"
+        },
+        {
+          "text": "ひま",
+          "why": "means you're free – the opposite"
+        }
+      ],
+      "explanation": "だめなんだ = it doesn't work for me.",
+      "fromLesson": 4
+    },
+    {
+      "type": "Meaning → kanji",
+      "question": "Which one means \"job, work\"?",
+      "correct": "仕事",
+      "wrong": [
+        {
+          "text": "私事",
+          "why": "means \"private matters\""
+        },
+        {
+          "text": "指事",
+          "why": "not a word"
+        }
+      ],
+      "explanation": "仕事が決まった！ = I got a job!",
+      "fromLesson": 5
+    },
+    {
+      "type": "Kanji → meaning",
+      "question": "What does 来月 mean?",
+      "correct": "next month",
+      "wrong": [
+        {
+          "text": "next week",
+          "why": "that's 来週"
+        },
+        {
+          "text": "tomorrow",
+          "why": "that's 明日"
+        }
+      ],
+      "explanation": "来月から = from next month.",
+      "fromLesson": 5
+    }
+  ],
+  "typedMessage": {
+    "prompt": "Ren invites you to lunch on Saturday, but you can't go. Say sorry, say you have plans, and suggest next week.",
+    "answer": "ごめん、用事があるんだ。来週はどう？",
+    "segments": [
+      {
+        "text": "ごめん、"
+      },
+      {
+        "text": "用事",
+        "ruby": "ようじ"
+      },
+      {
+        "text": "があるんだ。"
+      },
+      {
+        "text": "来週",
+        "ruby": "らいしゅう"
+      },
+      {
+        "text": "はどう？"
+      }
+    ],
+    "kana": "ごめん、ようじがあるんだ。らいしゅうはどう？",
+    "romaji": "Gomen, yōji ga aru n da. Raishū wa dō?",
+    "keys": "gomenn,youjigaarunnda.raishuuhadou?",
+    "syllables": [
+      {
+        "kana": "ご",
+        "romaji": "go"
+      },
+      {
+        "kana": "め",
+        "romaji": "me"
+      },
+      {
+        "kana": "ん",
+        "romaji": "nn"
+      },
+      {
+        "kana": "、",
+        "romaji": ","
+      },
+      {
+        "kana": "よ",
+        "romaji": "yo"
+      },
+      {
+        "kana": "う",
+        "romaji": "u"
+      },
+      {
+        "kana": "じ",
+        "romaji": "ji"
+      },
+      {
+        "kana": "が",
+        "romaji": "ga"
+      },
+      {
+        "kana": "あ",
+        "romaji": "a"
+      },
+      {
+        "kana": "る",
+        "romaji": "ru"
+      },
+      {
+        "kana": "ん",
+        "romaji": "nn"
+      },
+      {
+        "kana": "だ",
+        "romaji": "da"
+      },
+      {
+        "kana": "。",
+        "romaji": "."
+      },
+      {
+        "kana": "ら",
+        "romaji": "ra"
+      },
+      {
+        "kana": "い",
+        "romaji": "i"
+      },
+      {
+        "kana": "しゅ",
+        "romaji": "shu"
+      },
+      {
+        "kana": "う",
+        "romaji": "u"
+      },
+      {
+        "kana": "は",
+        "romaji": "ha"
+      },
+      {
+        "kana": "ど",
+        "romaji": "do"
+      },
+      {
+        "kana": "う",
+        "romaji": "u"
+      },
+      {
+        "kana": "？",
+        "romaji": "?"
+      }
+    ],
+    "translation": "Sorry, I have plans. How about next week?",
+    "alsoAccept": [
+      "ごめんね、用事があるんだ。来週はどう？",
+      "ごめん、土曜日はだめなんだ。来週はどう？",
+      "ごめん、用事がある。来週は？"
+    ],
+    "check": "the reply must (1) say sorry, (2) give a reason or say Saturday doesn't work, (3) suggest next week."
+  }
+}

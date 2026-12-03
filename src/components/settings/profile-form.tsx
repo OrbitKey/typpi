@@ -121,7 +121,7 @@ export function ProfileForm({ back = false }: { back?: boolean }) {
     }
     const supabase = createClient();
     await supabase.auth.signOut();
-    router.push("/onboarding/language");
+    router.push("/");
     router.refresh();
   };
 

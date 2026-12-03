@@ -2,9 +2,10 @@ import { Check, ChevronLeft } from "lucide-react";
 import Link from "next/link";
 
 import { Avatar } from "@/components/chat/avatar";
+import { LanguageButton } from "@/components/language/language-button";
 import { cn } from "@/lib/utils";
 
-/** Chat header: partner, 6-step progress, XP badge, translation toggle. */
+/** Chat header: partner, 6-step progress, XP badge, guide language, translation toggle. */
 export function LessonHeader({
   name,
   subtitle,
@@ -54,6 +55,7 @@ export function LessonHeader({
             <p className="truncate text-[13px] leading-4 text-text-secondary">{role}</p>
           </div>
           <XpBadge xp={xp} />
+          <LanguageButton compact />
         </div>
         <Progress
           step={step}
@@ -93,6 +95,7 @@ export function LessonHeader({
         />
 
         <div className="flex items-center gap-3">
+          <LanguageButton />
           <XpBadge xp={xp} />
           <button
             type="button"

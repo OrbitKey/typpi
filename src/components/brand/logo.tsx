@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils";
 /**
  * Brand logo (Figma component "Logo", node 82:38).
  * Dot goes AFTER the wordmark. Sizes: Small 18 (rails), Medium 28 (sign-up),
- * Large 44 (onboarding header). Do not redraw.
+ * Large 44 (landing header). Do not redraw.
  */
 const sizes = {
   small: { text: "text-[18px] leading-[18px] tracking-[-0.18px]", dot: "size-[6px]", gap: "gap-[3px]" },

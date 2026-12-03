@@ -1,0 +1,1139 @@
+{
+  "section": {
+    "number": 3,
+    "title": "Work"
+  },
+  "lesson": {
+    "number": 1,
+    "title": "Running late"
+  },
+  "description": "Tell your manager you will be late.",
+  "taskGoal": "Tell Tanaka-san you will be 10 minutes late, and say what time you will arrive.",
+  "newWords": [
+    {
+      "text": "10分",
+      "reading": "じゅっぷん",
+      "meaning": "10 minutes"
+    },
+    {
+      "text": "遅れます",
+      "reading": "おくれます",
+      "meaning": "to be late"
+    },
+    {
+      "text": "駅",
+      "reading": "えき",
+      "meaning": "station"
+    },
+    {
+      "text": "着きます",
+      "reading": "つきます",
+      "meaning": "to arrive"
+    },
+    {
+      "text": "間に合います",
+      "reading": "まにあいます",
+      "meaning": "to be in time"
+    }
+  ],
+  "reviewWords": "おはようございます · すみません · わかりました · ありがとうございます · よろしくお願いします · 失礼します",
+  "hanaTip": "Typing tip: ん before a vowel needs \"nn\" — juppun-n-okuremasu.",
+  "cultureTip": "In Japan, message your manager before your shift starts if you will be late. Always say what time you will arrive.",
+  "saveToPhrases": [
+    2,
+    5,
+    6
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "character": {
+        "text": "おはようございます。",
+        "segments": [
+          {
+            "text": "おはようございます。"
+          }
+        ],
+        "romaji": "Ohayō gozaimasu.",
+        "translation": "Good morning."
+      },
+      "guidance": "Say good morning back, politely.",
+      "reply": {
+        "text": "おはようございます。",
+        "segments": [
+          {
+            "text": "おはようございます。"
+          }
+        ],
+        "kana": "おはようございます。",
+        "romaji": "Ohayō gozaimasu.",
+        "keys": "ohayougozaimasu.",
+        "syllables": [
+          {
+            "kana": "お",
+            "romaji": "o"
+          },
+          {
+            "kana": "は",
+            "romaji": "ha"
+          },
+          {
+            "kana": "よ",
+            "romaji": "yo"
+          },
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "ご",
+            "romaji": "go"
+          },
+          {
+            "kana": "ざ",
+            "romaji": "za"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "ま",
+            "romaji": "ma"
+          },
+          {
+            "kana": "す",
+            "romaji": "su"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "translation": "Good morning."
+      },
+      "alsoAccept": [],
+      "choice": null,
+      "commonMistakes": [
+        "ohayogozaimasu → おはよございます (missing う — type \"ou\" for よう)"
+      ],
+      "tag": "REVIEW",
+      "react": null
+    },
+    {
+      "id": 2,
+      "character": {
+        "text": "今日は何時に来ますか？",
+        "segments": [
+          {
+            "text": "今日",
+            "ruby": "きょう"
+          },
+          {
+            "text": "は"
+          },
+          {
+            "text": "何時",
+            "ruby": "なんじ"
+          },
+          {
+            "text": "に"
+          },
+          {
+            "text": "来",
+            "ruby": "き"
+          },
+          {
+            "text": "ますか？"
+          }
+        ],
+        "romaji": "Kyō wa nanji ni kimasu ka?",
+        "translation": "What time are you coming today?"
+      },
+      "guidance": "Say sorry, and tell her you will be 10 minutes late.",
+      "reply": {
+        "text": "すみません、10分遅れます。",
+        "segments": [
+          {
+            "text": "すみません、"
+          },
+          {
+            "text": "10分",
+            "ruby": "じゅっぷん"
+          },
+          {
+            "text": "遅",
+            "ruby": "おく"
+          },
+          {
+            "text": "れます。"
+          }
+        ],
+        "kana": "すみません、じゅっぷんおくれます。",
+        "romaji": "Sumimasen, juppun okuremasu.",
+        "keys": "sumimasenn,juppunnokuremasu.",
+        "syllables": [
+          {
+            "kana": "す",
+            "romaji": "su"
+          },
+          {
+            "kana": "み",
+            "romaji": "mi"
+          },
+          {
+            "kana": "ま",
+            "romaji": "ma"
+          },
+          {
+            "kana": "せ",
+            "romaji": "se"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "じゅ",
+            "romaji": "ju"
+          },
+          {
+            "kana": "っ",
+            "romaji": "p"
+          },
+          {
+            "kana": "ぷ",
+            "romaji": "pu"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "お",
+            "romaji": "o"
+          },
+          {
+            "kana": "く",
+            "romaji": "ku"
+          },
+          {
+            "kana": "れ",
+            "romaji": "re"
+          },
+          {
+            "kana": "ま",
+            "romaji": "ma"
+          },
+          {
+            "kana": "す",
+            "romaji": "su"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "translation": "I'm sorry, I will be 10 minutes late."
+      },
+      "alsoAccept": [
+        "10分遅れます。すみません。",
+        "すみません、10分遅れます。(with 10分 read as じっぷん)"
+      ],
+      "choice": {
+        "kana": "おくれます",
+        "options": [
+          {
+            "text": "遅れます",
+            "meaning": "to be late",
+            "correct": true
+          },
+          {
+            "text": "送れます",
+            "meaning": "can send",
+            "why": "送 is \"send\", not \"late\"",
+            "correct": false
+          },
+          {
+            "text": "後れます",
+            "meaning": "to fall behind",
+            "why": "used for progress, not for time",
+            "correct": false
+          }
+        ]
+      },
+      "commonMistakes": [
+        "り instead of れ (I instead of E)",
+        "じゅうぷん instead of じゅっぷん"
+      ],
+      "tag": "NEW",
+      "react": {
+        "text": "わかりました。/ Wakarimashita. / Got it."
+      }
+    },
+    {
+      "id": 3,
+      "character": {
+        "text": "電車が遅れていますか？",
+        "segments": [
+          {
+            "text": "電車",
+            "ruby": "でんしゃ"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "遅",
+            "ruby": "おく"
+          },
+          {
+            "text": "れていますか？"
+          }
+        ],
+        "romaji": "Densha ga okurete imasu ka?",
+        "translation": "Is the train late?"
+      },
+      "guidance": "Say yes, and say sorry.",
+      "reply": {
+        "text": "はい、すみません。",
+        "segments": [
+          {
+            "text": "はい、すみません。"
+          }
+        ],
+        "kana": "はい、すみません。",
+        "romaji": "Hai, sumimasen.",
+        "keys": "hai,sumimasenn.",
+        "syllables": [
+          {
+            "kana": "は",
+            "romaji": "ha"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "す",
+            "romaji": "su"
+          },
+          {
+            "kana": "み",
+            "romaji": "mi"
+          },
+          {
+            "kana": "ま",
+            "romaji": "ma"
+          },
+          {
+            "kana": "せ",
+            "romaji": "se"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "translation": "Yes, I'm sorry."
+      },
+      "alsoAccept": [],
+      "choice": null,
+      "commonMistakes": [
+        "sumimassen → すみまっせん (small っ in the wrong place)"
+      ],
+      "tag": "REVIEW",
+      "react": {
+        "text": "そうですか。/ Sō desu ka. / I see."
+      }
+    },
+    {
+      "id": 4,
+      "character": {
+        "text": "今、どこですか？",
+        "segments": [
+          {
+            "text": "今",
+            "ruby": "いま"
+          },
+          {
+            "text": "、どこですか？"
+          }
+        ],
+        "romaji": "Ima, doko desu ka?",
+        "translation": "Where are you now?"
+      },
+      "guidance": "Tell her you are at the station now.",
+      "reply": {
+        "text": "今、駅にいます。",
+        "segments": [
+          {
+            "text": "今",
+            "ruby": "いま"
+          },
+          {
+            "text": "、"
+          },
+          {
+            "text": "駅",
+            "ruby": "えき"
+          },
+          {
+            "text": "にいます。"
+          }
+        ],
+        "kana": "いま、えきにいます。",
+        "romaji": "Ima, eki ni imasu.",
+        "keys": "ima,ekiniimasu.",
+        "syllables": [
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "ま",
+            "romaji": "ma"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "え",
+            "romaji": "e"
+          },
+          {
+            "kana": "き",
+            "romaji": "ki"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "ま",
+            "romaji": "ma"
+          },
+          {
+            "kana": "す",
+            "romaji": "su"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "translation": "I'm at the station now."
+      },
+      "alsoAccept": [
+        "駅にいます。"
+      ],
+      "choice": {
+        "kana": "えき",
+        "options": [
+          {
+            "text": "駅",
+            "meaning": "station",
+            "correct": true
+          },
+          {
+            "text": "液",
+            "meaning": "liquid",
+            "why": "液 means a liquid, not a place",
+            "correct": false
+          },
+          {
+            "text": "益",
+            "meaning": "benefit",
+            "why": "益 means a benefit or profit, not a place",
+            "correct": false
+          }
+        ]
+      },
+      "commonMistakes": [
+        "ekinimasu → えきにます (missing い — \"niimasu\" has two i's)"
+      ],
+      "tag": "NEW",
+      "react": {
+        "text": "わかりました。/ Wakarimashita. / Got it."
+      }
+    },
+    {
+      "id": 5,
+      "character": {
+        "text": "何時に着きますか？",
+        "segments": [
+          {
+            "text": "何時",
+            "ruby": "なんじ"
+          },
+          {
+            "text": "に"
+          },
+          {
+            "text": "着",
+            "ruby": "つ"
+          },
+          {
+            "text": "きますか？"
+          }
+        ],
+        "romaji": "Nanji ni tsukimasu ka?",
+        "translation": "What time will you arrive?"
+      },
+      "guidance": "Tell her you will arrive at 9:10.",
+      "reply": {
+        "text": "9時10分に着きます。",
+        "segments": [
+          {
+            "text": "9時",
+            "ruby": "くじ"
+          },
+          {
+            "text": "10分",
+            "ruby": "じゅっぷん"
+          },
+          {
+            "text": "に"
+          },
+          {
+            "text": "着",
+            "ruby": "つ"
+          },
+          {
+            "text": "きます。"
+          }
+        ],
+        "kana": "くじじゅっぷんにつきます。",
+        "romaji": "Kuji juppun ni tsukimasu.",
+        "keys": "kujijuppunnnitsukimasu.",
+        "syllables": [
+          {
+            "kana": "く",
+            "romaji": "ku"
+          },
+          {
+            "kana": "じ",
+            "romaji": "ji"
+          },
+          {
+            "kana": "じゅ",
+            "romaji": "ju"
+          },
+          {
+            "kana": "っ",
+            "romaji": "p"
+          },
+          {
+            "kana": "ぷ",
+            "romaji": "pu"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "つ",
+            "romaji": "tsu"
+          },
+          {
+            "kana": "き",
+            "romaji": "ki"
+          },
+          {
+            "kana": "ま",
+            "romaji": "ma"
+          },
+          {
+            "kana": "す",
+            "romaji": "su"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "translation": "I will arrive at 9:10."
+      },
+      "alsoAccept": [],
+      "choice": {
+        "kana": "つきます",
+        "options": [
+          {
+            "text": "着きます",
+            "meaning": "to arrive",
+            "correct": true
+          },
+          {
+            "text": "付きます",
+            "meaning": "to be attached",
+            "why": "付 is for things that stick to something",
+            "correct": false
+          },
+          {
+            "text": "突きます",
+            "meaning": "to poke",
+            "why": "突 is \"poke\", not arriving",
+            "correct": false
+          }
+        ]
+      },
+      "commonMistakes": [
+        "きゅうじ instead of くじ (9時 is read \"kuji\")"
+      ],
+      "tag": "NEW",
+      "react": {
+        "text": "ありがとうございます。/ Arigatō gozaimasu. / Thank you."
+      }
+    },
+    {
+      "id": 6,
+      "character": {
+        "text": "会議は9時半からです。間に合いますか？",
+        "segments": [
+          {
+            "text": "会議",
+            "ruby": "かいぎ"
+          },
+          {
+            "text": "は"
+          },
+          {
+            "text": "9時半",
+            "ruby": "くじはん"
+          },
+          {
+            "text": "からです。"
+          },
+          {
+            "text": "間に合います",
+            "ruby": "まにあいます"
+          },
+          {
+            "text": "か？"
+          }
+        ],
+        "romaji": "Kaigi wa kuji-han kara desu. Maniaimasu ka?",
+        "translation": "The meeting starts at 9:30. Will you be in time?"
+      },
+      "guidance": "Tell her yes, you will be in time.",
+      "reply": {
+        "text": "はい、間に合います。",
+        "segments": [
+          {
+            "text": "はい、"
+          },
+          {
+            "text": "間に合います",
+            "ruby": "まにあいます"
+          },
+          {
+            "text": "。"
+          }
+        ],
+        "kana": "はい、まにあいます。",
+        "romaji": "Hai, maniaimasu.",
+        "keys": "hai,maniaimasu.",
+        "syllables": [
+          {
+            "kana": "は",
+            "romaji": "ha"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ま",
+            "romaji": "ma"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "あ",
+            "romaji": "a"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "ま",
+            "romaji": "ma"
+          },
+          {
+            "kana": "す",
+            "romaji": "su"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "translation": "Yes, I'll be in time."
+      },
+      "alsoAccept": [
+        "はい、大丈夫です。"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "manniaimasu → まんいあいます (an extra ん — 間に合います has no ん)"
+      ],
+      "tag": "NEW",
+      "react": {
+        "text": "よかったです。/ Yokatta desu. / That's good."
+      }
+    },
+    {
+      "id": 7,
+      "character": {
+        "text": "会議の資料は、机の上にあります。",
+        "segments": [
+          {
+            "text": "会議",
+            "ruby": "かいぎ"
+          },
+          {
+            "text": "の"
+          },
+          {
+            "text": "資料",
+            "ruby": "しりょう"
+          },
+          {
+            "text": "は、"
+          },
+          {
+            "text": "机",
+            "ruby": "つくえ"
+          },
+          {
+            "text": "の"
+          },
+          {
+            "text": "上",
+            "ruby": "うえ"
+          },
+          {
+            "text": "にあります。"
+          }
+        ],
+        "romaji": "Kaigi no shiryō wa, tsukue no ue ni arimasu.",
+        "translation": "The meeting materials are on your desk."
+      },
+      "guidance": "Thank her politely.",
+      "reply": {
+        "text": "ありがとうございます。",
+        "segments": [
+          {
+            "text": "ありがとうございます。"
+          }
+        ],
+        "kana": "ありがとうございます。",
+        "romaji": "Arigatō gozaimasu.",
+        "keys": "arigatougozaimasu.",
+        "syllables": [
+          {
+            "kana": "あ",
+            "romaji": "a"
+          },
+          {
+            "kana": "り",
+            "romaji": "ri"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "ご",
+            "romaji": "go"
+          },
+          {
+            "kana": "ざ",
+            "romaji": "za"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "ま",
+            "romaji": "ma"
+          },
+          {
+            "kana": "す",
+            "romaji": "su"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "translation": "Thank you."
+      },
+      "alsoAccept": [],
+      "choice": null,
+      "commonMistakes": [
+        "arigatogozaimasu → ありがとございます (missing う — type \"tou\" for とう)"
+      ],
+      "tag": "REVIEW",
+      "react": {
+        "text": "どういたしまして。/ Dō itashimashite. / You're welcome."
+      }
+    },
+    {
+      "id": 8,
+      "character": {
+        "text": "着いたら、連絡してください。",
+        "segments": [
+          {
+            "text": "着",
+            "ruby": "つ"
+          },
+          {
+            "text": "いたら、"
+          },
+          {
+            "text": "連絡",
+            "ruby": "れんらく"
+          },
+          {
+            "text": "してください。"
+          }
+        ],
+        "romaji": "Tsuitara, renraku shite kudasai.",
+        "translation": "When you arrive, please let me know."
+      },
+      "guidance": "Tell her you understand.",
+      "reply": {
+        "text": "はい、わかりました。",
+        "segments": [
+          {
+            "text": "はい、わかりました。"
+          }
+        ],
+        "kana": "はい、わかりました。",
+        "romaji": "Hai, wakarimashita.",
+        "keys": "hai,wakarimashita.",
+        "syllables": [
+          {
+            "kana": "は",
+            "romaji": "ha"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "わ",
+            "romaji": "wa"
+          },
+          {
+            "kana": "か",
+            "romaji": "ka"
+          },
+          {
+            "kana": "り",
+            "romaji": "ri"
+          },
+          {
+            "kana": "ま",
+            "romaji": "ma"
+          },
+          {
+            "kana": "し",
+            "romaji": "shi"
+          },
+          {
+            "kana": "た",
+            "romaji": "ta"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "translation": "Yes, I understand."
+      },
+      "alsoAccept": [
+        "わかりました。"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "wakarimashishita → わかりましした (し typed twice — \"mashita\" has one し)"
+      ],
+      "tag": "REVIEW",
+      "react": {
+        "text": "お願いします。/ Onegai shimasu. / Please do."
+      }
+    },
+    {
+      "id": 9,
+      "character": {
+        "text": "では、また後で。",
+        "segments": [
+          {
+            "text": "では、また"
+          },
+          {
+            "text": "後",
+            "ruby": "あと"
+          },
+          {
+            "text": "で。"
+          }
+        ],
+        "romaji": "Dewa, mata ato de.",
+        "translation": "See you later, then."
+      },
+      "guidance": "Reply with a polite closing phrase.",
+      "reply": {
+        "text": "よろしくお願いします。",
+        "segments": [
+          {
+            "text": "よろしくお"
+          },
+          {
+            "text": "願",
+            "ruby": "ねが"
+          },
+          {
+            "text": "いします。"
+          }
+        ],
+        "kana": "よろしくおねがいします。",
+        "romaji": "Yoroshiku onegai shimasu.",
+        "keys": "yoroshikuonegaishimasu.",
+        "syllables": [
+          {
+            "kana": "よ",
+            "romaji": "yo"
+          },
+          {
+            "kana": "ろ",
+            "romaji": "ro"
+          },
+          {
+            "kana": "し",
+            "romaji": "shi"
+          },
+          {
+            "kana": "く",
+            "romaji": "ku"
+          },
+          {
+            "kana": "お",
+            "romaji": "o"
+          },
+          {
+            "kana": "ね",
+            "romaji": "ne"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "し",
+            "romaji": "shi"
+          },
+          {
+            "kana": "ま",
+            "romaji": "ma"
+          },
+          {
+            "kana": "す",
+            "romaji": "su"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "translation": "I appreciate it."
+      },
+      "alsoAccept": [],
+      "choice": null,
+      "commonMistakes": [
+        "onegashimasu → おねがします (missing い — \"negai\" needs the i)"
+      ],
+      "tag": "REVIEW",
+      "react": {
+        "text": "こちらこそ。/ Kochira koso. / Same here."
+      }
+    },
+    {
+      "id": 10,
+      "character": {
+        "text": "気をつけて。",
+        "segments": [
+          {
+            "text": "気",
+            "ruby": "き"
+          },
+          {
+            "text": "をつけて。"
+          }
+        ],
+        "romaji": "Ki o tsukete.",
+        "translation": "Take care."
+      },
+      "guidance": "Say a polite goodbye.",
+      "reply": {
+        "text": "失礼します。",
+        "segments": [
+          {
+            "text": "失礼",
+            "ruby": "しつれい"
+          },
+          {
+            "text": "します。"
+          }
+        ],
+        "kana": "しつれいします。",
+        "romaji": "Shitsurei shimasu.",
+        "keys": "shitsureishimasu.",
+        "syllables": [
+          {
+            "kana": "し",
+            "romaji": "shi"
+          },
+          {
+            "kana": "つ",
+            "romaji": "tsu"
+          },
+          {
+            "kana": "れ",
+            "romaji": "re"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "し",
+            "romaji": "shi"
+          },
+          {
+            "kana": "ま",
+            "romaji": "ma"
+          },
+          {
+            "kana": "す",
+            "romaji": "su"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "translation": "Goodbye. (polite)"
+      },
+      "alsoAccept": [
+        "失礼いたします。"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "shitsureshimasu → しつれします (missing い — \"rei\" needs the i)"
+      ],
+      "tag": "REVIEW",
+      "react": null
+    }
+  ],
+  "quiz": [
+    {
+      "type": "Meaning → kanji",
+      "question": "Which one means \"to be late\"?",
+      "correct": "遅れます (おくれます)",
+      "wrong": [
+        {
+          "text": "送れます (おくれます)",
+          "why": "means \"can send\""
+        },
+        {
+          "text": "後れます (おくれます)",
+          "why": "means \"to fall behind\""
+        }
+      ],
+      "explanation": "遅 is the kanji for \"late\".",
+      "fromLesson": 1
+    },
+    {
+      "type": "Kanji → reading",
+      "question": "9時10分 is read...?",
+      "correct": "くじ じゅっぷん",
+      "wrong": [
+        {
+          "text": "きゅうじ じゅっぷん",
+          "why": "9時 is read くじ, not きゅうじ"
+        },
+        {
+          "text": "くじ じゅうぷん",
+          "why": "10分 is じゅっぷん with a small っ, not じゅうぷん"
+        }
+      ],
+      "explanation": "9時 is read \"kuji\", and 10分 is \"juppun\" with a small っ.",
+      "fromLesson": 1
+    },
+    {
+      "type": "Fill the gap",
+      "question": "すみません、10分 ＿＿＿。",
+      "correct": "遅れます",
+      "wrong": [
+        {
+          "text": "着きます",
+          "why": "着きます means \"arrive\"; this sentence says you will be late"
+        },
+        {
+          "text": "間に合います",
+          "why": "間に合います means \"be in time\", the opposite of being late"
+        }
+      ],
+      "explanation": "After the time, 遅れます says you will be late.",
+      "fromLesson": 1
+    }
+  ]
+}

@@ -1,0 +1,863 @@
+{
+  "section": {
+    "number": 1,
+    "title": "Friends"
+  },
+  "lesson": {
+    "number": 3,
+    "title": "Inviting a friend"
+  },
+  "description": "Invite your friend to lunch.",
+  "taskGoal": "Invite Ren to lunch, suggest ramen, and agree on a time and place.",
+  "newWords": [
+    {
+      "text": "一緒に",
+      "reading": "いっしょに",
+      "meaning": "together"
+    },
+    {
+      "text": "ランチ",
+      "meaning": "lunch"
+    },
+    {
+      "text": "行かない？",
+      "reading": "いかない",
+      "meaning": "want to go?"
+    },
+    {
+      "text": "ラーメン",
+      "meaning": "ramen"
+    },
+    {
+      "text": "わたしも",
+      "meaning": "me too"
+    }
+  ],
+  "reviewWords": "元気 · ひま · いいね · 駅 · 〜時 · またね",
+  "hanaTip": "Typing tip: long katakana sounds use the minus key: ラーメン = ra-me-nn. And 一緒に has a small っ: i-ssho-ni.",
+  "cultureTip": "Lunch at a ramen shop or a café is a common casual plan in Japan. Friends usually agree on a time and a meeting place right away – 駅で！ is very typical.",
+  "saveToPhrases": [
+    3,
+    4,
+    5
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "character": {
+        "text": "やっほー！元気？",
+        "segments": [
+          {
+            "text": "やっほー！"
+          },
+          {
+            "text": "元気",
+            "ruby": "げんき"
+          },
+          {
+            "text": "？"
+          }
+        ],
+        "romaji": "Yahhō! Genki?",
+        "translation": "Hey! How are you?"
+      },
+      "guidance": "Say you're good.",
+      "reply": {
+        "text": "元気だよ！",
+        "segments": [
+          {
+            "text": "元気",
+            "ruby": "げんき"
+          },
+          {
+            "text": "だよ！"
+          }
+        ],
+        "kana": "げんきだよ！",
+        "romaji": "Genki da yo!",
+        "keys": "gennkidayo!",
+        "syllables": [
+          {
+            "kana": "げ",
+            "romaji": "ge"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "き",
+            "romaji": "ki"
+          },
+          {
+            "kana": "だ",
+            "romaji": "da"
+          },
+          {
+            "kana": "よ",
+            "romaji": "yo"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "I'm good!"
+      },
+      "alsoAccept": [
+        "うん、元気！"
+      ],
+      "choice": null,
+      "commonMistakes": [],
+      "tag": "REVIEW",
+      "tagNote": "元気",
+      "react": null
+    },
+    {
+      "id": 2,
+      "character": {
+        "text": "どうしたの？",
+        "segments": [
+          {
+            "text": "どうしたの？"
+          }
+        ],
+        "romaji": "Dō shita no?",
+        "translation": "What's up?"
+      },
+      "guidance": "Ask if Ren is free today.",
+      "reply": {
+        "text": "今日ひま？",
+        "segments": [
+          {
+            "text": "今日",
+            "ruby": "きょう"
+          },
+          {
+            "text": "ひま？"
+          }
+        ],
+        "kana": "きょうひま？",
+        "romaji": "Kyō hima?",
+        "keys": "kyouhima?",
+        "syllables": [
+          {
+            "kana": "きょ",
+            "romaji": "kyo"
+          },
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "ひ",
+            "romaji": "hi"
+          },
+          {
+            "kana": "ま",
+            "romaji": "ma"
+          },
+          {
+            "kana": "？",
+            "romaji": "?"
+          }
+        ],
+        "translation": "Are you free today?"
+      },
+      "alsoAccept": [
+        "今日、ひま？"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "kyohima? → きょひま？ (the long う in きょう is missing)"
+      ],
+      "tag": "REVIEW",
+      "tagNote": "ひま",
+      "react": null
+    },
+    {
+      "id": 3,
+      "character": {
+        "text": "うん、ひまだよ！",
+        "segments": [
+          {
+            "text": "うん、ひまだよ！"
+          }
+        ],
+        "romaji": "Un, hima da yo!",
+        "translation": "Yeah, I'm free!"
+      },
+      "guidance": "Invite Ren to lunch together.",
+      "reply": {
+        "text": "一緒にランチ行かない？",
+        "segments": [
+          {
+            "text": "一緒",
+            "ruby": "いっしょ"
+          },
+          {
+            "text": "にランチ"
+          },
+          {
+            "text": "行",
+            "ruby": "い"
+          },
+          {
+            "text": "かない？"
+          }
+        ],
+        "kana": "いっしょにランチいかない？",
+        "romaji": "Issho ni ranchi ikanai?",
+        "keys": "isshonirannchiikanai?",
+        "syllables": [
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "っ",
+            "romaji": "s"
+          },
+          {
+            "kana": "しょ",
+            "romaji": "sho"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "ラ",
+            "romaji": "ra"
+          },
+          {
+            "kana": "ン",
+            "romaji": "nn"
+          },
+          {
+            "kana": "チ",
+            "romaji": "chi"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "か",
+            "romaji": "ka"
+          },
+          {
+            "kana": "な",
+            "romaji": "na"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "？",
+            "romaji": "?"
+          }
+        ],
+        "translation": "Want to get lunch together?"
+      },
+      "alsoAccept": [
+        "ランチ行かない？"
+      ],
+      "choice": {
+        "kana": "らんち",
+        "options": [
+          {
+            "text": "ランチ",
+            "meaning": "lunch",
+            "correct": true
+          },
+          {
+            "text": "ラソチ",
+            "meaning": "",
+            "why": "ソ looks like ン, but it's \"so\"",
+            "correct": false
+          },
+          {
+            "text": "らんち",
+            "meaning": "",
+            "why": "hiragana – loanwords are written in katakana",
+            "correct": false
+          }
+        ]
+      },
+      "commonMistakes": [
+        "ishoniranchiikanai? → いしょにらんちいかない？ (small っ is missing in 一緒)"
+      ],
+      "tag": "NEW",
+      "react": {
+        "text": "行く行く！",
+        "romaji": "Iku iku!",
+        "translation": "I'm in!"
+      }
+    },
+    {
+      "id": 4,
+      "character": {
+        "text": "何食べる？",
+        "segments": [
+          {
+            "text": "何",
+            "ruby": "なに"
+          },
+          {
+            "text": "食",
+            "ruby": "た"
+          },
+          {
+            "text": "べる？"
+          }
+        ],
+        "romaji": "Nani taberu?",
+        "translation": "What shall we eat?"
+      },
+      "guidance": "Suggest ramen.",
+      "reply": {
+        "text": "ラーメンはどう？",
+        "segments": [
+          {
+            "text": "ラーメンはどう？"
+          }
+        ],
+        "kana": "ラーメンはどう？",
+        "romaji": "Rāmen wa dō?",
+        "keys": "ra-mennhadou?",
+        "syllables": [
+          {
+            "kana": "ラ",
+            "romaji": "ra"
+          },
+          {
+            "kana": "ー",
+            "romaji": "-"
+          },
+          {
+            "kana": "メ",
+            "romaji": "me"
+          },
+          {
+            "kana": "ン",
+            "romaji": "nn"
+          },
+          {
+            "kana": "は",
+            "romaji": "ha"
+          },
+          {
+            "kana": "ど",
+            "romaji": "do"
+          },
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "？",
+            "romaji": "?"
+          }
+        ],
+        "translation": "How about ramen?"
+      },
+      "alsoAccept": [
+        "ラーメン！",
+        "ラーメンがいい！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "ramennhadou? → らめんはどう？ (ー is missing – use the minus key)",
+        "ra-mennwadou? → らーめんわどう？ (は is typed ha)"
+      ],
+      "tag": "NEW",
+      "react": null
+    },
+    {
+      "id": 5,
+      "character": {
+        "text": "ラーメン大好き！🍜",
+        "segments": [
+          {
+            "text": "ラーメン"
+          },
+          {
+            "text": "大好",
+            "ruby": "だいす"
+          },
+          {
+            "text": "き！🍜"
+          }
+        ],
+        "romaji": "Rāmen daisuki!",
+        "translation": "I love ramen!"
+      },
+      "guidance": "Say \"me too!\"",
+      "reply": {
+        "text": "わたしも！",
+        "segments": [
+          {
+            "text": "わたしも！"
+          }
+        ],
+        "kana": "わたしも！",
+        "romaji": "Watashi mo!",
+        "keys": "watashimo!",
+        "syllables": [
+          {
+            "kana": "わ",
+            "romaji": "wa"
+          },
+          {
+            "kana": "た",
+            "romaji": "ta"
+          },
+          {
+            "kana": "し",
+            "romaji": "shi"
+          },
+          {
+            "kana": "も",
+            "romaji": "mo"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Me too!"
+      },
+      "alsoAccept": [
+        "私も！",
+        "ぼくも！",
+        "おれも！"
+      ],
+      "choice": null,
+      "commonMistakes": [],
+      "tag": "NEW",
+      "react": null
+    },
+    {
+      "id": 6,
+      "character": {
+        "text": "どこで会う？",
+        "segments": [
+          {
+            "text": "どこで"
+          },
+          {
+            "text": "会",
+            "ruby": "あ"
+          },
+          {
+            "text": "う？"
+          }
+        ],
+        "romaji": "Doko de au?",
+        "translation": "Where shall we meet?"
+      },
+      "guidance": "Say at the station.",
+      "reply": {
+        "text": "駅で！",
+        "segments": [
+          {
+            "text": "駅",
+            "ruby": "えき"
+          },
+          {
+            "text": "で！"
+          }
+        ],
+        "kana": "えきで！",
+        "romaji": "Eki de!",
+        "keys": "ekide!",
+        "syllables": [
+          {
+            "kana": "え",
+            "romaji": "e"
+          },
+          {
+            "kana": "き",
+            "romaji": "ki"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "At the station!"
+      },
+      "alsoAccept": [
+        "駅で会おう！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "picking 液 (liquid) instead of 駅"
+      ],
+      "tag": "REVIEW",
+      "tagNote": "駅",
+      "react": null
+    },
+    {
+      "id": 7,
+      "character": {
+        "text": "何時にする？",
+        "segments": [
+          {
+            "text": "何時",
+            "ruby": "なんじ"
+          },
+          {
+            "text": "にする？"
+          }
+        ],
+        "romaji": "Nanji ni suru?",
+        "translation": "What time?"
+      },
+      "guidance": "Suggest 12 o'clock.",
+      "reply": {
+        "text": "12時はどう？",
+        "segments": [
+          {
+            "text": "12時",
+            "ruby": "じゅうにじ"
+          },
+          {
+            "text": "はどう？"
+          }
+        ],
+        "kana": "じゅうにじはどう？",
+        "romaji": "Jūniji wa dō?",
+        "keys": "juunijihadou?",
+        "syllables": [
+          {
+            "kana": "じゅ",
+            "romaji": "ju"
+          },
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "じ",
+            "romaji": "ji"
+          },
+          {
+            "kana": "は",
+            "romaji": "ha"
+          },
+          {
+            "kana": "ど",
+            "romaji": "do"
+          },
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "？",
+            "romaji": "?"
+          }
+        ],
+        "translation": "How about 12?"
+      },
+      "alsoAccept": [
+        "12時！",
+        "12時がいい！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "junijihadou? → じゅにじはどう？ (the long う in じゅう is missing)"
+      ],
+      "tag": "REVIEW",
+      "tagNote": "〜時",
+      "react": null
+    },
+    {
+      "id": 8,
+      "character": {
+        "text": "OK！楽しみ〜",
+        "segments": [
+          {
+            "text": "OK！"
+          },
+          {
+            "text": "楽",
+            "ruby": "たの"
+          },
+          {
+            "text": "しみ〜"
+          }
+        ],
+        "romaji": "Ōkē! Tanoshimi~",
+        "translation": "OK! Can't wait~"
+      },
+      "guidance": "Say \"me too!\"",
+      "reply": {
+        "text": "わたしも！",
+        "segments": [
+          {
+            "text": "わたしも！"
+          }
+        ],
+        "kana": "わたしも！",
+        "romaji": "Watashi mo!",
+        "keys": "watashimo!",
+        "syllables": [
+          {
+            "kana": "わ",
+            "romaji": "wa"
+          },
+          {
+            "kana": "た",
+            "romaji": "ta"
+          },
+          {
+            "kana": "し",
+            "romaji": "shi"
+          },
+          {
+            "kana": "も",
+            "romaji": "mo"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Me too!"
+      },
+      "alsoAccept": [
+        "私も！",
+        "ぼくも！",
+        "おれも！"
+      ],
+      "choice": null,
+      "commonMistakes": [],
+      "tag": "REVIEW",
+      "tagNote": "わたしも",
+      "react": null
+    },
+    {
+      "id": 9,
+      "character": {
+        "text": "あ、友だちのミキも呼んでいい？",
+        "segments": [
+          {
+            "text": "あ、"
+          },
+          {
+            "text": "友",
+            "ruby": "とも"
+          },
+          {
+            "text": "だちのミキも"
+          },
+          {
+            "text": "呼",
+            "ruby": "よ"
+          },
+          {
+            "text": "んでいい？"
+          }
+        ],
+        "romaji": "A, tomodachi no Miki mo yonde ii?",
+        "translation": "Oh, can I invite my friend Miki too?"
+      },
+      "guidance": "Say \"yeah, sounds good!\"",
+      "reply": {
+        "text": "うん、いいね！",
+        "segments": [
+          {
+            "text": "うん、いいね！"
+          }
+        ],
+        "kana": "うん、いいね！",
+        "romaji": "Un, ii ne!",
+        "keys": "unn,iine!",
+        "syllables": [
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "ね",
+            "romaji": "ne"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Yeah, sounds good!"
+      },
+      "alsoAccept": [
+        "いいよ！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "uniine! → うにいね！ (without the comma, n joins the next い)"
+      ],
+      "tag": "REVIEW",
+      "react": null
+    },
+    {
+      "id": 10,
+      "character": {
+        "text": "じゃあ、12時に駅で！",
+        "segments": [
+          {
+            "text": "じゃあ、"
+          },
+          {
+            "text": "12時",
+            "ruby": "じゅうにじ"
+          },
+          {
+            "text": "に"
+          },
+          {
+            "text": "駅",
+            "ruby": "えき"
+          },
+          {
+            "text": "で！"
+          }
+        ],
+        "romaji": "Jā, jūniji ni eki de!",
+        "translation": "So, 12 o'clock at the station!"
+      },
+      "guidance": "Say see you.",
+      "reply": {
+        "text": "うん、またね！",
+        "segments": [
+          {
+            "text": "うん、またね！"
+          }
+        ],
+        "kana": "うん、またね！",
+        "romaji": "Un, mata ne!",
+        "keys": "unn,matane!",
+        "syllables": [
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ま",
+            "romaji": "ma"
+          },
+          {
+            "kana": "た",
+            "romaji": "ta"
+          },
+          {
+            "kana": "ね",
+            "romaji": "ne"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Yeah, see you!"
+      },
+      "alsoAccept": [
+        "またね！"
+      ],
+      "choice": null,
+      "commonMistakes": [],
+      "tag": "REVIEW",
+      "react": {
+        "text": "(sends a ramen sticker)"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "type": "Katakana choice",
+      "question": "Which one is \"lunch\"?",
+      "correct": "ランチ",
+      "wrong": [
+        {
+          "text": "ラソチ",
+          "why": "ソ instead of ン"
+        },
+        {
+          "text": "ランテ",
+          "why": "テ instead of チ"
+        }
+      ],
+      "explanation": "ランチ = ra-n-chi.",
+      "fromLesson": 3
+    },
+    {
+      "type": "Typing keys",
+      "question": "Which keys type ラーメン?",
+      "correct": "ra-menn",
+      "wrong": [
+        {
+          "text": "ramenn",
+          "why": "gives らめん – the ー is missing"
+        },
+        {
+          "text": "raamenn",
+          "why": "gives らあめん – aa makes あ, not ー"
+        }
+      ],
+      "explanation": "Use the minus key for ー.",
+      "fromLesson": 3
+    },
+    {
+      "type": "Kanji → meaning",
+      "question": "What does 一緒に mean?",
+      "correct": "together",
+      "wrong": [
+        {
+          "text": "alone",
+          "why": "that's ひとりで"
+        },
+        {
+          "text": "again",
+          "why": "that's また"
+        }
+      ],
+      "explanation": "一緒にランチ行かない？ = Want to get lunch together?",
+      "fromLesson": 3
+    }
+  ]
+}

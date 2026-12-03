@@ -1,0 +1,234 @@
+SECTION: Friends
+LESSON: 5 · Sharing good news
+DESCRIPTION: Tell your friend your good news.
+TASK GOAL: Tell Ren you got a job at a café, say when you start, and thank Ren.
+NEW WORDS: ニュース = news · 仕事 (しごと) = job, work · 決まった (きまった) = it's decided · 来月 (らいげつ) = next month · がんばる = I'll do my best
+REVIEW WORDS: 元気 · ありがとう · ちょっと · 駅 · ランチ · いいね · またね
+HANA TIP: You now know the main typing rules: nn for ん, double letters for small っ, the minus key for ー, and Space to pick kanji. 決まった has a small っ: ki-ma-tta.
+CULTURE TIP: Friends in Japan often celebrate good news with a meal (お祝い). A new job is a great reason!
+SAVE TO PHRASES: 1, 2, 6, 8
+
+────────────────────────────────────────────────
+
+EXCHANGE 1
+CHARACTER SAYS: やっほー！元気？
+READINGS: 元気 = げんき
+ROMAJI: Yahhō! Genki?
+TRANSLATION: Hey! How are you?
+LEARNER GUIDANCE: Say you're good, and that you have news.
+LEARNER REPLY: 元気だよ！ニュースがあるんだ！
+REPLY READINGS: 元気 = げんき
+REPLY ROMAJI: Genki da yo! Nyūsu ga aru n da!
+TYPING KEYS: gennkidayo!nyu-sugaarunnda!
+REPLY TRANSLATION: I'm good! I have some news!
+ALSO ACCEPT: ニュースがあるんだ！
+KANJI CHOICE: (にゅーす)
+✔ ニュース — news
+✘ ニユース — big ユ – it reads ni-yu
+✘ ニュウス — ウ instead of ー
+COMMON MISTAKES: genkidayo!nyusugaarunnda! → げんきだよ！にゅすがあるんだ！ (ー is missing in ニュース)
+NEW / REVIEW: NEW
+CHARACTER REACTS: none
+
+────────────────────────────────────────────────
+
+EXCHANGE 2
+CHARACTER SAYS: え、なになに？
+READINGS: none
+ROMAJI: E, nani nani?
+TRANSLATION: Oh, what is it?
+LEARNER GUIDANCE: Say you got a job.
+LEARNER REPLY: 仕事が決まった！
+REPLY READINGS: 仕事 = しごと, 決 = き
+REPLY ROMAJI: Shigoto ga kimatta!
+TYPING KEYS: shigotogakimatta!
+REPLY TRANSLATION: I got a job!
+ALSO ACCEPT: 仕事、決まった！
+KANJI CHOICE: (しごと)
+✔ 仕事 — job, work
+✘ 私事 — private matters — same reading, but it means personal matters
+✘ 指事 — 指 is also read し, but this is not a word
+COMMON MISTAKES: shigotogakimata! → しごとがきまた！ (small っ is missing – double the t)
+NEW / REVIEW: NEW
+CHARACTER REACTS: none
+
+────────────────────────────────────────────────
+
+EXCHANGE 3
+CHARACTER SAYS: すごい！おめでとう！🎉
+READINGS: none
+ROMAJI: Sugoi! Omedetō!
+TRANSLATION: Amazing! Congratulations!
+LEARNER GUIDANCE: Say thanks.
+LEARNER REPLY: ありがとう！
+REPLY READINGS: none
+REPLY ROMAJI: Arigatō!
+TYPING KEYS: arigatou!
+REPLY TRANSLATION: Thanks!
+ALSO ACCEPT: ありがとう〜！
+KANJI CHOICE: none
+COMMON MISTAKES: arigato! → ありがと！ (the long う is missing)
+NEW / REVIEW: REVIEW
+CHARACTER REACTS: none
+
+────────────────────────────────────────────────
+
+EXCHANGE 4
+CHARACTER SAYS: どんな仕事？
+READINGS: 仕事 = しごと
+ROMAJI: Donna shigoto?
+TRANSLATION: What kind of job?
+LEARNER GUIDANCE: Say a job at a café.
+LEARNER REPLY: カフェの仕事！
+REPLY READINGS: 仕事 = しごと
+REPLY ROMAJI: Kafe no shigoto!
+TYPING KEYS: kafenoshigoto!
+REPLY TRANSLATION: A job at a café!
+ALSO ACCEPT: カフェのバイト！
+KANJI CHOICE: none
+COMMON MISTAKES: kahenoshigoto! → かへのしごと！ (gives かへ – カフェ is ka-fe)
+NEW / REVIEW: REVIEW (仕事)
+CHARACTER REACTS: none
+
+────────────────────────────────────────────────
+
+EXCHANGE 5
+CHARACTER SAYS: いいね！どこのカフェ？
+READINGS: none
+ROMAJI: Ii ne! Doko no kafe?
+TRANSLATION: Nice! Which café?
+LEARNER GUIDANCE: Say the café at the station.
+LEARNER REPLY: 駅のカフェ！
+REPLY READINGS: 駅 = えき
+REPLY ROMAJI: Eki no kafe!
+TYPING KEYS: ekinokafe!
+REPLY TRANSLATION: The café at the station!
+ALSO ACCEPT: 駅のカフェだよ！
+KANJI CHOICE: none
+COMMON MISTAKES: picking 液 (liquid) instead of 駅
+NEW / REVIEW: REVIEW (駅)
+CHARACTER REACTS: none
+
+────────────────────────────────────────────────
+
+EXCHANGE 6
+CHARACTER SAYS: いつから？
+READINGS: none
+ROMAJI: Itsu kara?
+TRANSLATION: From when?
+LEARNER GUIDANCE: Say from next month.
+LEARNER REPLY: 来月から！
+REPLY READINGS: 来月 = らいげつ
+REPLY ROMAJI: Raigetsu kara!
+TYPING KEYS: raigetsukara!
+REPLY TRANSLATION: From next month!
+ALSO ACCEPT: 来月からだよ！
+KANJI CHOICE: none
+COMMON MISTAKES: picking 来週 (next week) instead of 来月 (next month)
+NEW / REVIEW: NEW
+CHARACTER REACTS: none
+
+────────────────────────────────────────────────
+
+EXCHANGE 7
+CHARACTER SAYS: 緊張する？
+READINGS: 緊張 = きんちょう
+ROMAJI: Kinchō suru?
+TRANSLATION: Are you nervous?
+LEARNER GUIDANCE: Say a little.
+LEARNER REPLY: ちょっとね。
+REPLY READINGS: none
+REPLY ROMAJI: Chotto ne.
+TYPING KEYS: chottone.
+REPLY TRANSLATION: A little.
+ALSO ACCEPT: ちょっと！
+KANJI CHOICE: none
+COMMON MISTAKES: chotone. → ちょとね。 (small っ is missing – double the t)
+NEW / REVIEW: REVIEW (ちょっと)
+CHARACTER REACTS: none
+
+────────────────────────────────────────────────
+
+EXCHANGE 8
+CHARACTER SAYS: 大丈夫！絶対できるよ！
+READINGS: 大丈夫 = だいじょうぶ, 絶対 = ぜったい
+ROMAJI: Daijōbu! Zettai dekiru yo!
+TRANSLATION: Don't worry! You can definitely do it!
+LEARNER GUIDANCE: Say thanks, you'll do your best.
+LEARNER REPLY: ありがとう、がんばる！
+REPLY READINGS: none
+REPLY ROMAJI: Arigatō, ganbaru!
+TYPING KEYS: arigatou,gannbaru!
+REPLY TRANSLATION: Thanks, I'll do my best!
+ALSO ACCEPT: がんばる！
+KANJI CHOICE: none
+COMMON MISTAKES: none
+NEW / REVIEW: NEW
+CHARACTER REACTS: その調子！ / Sono chōshi! / That's the spirit!
+
+────────────────────────────────────────────────
+
+EXCHANGE 9
+CHARACTER SAYS: 今度、お祝いしよう！🍰
+READINGS: 今度 = こんど, 祝 = いわ
+ROMAJI: Kondo, oiwai shiyō!
+TRANSLATION: Let's celebrate sometime!
+LEARNER GUIDANCE: Say "yeah, let's go for lunch!"
+LEARNER REPLY: うん、ランチ行こう！
+REPLY READINGS: 行 = い
+REPLY ROMAJI: Un, ranchi ikō!
+TYPING KEYS: unn,rannchiikou!
+REPLY TRANSLATION: Yeah, let's go for lunch!
+ALSO ACCEPT: いいね、ランチ行こう！
+KANJI CHOICE: none
+COMMON MISTAKES: un,ranchiiko! → うん、らんちいこ！ (the long う in 行こう is missing)
+NEW / REVIEW: REVIEW (ランチ)
+CHARACTER REACTS: none
+
+────────────────────────────────────────────────
+
+EXCHANGE 10
+CHARACTER SAYS: じゃあ、またね！仕事がんばって！
+READINGS: 仕事 = しごと
+ROMAJI: Jā, mata ne! Shigoto ganbatte!
+TRANSLATION: See you! Good luck with the job!
+LEARNER GUIDANCE: Say thanks and see you.
+LEARNER REPLY: ありがとう！またね！
+REPLY READINGS: none
+REPLY ROMAJI: Arigatō! Mata ne!
+TYPING KEYS: arigatou!matane!
+REPLY TRANSLATION: Thanks! See you!
+ALSO ACCEPT: またね！
+KANJI CHOICE: none
+COMMON MISTAKES: arigato!matane! → ありがと！またね！ (the long う is missing)
+NEW / REVIEW: REVIEW
+CHARACTER REACTS: (sends a cheering sticker)
+
+────────────────────────────────────────────────
+
+QUIZ QUESTION 1
+TYPE: Meaning → kanji
+QUESTION: Which one means "job, work"?
+CORRECT: 仕事 (しごと)
+WRONG 1: 私事 (しごと) — means "private matters"
+WRONG 2: 指事 — not a word
+EXPLANATION: 仕事が決まった！ = I got a job!
+FROM LESSON: 5
+
+QUIZ QUESTION 2
+TYPE: Katakana choice
+QUESTION: Which one is "news"?
+CORRECT: ニュース
+WRONG 1: ニユース — big ユ – it reads ni-yu
+WRONG 2: ニュウス — ウ instead of ー
+EXPLANATION: ニュース = nyu-u-su, with a small ュ and ー.
+FROM LESSON: 5
+
+QUIZ QUESTION 3
+TYPE: Kanji → meaning
+QUESTION: What does 来月から mean?
+CORRECT: from next month
+WRONG 1: from next week — that's 来週から
+WRONG 2: from tomorrow — that's 明日から
+EXPLANATION: 来月 = next month.
+FROM LESSON: 5

@@ -12,7 +12,7 @@ export default function PrivacyPage() {
         <ul className="list-disc pl-5">
           <li>your email and the name you save</li>
           <li>the photo you upload</li>
-          <li>the guide language, purpose and typing level from onboarding</li>
+          <li>the guide language you choose (or the one guessed from your browser)</li>
           <li>your daily goal, reminder time and plan</li>
           <li>stars and XP for lessons you finish</li>
           <li>whether you asked to hear when Travel opens</li>

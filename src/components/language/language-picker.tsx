@@ -4,7 +4,7 @@ import { Check, Search } from "lucide-react";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 
 import { useLocale } from "@/components/i18n/locale-provider";
-import { filterLanguages, languages, type Language } from "@/lib/onboarding";
+import { filterLanguages, languages, type Language } from "@/lib/languages";
 import { cn } from "@/lib/utils";
 
 /**

@@ -1,0 +1,125 @@
+SECTION REVIEW: Section 1 · Friends
+QUESTIONS: 12 + 1 typed message (no hints)
+
+────────────────────────────────────────────────
+
+QUIZ QUESTION 1
+TYPE: Meaning → kanji
+QUESTION: Which one means "station"?
+CORRECT: 駅 (えき)
+WRONG 1: 液 (えき) — means "liquid"
+WRONG 2: 益 (えき) — means "benefit"
+EXPLANATION: 駅 is the kanji for station.
+FROM LESSON: 1
+
+QUIZ QUESTION 2
+TYPE: Kana → meaning
+QUESTION: What does 「ひま？」 mean?
+CORRECT: Are you free?
+WRONG 1: Are you busy? — that's いそがしい？
+WRONG 2: Are you OK? — that's 大丈夫？
+EXPLANATION: ひま = free, not busy.
+FROM LESSON: 1
+
+QUIZ QUESTION 3
+TYPE: Typing keys
+QUESTION: Which keys type うん、いいね！?
+CORRECT: unn,iine!
+WRONG 1: uniine! — gives うにいね！ – n joins the next い
+WRONG 2: unn,ine! — gives うん、いね！ – いい has two i's
+EXPLANATION: nn for ん, and type every kana you see.
+FROM LESSON: 1
+
+QUIZ QUESTION 4
+TYPE: Meaning → kanji
+QUESTION: Which one means "to be late"?
+CORRECT: 遅れる
+WRONG 1: 送れる — means "can send"
+WRONG 2: 後れる — means "to fall behind"
+EXPLANATION: 遅 = late.
+FROM LESSON: 2
+
+QUIZ QUESTION 5
+TYPE: Typing keys
+QUESTION: Which keys type ごめんね?
+CORRECT: gomennne
+WRONG 1: gomenne — gives ごめんえ
+WRONG 2: gomene — gives ごめね – the ん is missing
+EXPLANATION: ん before ね: nn, then ne.
+FROM LESSON: 2
+
+QUIZ QUESTION 6
+TYPE: Kanji → reading
+QUESTION: 10分 is read…?
+CORRECT: じゅっぷん
+WRONG 1: じゅうぷん — 10分 has a small っ
+WRONG 2: じゅうふん — after じゅっ, 分 becomes ぷん
+EXPLANATION: 10分 = じゅっぷん (じっぷん is also OK).
+FROM LESSON: 2
+
+QUIZ QUESTION 7
+TYPE: Katakana choice
+QUESTION: Which one is "ramen"?
+CORRECT: ラーメン
+WRONG 1: ラメン — the ー is missing
+WRONG 2: ラーメソ — ソ instead of ン
+EXPLANATION: ラーメン = ra-ー-me-n.
+FROM LESSON: 3
+
+QUIZ QUESTION 8
+TYPE: Kanji → meaning
+QUESTION: What does 一緒に mean?
+CORRECT: together
+WRONG 1: alone — that's ひとりで
+WRONG 2: again — that's また
+EXPLANATION: 一緒にランチ行かない？ = Want to get lunch together?
+FROM LESSON: 3
+
+QUIZ QUESTION 9
+TYPE: Meaning → kanji
+QUESTION: Which one means "next week"?
+CORRECT: 来週
+WRONG 1: 来襲 — means "attack"
+WRONG 2: 来周 — not a word
+EXPLANATION: 来 = coming, 週 = week.
+FROM LESSON: 4
+
+QUIZ QUESTION 10
+TYPE: Fill the gap
+QUESTION: ごめん、土曜日は＿＿＿なんだ。
+CORRECT: だめ
+WRONG 1: 大丈夫 — means it's OK – the opposite
+WRONG 2: ひま — means you're free – the opposite
+EXPLANATION: だめなんだ = it doesn't work for me.
+FROM LESSON: 4
+
+QUIZ QUESTION 11
+TYPE: Meaning → kanji
+QUESTION: Which one means "job, work"?
+CORRECT: 仕事
+WRONG 1: 私事 — means "private matters"
+WRONG 2: 指事 — not a word
+EXPLANATION: 仕事が決まった！ = I got a job!
+FROM LESSON: 5
+
+QUIZ QUESTION 12
+TYPE: Kanji → meaning
+QUESTION: What does 来月 mean?
+CORRECT: next month
+WRONG 1: next week — that's 来週
+WRONG 2: tomorrow — that's 明日
+EXPLANATION: 来月から = from next month.
+FROM LESSON: 5
+
+────────────────────────────────────────────────
+
+TYPED MESSAGE (no hints)
+ENGLISH PROMPT: Ren invites you to lunch on Saturday, but you can't go. Say sorry, say you have plans, and suggest next week.
+ANSWER: ごめん、用事があるんだ。来週はどう？
+READINGS: 用事 = ようじ, 来週 = らいしゅう
+ROMAJI: Gomen, yōji ga aru n da. Raishū wa dō?
+TYPING KEYS: gomenn,youjigaarunnda.raishuuhadou?
+TRANSLATION: Sorry, I have plans. How about next week?
+ALSO ACCEPT: ごめんね、用事があるんだ。来週はどう？ / ごめん、土曜日はだめなんだ。来週はどう？ / ごめん、用事がある。来週は？
+CHECK: the reply must (1) say sorry, (2) give a reason or say Saturday doesn't work, (3) suggest next week.
+FROM LESSONS: 2, 4

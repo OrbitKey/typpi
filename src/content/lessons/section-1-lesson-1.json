@@ -1,0 +1,872 @@
+{
+  "section": {
+    "number": 1,
+    "title": "Friends"
+  },
+  "lesson": {
+    "number": 1,
+    "title": "Making plans"
+  },
+  "description": "Decide a day to meet your friend.",
+  "taskGoal": "Agree with Ren on a day, a time and a place to meet this weekend.",
+  "newWords": [
+    {
+      "text": "元気",
+      "reading": "げんき",
+      "meaning": "fine, well"
+    },
+    {
+      "text": "ひま",
+      "meaning": "free (not busy)"
+    },
+    {
+      "text": "いいね",
+      "meaning": "sounds good"
+    },
+    {
+      "text": "駅",
+      "reading": "えき",
+      "meaning": "station"
+    },
+    {
+      "text": "やった",
+      "meaning": "yay"
+    }
+  ],
+  "reviewWords": "こんにちは · うん · またね · 〜時 (じ) = o'clock (basic words most learners know)",
+  "hanaTip": "Typing tip: ん before n or a vowel needs \"nn\". That's why こんにちは is ko-nn-ni-chi-ha – three n's.",
+  "cultureTip": "Friends in Japan chat on LINE with short messages, emoji and stickers (スタンプ). Endings like だよ and ね make casual messages sound warm and friendly.",
+  "saveToPhrases": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "character": {
+        "text": "こんにちは！元気？😊",
+        "segments": [
+          {
+            "text": "こんにちは！"
+          },
+          {
+            "text": "元気",
+            "ruby": "げんき"
+          },
+          {
+            "text": "？😊"
+          }
+        ],
+        "romaji": "Konnichiwa! Genki?",
+        "translation": "Hi! How are you?"
+      },
+      "guidance": "Say hi back, and say you're good.",
+      "reply": {
+        "text": "こんにちは！元気だよ！",
+        "segments": [
+          {
+            "text": "こんにちは！"
+          },
+          {
+            "text": "元気",
+            "ruby": "げんき"
+          },
+          {
+            "text": "だよ！"
+          }
+        ],
+        "kana": "こんにちは！げんきだよ！",
+        "romaji": "Konnichiwa! Genki da yo!",
+        "keys": "konnnichiha!gennkidayo!",
+        "syllables": [
+          {
+            "kana": "こ",
+            "romaji": "ko"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "ち",
+            "romaji": "chi"
+          },
+          {
+            "kana": "は",
+            "romaji": "ha"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          },
+          {
+            "kana": "げ",
+            "romaji": "ge"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "き",
+            "romaji": "ki"
+          },
+          {
+            "kana": "だ",
+            "romaji": "da"
+          },
+          {
+            "kana": "よ",
+            "romaji": "yo"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Hi! I'm good!"
+      },
+      "alsoAccept": [
+        "元気だよ！",
+        "こんにちは、元気！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "konichiha! → こにちは！ (ん before に needs nn)"
+      ],
+      "tag": "NEW",
+      "react": {
+        "text": "よかった！",
+        "romaji": "Yokatta!",
+        "translation": "Good!"
+      }
+    },
+    {
+      "id": 2,
+      "character": {
+        "text": "週末、ひま？",
+        "segments": [
+          {
+            "text": "週末",
+            "ruby": "しゅうまつ"
+          },
+          {
+            "text": "、ひま？"
+          }
+        ],
+        "romaji": "Shūmatsu, hima?",
+        "translation": "Are you free this weekend?"
+      },
+      "guidance": "Say yeah, you're free.",
+      "reply": {
+        "text": "うん、ひまだよ！",
+        "segments": [
+          {
+            "text": "うん、ひまだよ！"
+          }
+        ],
+        "kana": "うん、ひまだよ！",
+        "romaji": "Un, hima da yo!",
+        "keys": "unn,himadayo!",
+        "syllables": [
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ひ",
+            "romaji": "hi"
+          },
+          {
+            "kana": "ま",
+            "romaji": "ma"
+          },
+          {
+            "kana": "だ",
+            "romaji": "da"
+          },
+          {
+            "kana": "よ",
+            "romaji": "yo"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Yeah, I'm free!"
+      },
+      "alsoAccept": [
+        "うん、ひま！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "pressing Space instead of the comma key – Space converts うん to 運 (luck); type , for 、"
+      ],
+      "tag": "NEW",
+      "react": null
+    },
+    {
+      "id": 3,
+      "character": {
+        "text": "土曜日はどう？",
+        "segments": [
+          {
+            "text": "土曜日",
+            "ruby": "どようび"
+          },
+          {
+            "text": "はどう？"
+          }
+        ],
+        "romaji": "Doyōbi wa dō?",
+        "translation": "How about Saturday?"
+      },
+      "guidance": "Say \"sounds good!\"",
+      "reply": {
+        "text": "いいね！",
+        "segments": [
+          {
+            "text": "いいね！"
+          }
+        ],
+        "kana": "いいね！",
+        "romaji": "Ii ne!",
+        "keys": "iine!",
+        "syllables": [
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "ね",
+            "romaji": "ne"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Sounds good!"
+      },
+      "alsoAccept": [
+        "いいよ！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "ine! → いね！ (いい has two i's)"
+      ],
+      "tag": "NEW",
+      "react": {
+        "text": "やった！",
+        "romaji": "Yatta!",
+        "translation": "Yay!"
+      }
+    },
+    {
+      "id": 4,
+      "character": {
+        "text": "何時がいい？",
+        "segments": [
+          {
+            "text": "何時",
+            "ruby": "なんじ"
+          },
+          {
+            "text": "がいい？"
+          }
+        ],
+        "romaji": "Nanji ga ii?",
+        "translation": "What time is good?"
+      },
+      "guidance": "Say 1 o'clock is good.",
+      "reply": {
+        "text": "1時がいい！",
+        "segments": [
+          {
+            "text": "1時",
+            "ruby": "いちじ"
+          },
+          {
+            "text": "がいい！"
+          }
+        ],
+        "kana": "いちじがいい！",
+        "romaji": "Ichiji ga ii!",
+        "keys": "ichijigaii!",
+        "syllables": [
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "ち",
+            "romaji": "chi"
+          },
+          {
+            "kana": "じ",
+            "romaji": "ji"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "1 o'clock is good!"
+      },
+      "alsoAccept": [
+        "一時がいい！",
+        "13時がいい！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "ichijigai! → いちじがい！ (いい has two i's)"
+      ],
+      "tag": "REVIEW",
+      "react": null
+    },
+    {
+      "id": 5,
+      "character": {
+        "text": "OK！どこで会う？",
+        "segments": [
+          {
+            "text": "OK！どこで"
+          },
+          {
+            "text": "会",
+            "ruby": "あ"
+          },
+          {
+            "text": "う？"
+          }
+        ],
+        "romaji": "Ōkē! Doko de au?",
+        "translation": "OK! Where shall we meet?"
+      },
+      "guidance": "Say at the station.",
+      "reply": {
+        "text": "駅で！",
+        "segments": [
+          {
+            "text": "駅",
+            "ruby": "えき"
+          },
+          {
+            "text": "で！"
+          }
+        ],
+        "kana": "えきで！",
+        "romaji": "Eki de!",
+        "keys": "ekide!",
+        "syllables": [
+          {
+            "kana": "え",
+            "romaji": "e"
+          },
+          {
+            "kana": "き",
+            "romaji": "ki"
+          },
+          {
+            "kana": "で",
+            "romaji": "de"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "At the station!"
+      },
+      "alsoAccept": [
+        "駅で会おう！"
+      ],
+      "choice": {
+        "kana": "えき",
+        "options": [
+          {
+            "text": "駅",
+            "meaning": "station",
+            "correct": true
+          },
+          {
+            "text": "液",
+            "meaning": "liquid",
+            "why": "液 means a liquid, not a place",
+            "correct": false
+          },
+          {
+            "text": "益",
+            "meaning": "benefit",
+            "why": "益 means a benefit or profit, not a place",
+            "correct": false
+          }
+        ]
+      },
+      "commonMistakes": [
+        "picking 液 (liquid) instead of 駅"
+      ],
+      "tag": "NEW",
+      "react": {
+        "text": "わかった！",
+        "romaji": "Wakatta!",
+        "translation": "Got it!"
+      }
+    },
+    {
+      "id": 6,
+      "character": {
+        "text": "駅の北口ね。",
+        "segments": [
+          {
+            "text": "駅",
+            "ruby": "えき"
+          },
+          {
+            "text": "の"
+          },
+          {
+            "text": "北口",
+            "ruby": "きたぐち"
+          },
+          {
+            "text": "ね。"
+          }
+        ],
+        "romaji": "Eki no kitaguchi ne.",
+        "translation": "The north exit of the station, OK?"
+      },
+      "guidance": "Say yeah.",
+      "reply": {
+        "text": "うん！",
+        "segments": [
+          {
+            "text": "うん！"
+          }
+        ],
+        "kana": "うん！",
+        "romaji": "Un!",
+        "keys": "unn!",
+        "syllables": [
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Yeah!"
+      },
+      "alsoAccept": [
+        "うん、わかった！"
+      ],
+      "choice": null,
+      "commonMistakes": [],
+      "tag": "REVIEW",
+      "react": null
+    },
+    {
+      "id": 7,
+      "character": {
+        "text": "映画も見たいな〜🎬",
+        "segments": [
+          {
+            "text": "映画",
+            "ruby": "えいが"
+          },
+          {
+            "text": "も"
+          },
+          {
+            "text": "見",
+            "ruby": "み"
+          },
+          {
+            "text": "たいな〜🎬"
+          }
+        ],
+        "romaji": "Eiga mo mitai na~",
+        "translation": "I want to see a movie too~"
+      },
+      "guidance": "Say \"yeah, sounds good!\"",
+      "reply": {
+        "text": "うん、いいね！",
+        "segments": [
+          {
+            "text": "うん、いいね！"
+          }
+        ],
+        "kana": "うん、いいね！",
+        "romaji": "Un, ii ne!",
+        "keys": "unn,iine!",
+        "syllables": [
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "ね",
+            "romaji": "ne"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Yeah, sounds good!"
+      },
+      "alsoAccept": [
+        "いいね！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "uniine! → うにいね！ (without the comma, n joins the next い – type nn or the comma)"
+      ],
+      "tag": "REVIEW",
+      "react": null
+    },
+    {
+      "id": 8,
+      "character": {
+        "text": "週末、天気いいみたい☀️",
+        "segments": [
+          {
+            "text": "週末",
+            "ruby": "しゅうまつ"
+          },
+          {
+            "text": "、"
+          },
+          {
+            "text": "天気",
+            "ruby": "てんき"
+          },
+          {
+            "text": "いいみたい☀️"
+          }
+        ],
+        "romaji": "Shūmatsu, tenki ii mitai.",
+        "translation": "Looks like nice weather this weekend."
+      },
+      "guidance": "Say \"yay!\"",
+      "reply": {
+        "text": "やった！",
+        "segments": [
+          {
+            "text": "やった！"
+          }
+        ],
+        "kana": "やった！",
+        "romaji": "Yatta!",
+        "keys": "yatta!",
+        "syllables": [
+          {
+            "kana": "や",
+            "romaji": "ya"
+          },
+          {
+            "kana": "っ",
+            "romaji": "t"
+          },
+          {
+            "kana": "た",
+            "romaji": "ta"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Yay!"
+      },
+      "alsoAccept": [
+        "やったー！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "yata! → やた！ (small っ is missing – double the t)"
+      ],
+      "tag": "NEW",
+      "react": null
+    },
+    {
+      "id": 9,
+      "character": {
+        "text": "じゃあ、土曜日の1時に駅でね！",
+        "segments": [
+          {
+            "text": "じゃあ、"
+          },
+          {
+            "text": "土曜日",
+            "ruby": "どようび"
+          },
+          {
+            "text": "の"
+          },
+          {
+            "text": "1時",
+            "ruby": "いちじ"
+          },
+          {
+            "text": "に"
+          },
+          {
+            "text": "駅",
+            "ruby": "えき"
+          },
+          {
+            "text": "でね！"
+          }
+        ],
+        "romaji": "Jā, doyōbi no ichiji ni eki de ne!",
+        "translation": "So, Saturday at 1 at the station!"
+      },
+      "guidance": "Repeat it to confirm: 1 o'clock at the station.",
+      "reply": {
+        "text": "うん、1時に駅ね！",
+        "segments": [
+          {
+            "text": "うん、"
+          },
+          {
+            "text": "1時",
+            "ruby": "いちじ"
+          },
+          {
+            "text": "に"
+          },
+          {
+            "text": "駅",
+            "ruby": "えき"
+          },
+          {
+            "text": "ね！"
+          }
+        ],
+        "kana": "うん、いちじにえきね！",
+        "romaji": "Un, ichiji ni eki ne!",
+        "keys": "unn,ichijiniekine!",
+        "syllables": [
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "ち",
+            "romaji": "chi"
+          },
+          {
+            "kana": "じ",
+            "romaji": "ji"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "え",
+            "romaji": "e"
+          },
+          {
+            "kana": "き",
+            "romaji": "ki"
+          },
+          {
+            "kana": "ね",
+            "romaji": "ne"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Yeah, 1 o'clock at the station!"
+      },
+      "alsoAccept": [
+        "うん、1時に駅で！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "unichijiniekine! → うにちじにえきね！ (without the comma, n joins the next い)"
+      ],
+      "tag": "REVIEW",
+      "tagNote": "駅, 〜時",
+      "react": null
+    },
+    {
+      "id": 10,
+      "character": {
+        "text": "じゃあ、またね〜👋",
+        "segments": [
+          {
+            "text": "じゃあ、またね〜👋"
+          }
+        ],
+        "romaji": "Jā, mata ne~",
+        "translation": "See you then~"
+      },
+      "guidance": "Say see you.",
+      "reply": {
+        "text": "またね！",
+        "segments": [
+          {
+            "text": "またね！"
+          }
+        ],
+        "kana": "またね！",
+        "romaji": "Mata ne!",
+        "keys": "matane!",
+        "syllables": [
+          {
+            "kana": "ま",
+            "romaji": "ma"
+          },
+          {
+            "kana": "た",
+            "romaji": "ta"
+          },
+          {
+            "kana": "ね",
+            "romaji": "ne"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "See you!"
+      },
+      "alsoAccept": [
+        "じゃあね！",
+        "またね〜！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "mattane! → まったね！ (no small っ in またね)"
+      ],
+      "tag": "REVIEW",
+      "react": {
+        "text": "(sends a waving sticker)"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "type": "Meaning → kanji",
+      "question": "Which one means \"station\"?",
+      "correct": "駅 (えき)",
+      "wrong": [
+        {
+          "text": "液 (えき)",
+          "why": "means \"liquid\""
+        },
+        {
+          "text": "益 (えき)",
+          "why": "means \"benefit\""
+        }
+      ],
+      "explanation": "駅 is the kanji for station. All three are read えき.",
+      "fromLesson": 1
+    },
+    {
+      "type": "Typing keys",
+      "question": "Which keys type こんにちは?",
+      "correct": "konnnichiha",
+      "wrong": [
+        {
+          "text": "konichiha",
+          "why": "gives こにちは – ん before に needs nn"
+        },
+        {
+          "text": "konnnichiwa",
+          "why": "gives こんにちわ – は is typed ha"
+        }
+      ],
+      "explanation": "こんにちは = ko-nn-ni-chi-ha.",
+      "fromLesson": 1
+    },
+    {
+      "type": "Kana → meaning",
+      "question": "Ren asks 「ひま？」. What does it mean?",
+      "correct": "Are you free?",
+      "wrong": [
+        {
+          "text": "Are you busy?",
+          "why": "that's いそがしい？"
+        },
+        {
+          "text": "Are you OK?",
+          "why": "that's 大丈夫？"
+        }
+      ],
+      "explanation": "ひま = free, not busy.",
+      "fromLesson": 1
+    }
+  ]
+}

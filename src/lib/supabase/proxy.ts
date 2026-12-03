@@ -28,7 +28,9 @@ export async function updateSession(request: NextRequest) {
   const { data } = await supabase.auth.getClaims();
   const signedIn = Boolean(data?.claims);
   const path = request.nextUrl.pathname;
-  const needsAccount = ["/pathway", "/lesson", "/chats", "/phrases", "/settings"].some(
+  // The first lesson (/lesson, /lesson/complete) and the mobile chat list are open to guests:
+  // the landing page sends new visitors straight into a lesson, and they sign up afterwards.
+  const needsAccount = ["/pathway", "/phrases", "/settings"].some(
     (prefix) => path === prefix || path.startsWith(`${prefix}/`)
   );
 

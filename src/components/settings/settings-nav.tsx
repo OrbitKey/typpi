@@ -8,7 +8,7 @@ import { useEffect, useState } from "react";
 
 import { useLocale } from "@/components/i18n/locale-provider";
 import { type MessageKey } from "@/lib/i18n";
-import { languages } from "@/lib/onboarding";
+import { languages } from "@/lib/languages";
 import { loadProfile, profileInitial } from "@/lib/profile";
 import { createClient } from "@/lib/supabase/client";
 import { cn } from "@/lib/utils";

@@ -17,8 +17,9 @@ import { LocaleProvider } from "@/components/i18n/locale-provider";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Typpi",
-  description: "Learn to type Japanese by chatting — a little at a time.",
+  title: "Typpi – Learn to type Japanese by chatting",
+  description:
+    "Practice real Japanese messages with friends, managers and landlords. Type romaji, pick the right kanji, and learn Japanese you can use in Japan. Free to try.",
 };
 
 export default function RootLayout({

@@ -1,0 +1,234 @@
+SECTION: Friends
+LESSON: 2 · Running late
+DESCRIPTION: Tell your friend you will be a little late.
+TASK GOAL: Say sorry, tell Ren you'll be about 10 minutes late, and say you're almost there.
+NEW WORDS: ごめんね = sorry · ちょっと = a little · 遅れる (おくれる) = to be late · 10分 (じゅっぷん) = 10 minutes · 着く (つく) = to arrive
+REVIEW WORDS: 駅 · うん · いいね · ありがとう
+HANA TIP: Typing tip: small っ doubles the next letter – ちょっと = cho-tto, 10分 = ju-ppu-nn. And ごめんね needs nn before ね: go-me-nn-ne.
+CULTURE TIP: Being late matters in Japan, even with friends. Send a message before the meeting time and say how many minutes you'll be late.
+SAVE TO PHRASES: 1, 2, 3, 7
+
+────────────────────────────────────────────────
+
+EXCHANGE 1
+CHARACTER SAYS: 今どこ？もう駅に着いたよ！
+READINGS: 今 = いま, 駅 = えき, 着 = つ
+ROMAJI: Ima doko? Mō eki ni tsuita yo!
+TRANSLATION: Where are you? I'm already at the station!
+LEARNER GUIDANCE: Say sorry, casually.
+LEARNER REPLY: ごめんね！
+REPLY READINGS: none
+REPLY ROMAJI: Gomen ne!
+TYPING KEYS: gomennne!
+REPLY TRANSLATION: Sorry!
+ALSO ACCEPT: ごめん！
+KANJI CHOICE: none
+COMMON MISTAKES: gomenne! → ごめんえ！ (ん before ね needs nn)
+NEW / REVIEW: NEW
+CHARACTER REACTS: none
+
+────────────────────────────────────────────────
+
+EXCHANGE 2
+CHARACTER SAYS: どうしたの？
+READINGS: none
+ROMAJI: Dō shita no?
+TRANSLATION: What happened?
+LEARNER GUIDANCE: Say you'll be a little late.
+LEARNER REPLY: ちょっと遅れる！
+REPLY READINGS: 遅 = おく
+REPLY ROMAJI: Chotto okureru!
+TYPING KEYS: chottookureru!
+REPLY TRANSLATION: I'll be a little late!
+ALSO ACCEPT: ごめん、ちょっと遅れる！
+KANJI CHOICE: (おくれる)
+✔ 遅れる — to be late
+✘ 送れる — can send — 送 is "send", not "late"
+✘ 後れる — to fall behind — used for progress, not for time
+COMMON MISTAKES: chotookureru! → ちょとおくれる！ (small っ is missing – double the t)
+NEW / REVIEW: NEW
+CHARACTER REACTS: そっか！ / Sokka! / I see!
+
+────────────────────────────────────────────────
+
+EXCHANGE 3
+CHARACTER SAYS: 何分くらい？
+READINGS: 何分 = なんぷん
+ROMAJI: Nanpun kurai?
+TRANSLATION: About how many minutes?
+LEARNER GUIDANCE: Say about 10 minutes.
+LEARNER REPLY: 10分くらい！
+REPLY READINGS: 10分 = じゅっぷん
+REPLY ROMAJI: Juppun kurai!
+TYPING KEYS: juppunnkurai!
+REPLY TRANSLATION: About 10 minutes!
+ALSO ACCEPT: 10分！ / 10分くらい！(10分 read as じっぷん)
+KANJI CHOICE: none
+COMMON MISTAKES: juupunnkurai! → じゅうぷんくらい！ (じゅうぷん is wrong – 10分 has a small っ)
+NEW / REVIEW: NEW
+CHARACTER REACTS: none
+
+────────────────────────────────────────────────
+
+EXCHANGE 4
+CHARACTER SAYS: 電車？
+READINGS: 電車 = でんしゃ
+ROMAJI: Densha?
+TRANSLATION: Is it the train?
+LEARNER GUIDANCE: Say yeah, it's running late.
+LEARNER REPLY: うん、遅れてる。
+REPLY READINGS: 遅 = おく
+REPLY ROMAJI: Un, okureteru.
+TYPING KEYS: unn,okureteru.
+REPLY TRANSLATION: Yeah, it's late.
+ALSO ACCEPT: うん、電車が遅れてる。
+KANJI CHOICE: none
+COMMON MISTAKES: unokureteru. → うのくれてる。 (without the comma, n joins the next お)
+NEW / REVIEW: REVIEW (遅れる)
+CHARACTER REACTS: none
+
+────────────────────────────────────────────────
+
+EXCHANGE 5
+CHARACTER SAYS: 大丈夫！カフェで待ってるね☕
+READINGS: 大丈夫 = だいじょうぶ, 待 = ま
+ROMAJI: Daijōbu! Kafe de matteru ne.
+TRANSLATION: No problem! I'll wait at the café.
+LEARNER GUIDANCE: Say thanks.
+LEARNER REPLY: ありがとう！
+REPLY READINGS: none
+REPLY ROMAJI: Arigatō!
+TYPING KEYS: arigatou!
+REPLY TRANSLATION: Thanks!
+ALSO ACCEPT: ありがとう、ごめんね！
+KANJI CHOICE: none
+COMMON MISTAKES: arigato! → ありがと！ (the long う is missing)
+NEW / REVIEW: REVIEW
+CHARACTER REACTS: none
+
+────────────────────────────────────────────────
+
+EXCHANGE 6
+CHARACTER SAYS: 何か飲む？
+READINGS: 何 = なに, 飲 = の
+ROMAJI: Nanika nomu?
+TRANSLATION: Want something to drink?
+LEARNER GUIDANCE: Say coffee would be great.
+LEARNER REPLY: コーヒーがいい！
+REPLY READINGS: none
+REPLY ROMAJI: Kōhī ga ii!
+TYPING KEYS: ko-hi-gaii!
+REPLY TRANSLATION: Coffee would be great!
+ALSO ACCEPT: コーヒー！
+KANJI CHOICE: none
+COMMON MISTAKES: ko-higaii! → こーひがいい！ (the last ー is missing – コーヒー has two)
+NEW / REVIEW: REVIEW (いい)
+CHARACTER REACTS: OK！ / Ōkē! / OK!
+
+────────────────────────────────────────────────
+
+EXCHANGE 7
+CHARACTER SAYS: あと何分？
+READINGS: 何分 = なんぷん
+ROMAJI: Ato nanpun?
+TRANSLATION: How many more minutes?
+LEARNER GUIDANCE: Say you'll arrive soon.
+LEARNER REPLY: もうすぐ着く！
+REPLY READINGS: 着 = つ
+REPLY ROMAJI: Mō sugu tsuku!
+TYPING KEYS: mousugutsuku!
+REPLY TRANSLATION: I'll be there soon!
+ALSO ACCEPT: もうすぐ！
+KANJI CHOICE: (つく)
+✔ 着く — to arrive
+✘ 付く — to be attached — 付 is for things that stick to something
+✘ 突く — to poke — 突 is "poke", not arriving
+COMMON MISTAKES: mosugutsuku! → もすぐつく！ (the long う in もう is missing)
+NEW / REVIEW: NEW
+CHARACTER REACTS: none
+
+────────────────────────────────────────────────
+
+EXCHANGE 8
+CHARACTER SAYS: あ、見えた！👋
+READINGS: 見 = み
+ROMAJI: A, mieta!
+TRANSLATION: Oh, I can see you!
+LEARNER GUIDANCE: Say sorry again.
+LEARNER REPLY: ごめんね！
+REPLY READINGS: none
+REPLY ROMAJI: Gomen ne!
+TYPING KEYS: gomennne!
+REPLY TRANSLATION: Sorry!
+ALSO ACCEPT: ごめん！
+KANJI CHOICE: none
+COMMON MISTAKES: gomenne! → ごめんえ！ (ん before ね needs nn)
+NEW / REVIEW: REVIEW (ごめんね)
+CHARACTER REACTS: ぜんぜん大丈夫だよ😊 / Zenzen daijōbu da yo. / It's totally fine.
+
+────────────────────────────────────────────────
+
+EXCHANGE 9
+CHARACTER SAYS: コーヒー、買っといたよ。
+READINGS: 買 = か
+ROMAJI: Kōhī, kattoita yo.
+TRANSLATION: I bought you a coffee.
+LEARNER GUIDANCE: Say thanks.
+LEARNER REPLY: ありがとう！
+REPLY READINGS: none
+REPLY ROMAJI: Arigatō!
+TYPING KEYS: arigatou!
+REPLY TRANSLATION: Thanks!
+ALSO ACCEPT: やった、ありがとう！
+KANJI CHOICE: none
+COMMON MISTAKES: arigato! → ありがと！ (the long う is missing)
+NEW / REVIEW: REVIEW
+CHARACTER REACTS: none
+
+────────────────────────────────────────────────
+
+EXCHANGE 10
+CHARACTER SAYS: じゃあ、行こう！
+READINGS: 行 = い
+ROMAJI: Jā, ikō!
+TRANSLATION: OK, let's go!
+LEARNER GUIDANCE: Say "sounds good!"
+LEARNER REPLY: いいね！
+REPLY READINGS: none
+REPLY ROMAJI: Ii ne!
+TYPING KEYS: iine!
+REPLY TRANSLATION: Sounds good!
+ALSO ACCEPT: うん！
+KANJI CHOICE: none
+COMMON MISTAKES: ine! → いね！ (いい has two i's)
+NEW / REVIEW: REVIEW
+CHARACTER REACTS: 😄
+
+────────────────────────────────────────────────
+
+QUIZ QUESTION 1
+TYPE: Meaning → kanji
+QUESTION: Which one means "to be late"?
+CORRECT: 遅れる (おくれる)
+WRONG 1: 送れる (おくれる) — means "can send"
+WRONG 2: 後れる (おくれる) — means "to fall behind"
+EXPLANATION: 遅 is the kanji for "late".
+FROM LESSON: 2
+
+QUIZ QUESTION 2
+TYPE: Typing keys
+QUESTION: Which keys type ごめんね?
+CORRECT: gomennne
+WRONG 1: gomenne — gives ごめんえ – nn makes ん, then e makes え
+WRONG 2: gomene — gives ごめね – the ん is missing
+EXPLANATION: ん before ね: type nn, then ne.
+FROM LESSON: 2
+
+QUIZ QUESTION 3
+TYPE: Kanji → reading
+QUESTION: 10分 is read…?
+CORRECT: じゅっぷん
+WRONG 1: じゅうぷん — 10分 has a small っ, not a long う
+WRONG 2: じゅうふん — after じゅっ, 分 becomes ぷん
+EXPLANATION: 10分 = じゅっぷん (じっぷん is also OK).
+FROM LESSON: 2

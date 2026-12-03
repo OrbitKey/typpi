@@ -15,7 +15,7 @@ export const plans: {
     id: "free",
     name: "Free",
     price: "$0",
-    description: "3 demo lessons in Work",
+    description: "3 free lessons",
     features: [],
     cta: "Current plan",
   },

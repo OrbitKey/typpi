@@ -10,7 +10,7 @@ import { Logo } from "@/components/brand/logo";
 import { Avatar } from "@/components/chat/avatar";
 import { GuideBubble } from "@/components/chat/bubbles";
 import { useLocale } from "@/components/i18n/locale-provider";
-import { ChoiceGroup } from "@/components/onboarding/choice-cards";
+import { ChoiceGroup } from "@/components/ui/choice-cards";
 import { Label } from "@/components/ui/label";
 import { Stars } from "@/components/ui/stars";
 import { Switch } from "@/components/ui/switch";
@@ -25,7 +25,7 @@ const goals = ["5", "10", "15"] as const;
 /** D-ACC-01…04 · Save your progress → email → magic link → daily goal */
 export default function SignupPage() {
   const router = useRouter();
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
   const [step, setStep] = useState<Step>("start");
   const [email, setEmail] = useState("");
   const [emailError, setEmailError] = useState("");
@@ -45,6 +45,10 @@ export default function SignupPage() {
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     const failed = params.get("error") === "auth";
+    // "Log in" (landing page, sign-up): returning learners go straight to the email step.
+    // The magic link signs in existing accounts and creates new ones.
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- reads the URL once on the client
+    if (params.get("login") === "1") setStep("email");
     const supabase = createClient();
     supabase.auth.getUser().then(async ({ data }) => {
       if (!data.user) {
@@ -129,19 +133,8 @@ export default function SignupPage() {
       reminder_time: time,
     };
 
-    try {
-      const saved = JSON.parse(sessionStorage.getItem("typpi.onboarding") ?? "null");
-      if (saved && typeof saved === "object") {
-        if (typeof saved.language === "string") patch.language = saved.language;
-        if (saved.purpose === "work" || saved.purpose === "daily") patch.purpose = saved.purpose;
-        if (saved.level === "never" || saved.level === "little" || saved.level === "confident") {
-          patch.level = saved.level;
-        }
-        if (saved.travelNotify === true) patch.travel_notify = true;
-      }
-    } catch {
-      // Onboarding was never stored in this tab.
-    }
+    // The guide language chosen in the lesson (or guessed from the browser).
+    patch.language = locale;
 
     let { error } = await supabase.from("profiles").update(patch).eq("id", user.id);
     if (error && patch.travel_notify) {
@@ -382,7 +375,7 @@ export default function SignupPage() {
               </p>
               <p className="text-sm text-text-primary">
                 {t("signHaveAccount")}{" "}
-                <a href="#" className="font-semibold text-text-accent md:font-bold md:text-text-primary md:underline md:underline-offset-2">{t("signLogIn")}</a>
+                <Link href="/signup?login=1" onClick={() => setStep("email")} className="font-semibold text-text-accent md:font-bold md:text-text-primary md:underline md:underline-offset-2">{t("signLogIn")}</Link>
               </p>
             </>
           )}

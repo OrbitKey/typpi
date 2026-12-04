@@ -15,6 +15,7 @@ import { Label } from "@/components/ui/label";
 import { Stars } from "@/components/ui/stars";
 import { Switch } from "@/components/ui/switch";
 import { characters } from "@/lib/characters";
+import { flushGuestProgress } from "@/lib/guest-progress";
 import { createClient } from "@/lib/supabase/client";
 import { cn } from "@/lib/utils";
 
@@ -69,6 +70,7 @@ export default function SignupPage() {
         return;
       }
       if (typeof profile.daily_goal_minutes === "number") {
+        await flushGuestProgress();
         router.replace("/pathway");
         return;
       }
@@ -147,6 +149,7 @@ export default function SignupPage() {
       setEmailError(error.message);
       return;
     }
+    await flushGuestProgress();
     router.push("/pathway");
   };
 

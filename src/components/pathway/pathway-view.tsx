@@ -11,7 +11,7 @@ import { PlansDialog } from "@/components/plans/plans-dialog";
 import { Stars } from "@/components/ui/stars";
 import { characters } from "@/lib/characters";
 import type { MessageKey } from "@/lib/i18n";
-import { isPlayableLesson, lockedSections, workLessons } from "@/lib/pathway";
+import { friendsLessons, isPlayableLesson, lessonHref, lockedSections, sectionReviewHref } from "@/lib/pathway";
 import { syncBillingPlan } from "@/lib/billing";
 import { type PlanId } from "@/lib/plans";
 import { loadProfile } from "@/lib/profile";
@@ -37,9 +37,9 @@ export function PathwayView() {
   const [workOpen, setWorkOpen] = useState(true);
   const [showDone, setShowDone] = useState(false);
   const [plansOpen, setPlansOpen] = useState(false);
-  const yuki = characters.yuki;
+  const ren = characters.renFriend;
   const { t } = useLocale();
-  const titled = (lesson: (typeof workLessons)[number]) => {
+  const titled = (lesson: (typeof friendsLessons)[number]) => {
     const keys = lessonCopy[lesson.id];
     return keys ? { ...lesson, title: t(keys.title), subtitle: t(keys.subtitle) } : lesson;
   };
@@ -82,7 +82,7 @@ export function PathwayView() {
       setStarsById(byId);
       setXp(progress.reduce((sum, row) => sum + row.xp, 0));
       let doneCount = 0;
-      for (const lesson of workLessons) {
+      for (const lesson of friendsLessons) {
         if (!byId[lesson.id] && byId[lesson.id] !== 0) break;
         doneCount += 1;
       }
@@ -109,13 +109,13 @@ export function PathwayView() {
     };
   }, []);
 
-  const lessons = workLessons.map(titled);
+  const lessons = friendsLessons.map(titled);
   const workComplete = completed >= lessons.length;
   const sectionTotal = 1 + lockedSections.length;
   const sectionCurrent = workComplete ? 2 : 1;
-  const sectionLabel = workComplete ? t("secHome") : t("pathWork");
+  const sectionLabel = workComplete ? t("pathPartTime") : t("pathFriends");
   const next = lessons[Math.min(completed, Math.max(lessons.length - 1, 0))];
-  const nextLocked = !workComplete && free && !!next.paid && completed < workLessons.length;
+  const nextLocked = !workComplete && free && !!next.paid && completed < friendsLessons.length;
   const lessonIndex = Math.min(completed + 1, lessons.length);
   const doneLessons = lessons.slice(0, completed).map((lesson) => ({
     ...lesson,
@@ -189,8 +189,8 @@ export function PathwayView() {
           >
             <div className="flex min-w-0 items-center gap-3 md:contents">
             <span className="relative">
-              <Avatar src={yuki.avatar} alt={yuki.name} size={44} className="md:hidden" />
-              <Avatar src={yuki.avatar} alt="" size={56} className="hidden md:inline-flex" />
+              <Avatar src={ren.avatar} alt={ren.name} size={44} className="md:hidden" />
+              <Avatar src={ren.avatar} alt="" size={56} className="hidden md:inline-flex" />
               {!nextLocked && (
                 <span className="absolute -right-0.5 -bottom-0.5 size-3.5 rounded-full border-2 border-white bg-success" />
               )}
@@ -198,14 +198,14 @@ export function PathwayView() {
             <div className="min-w-0 flex-1">
               <p className="font-display text-xs leading-4 font-semibold tracking-[0.6px] text-brand-secondary-text uppercase">{t("upNext")}</p>
               <h2 className="flex items-center gap-1.5 pt-1 font-display text-[17px] leading-6 font-semibold text-text-primary">
-                {workComplete ? t("secCompleteTitle", { section: t("pathWork") }) : next.title}
+                {workComplete ? t("pathSectionReview") : next.title}
                 {nextLocked && <Lock className="size-3.5 text-text-secondary" aria-label={t("pathLocked")} />}
               </h2>
               <p className="flex items-center gap-1.5 pt-0.5 text-[13px] leading-5 text-text-secondary">
-                {t("pathWork")} <span aria-hidden className="text-slate-300">•</span>{" "}
+                {t("pathFriends")} <span aria-hidden className="text-slate-300">•</span>{" "}
                 {workComplete
-                  ? t("pathOfLessons", { done: String(completed), total: String(workLessons.length) })
-                  : t("pathLessonOf", { current: String(lessonIndex), total: String(workLessons.length) })}
+                  ? t("pathOfLessons", { done: String(completed), total: String(friendsLessons.length) })
+                  : t("pathLessonOf", { current: String(lessonIndex), total: String(friendsLessons.length) })}
                 {!workComplete && typeof next.minutes === "number" && (
                   <>
                     <span aria-hidden className="text-slate-300">•</span>
@@ -217,7 +217,7 @@ export function PathwayView() {
             </div>
             {workComplete ? (
               <Link
-                href="/pathway/complete"
+                href={sectionReviewHref()}
                 className="flex h-12 w-full items-center justify-center gap-2 rounded-[12px] bg-brand-primary px-6 font-display text-[15px] font-medium text-white outline-none hover:bg-brand-primary/90 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 md:h-11 md:w-auto"
               >
                 {t("continue")}
@@ -234,7 +234,7 @@ export function PathwayView() {
               </button>
             ) : isPlayableLesson(next.id) ? (
               <Link
-                href="/lesson"
+                href={lessonHref(next.id)}
                 className="flex h-12 w-full items-center justify-center gap-2 rounded-[12px] bg-brand-primary px-6 font-display text-[15px] font-medium text-white outline-none hover:bg-brand-primary/90 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 md:h-11 md:w-auto"
               >
                 {t("continue")}
@@ -260,41 +260,41 @@ export function PathwayView() {
             {/* Section 1: Work */}
             <article className="overflow-hidden rounded-[20px] border border-line bg-white">
               <header className={cn("flex items-center gap-3 px-4 md:gap-4 md:px-6", free ? "py-4" : "py-4 md:py-6")}>
-                <Avatar src={yuki.avatar} alt={yuki.name} size={free ? 40 : 48} />
+                <Avatar src={ren.avatar} alt={ren.name} size={free ? 40 : 48} />
                 <div className="min-w-0 flex-1">
                   <p className="flex items-center gap-2">
-                    <span className="font-display text-[17px] leading-6 font-semibold text-text-primary">{t("pathWork")}</span>
+                    <span className="font-display text-[17px] leading-6 font-semibold text-text-primary">{t("pathFriends")}</span>
                     {!workComplete && (
                       <span className="rounded-full bg-brand-primary px-2 py-0.5 font-display text-[11px] leading-4 font-semibold tracking-[0.3px] text-white">
                         {t("current")}
                       </span>
                     )}
                   </p>
-                  <p className="truncate text-[13px] leading-5 text-text-secondary">{t("pathRoleAfter", { name: yuki.name, role: t("secManager") })}</p>
+                  <p className="truncate text-[13px] leading-5 text-text-secondary">{t("pathRoleAfter", { name: ren.name, role: t("secFriend") })}</p>
                 </div>
                 <div className={cn("flex items-center gap-2", !free && "flex-col items-end gap-1")}>
                   {!free && (
                     <span className="font-display text-xs font-semibold text-text-primary">
-                      <span className="md:hidden">{completed}/{workLessons.length}</span>
-                      <span className="hidden md:inline">{t("pathOfLessons", { done: String(completed), total: String(workLessons.length) })}</span>
+                      <span className="md:hidden">{completed}/{friendsLessons.length}</span>
+                      <span className="hidden md:inline">{t("pathOfLessons", { done: String(completed), total: String(friendsLessons.length) })}</span>
                     </span>
                   )}
                   <span
                     role="progressbar"
-                    aria-label={t("pathWorkProgress")}
+                    aria-label={t("pathFriendsProgress")}
                     aria-valuemin={0}
-                    aria-valuemax={workLessons.length}
+                    aria-valuemax={friendsLessons.length}
                     aria-valuenow={completed}
                     className="block h-1 w-10 overflow-hidden rounded-full bg-surface-tint md:w-24"
                   >
                     <span
                       className="block h-full rounded-full bg-brand-primary"
-                      style={{ width: `${(completed / workLessons.length) * 100}%` }}
+                      style={{ width: `${(completed / friendsLessons.length) * 100}%` }}
                     />
                   </span>
                   {free && (
                     <span className="font-display text-[13px] text-text-secondary">
-                      {t("pathOfTotal", { done: String(completed), total: String(workLessons.length) })}
+                      {t("pathOfTotal", { done: String(completed), total: String(friendsLessons.length) })}
                     </span>
                   )}
                 </div>
@@ -341,7 +341,7 @@ export function PathwayView() {
                           {doneLessons.map((l) => (
                             <li key={l.id} className="flex items-center justify-between text-[13px] text-text-secondary">
                               {isPlayableLesson(l.id) ? (
-                                <Link href="/lesson" className="rounded-sm outline-none hover:underline focus-visible:ring-2 focus-visible:ring-ring">
+                                <Link href={lessonHref(l.id)} className="rounded-sm outline-none hover:underline focus-visible:ring-2 focus-visible:ring-ring">
                                   {l.title}
                                 </Link>
                               ) : (
@@ -373,18 +373,38 @@ export function PathwayView() {
                         status={i < completed ? "done" : i === completed ? "current" : "locked"}
                       />
                     ))}
-                    <li className="flex items-center gap-4 rounded-2xl bg-surface-page px-4 py-3 md:bg-transparent" aria-label={t("pathReviewLocked")}>
-                      <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-action-accent/10 text-brand-secondary-text">
-                        <Trophy className="size-3.5" aria-hidden />
-                      </span>
-                      <span className="flex-1">
-                        <span className="block text-[15px] leading-5 text-text-primary">{t("pathSectionReview")}</span>
-                        <span className="block font-display text-xs font-medium text-text-primary">
-                          {t("pathReviewSub")}
+                    {completed >= friendsLessons.length ? (
+                      <li>
+                        <Link
+                          href={sectionReviewHref()}
+                          className="flex items-center gap-4 rounded-2xl bg-surface-page px-4 py-3 outline-none focus-visible:ring-2 focus-visible:ring-ring md:bg-transparent md:hover:bg-surface-page"
+                        >
+                          <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-action-accent/10 text-brand-secondary-text">
+                            <Trophy className="size-3.5" aria-hidden />
+                          </span>
+                          <span className="flex-1">
+                            <span className="block text-[15px] leading-5 text-text-primary">{t("pathSectionReview")}</span>
+                            <span className="block font-display text-xs font-medium text-text-primary">
+                              {t("pathReviewSub")}
+                            </span>
+                          </span>
+                          <ArrowRight className="size-4 text-text-primary" aria-hidden />
+                        </Link>
+                      </li>
+                    ) : (
+                      <li className="flex items-center gap-4 rounded-2xl bg-surface-page px-4 py-3 md:bg-transparent" aria-label={t("pathReviewLocked")}>
+                        <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-action-accent/10 text-brand-secondary-text">
+                          <Trophy className="size-3.5" aria-hidden />
                         </span>
-                      </span>
-                      <Lock className="size-4 text-text-primary" aria-hidden />
-                    </li>
+                        <span className="flex-1">
+                          <span className="block text-[15px] leading-5 text-text-primary">{t("pathSectionReview")}</span>
+                          <span className="block font-display text-xs font-medium text-text-primary">
+                            {t("pathReviewSub")}
+                          </span>
+                        </span>
+                        <Lock className="size-4 text-text-primary" aria-hidden />
+                      </li>
+                    )}
                   </ol>
                 ))}
             </article>
@@ -408,7 +428,7 @@ export function PathwayView() {
                     </p>
                   </div>
                   <span className="flex items-center gap-2 font-display text-[13px] text-text-secondary">
-                    {s.id === "home" ? t("secFinishWork") : t("pathLocked")}
+                    {t(s.hint)}
                     <Lock className="size-4" aria-hidden />
                   </span>
                 </article>
@@ -463,17 +483,17 @@ const lessonCopy: Record<string, { title: MessageKey; subtitle: MessageKey }> = 
 };
 
 const sectionTitle: Record<string, MessageKey> = {
+  "part-time": "pathPartTime",
+  work: "pathWork",
   home: "secHome",
   health: "secHealth",
-  coworkers: "secCoworkers",
-  city: "secCity",
 };
 
 const sectionRole: Record<string, MessageKey> = {
+  "part-time": "secCafeLead",
+  work: "secManager",
   home: "secLandlord",
   health: "secDoctor",
-  coworkers: "secColleague",
-  city: "secClerk",
 };
 
 function partOfDayFor(now: Date): PartOfDay {
@@ -539,7 +559,7 @@ function LessonRow({
   return (
     <li>
       {playable || replay ? (
-        <Link href="/lesson" className={cn(base, playable ? "border border-draft-line bg-surface-tint" : "hover:bg-surface-page")}>
+        <Link href={lessonHref(lesson.id ?? "")} className={cn(base, playable ? "border border-draft-line bg-surface-tint" : "hover:bg-surface-page")}>
           {body}
         </Link>
       ) : (
@@ -579,7 +599,7 @@ function UpcomingRow({ id, title, subtitle, current }: { id: string; title: stri
   return (
     <li>
       {playable ? (
-        <Link href="/lesson" className={className}>
+        <Link href={lessonHref(id)} className={className}>
           {row}
         </Link>
       ) : (

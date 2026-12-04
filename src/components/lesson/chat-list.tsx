@@ -11,6 +11,8 @@ export function ChatList({
   scenarioProgress,
   progressLabel,
   activePreview = "Your manager",
+  activeName = characters.yuki.name,
+  activeAvatar = characters.yuki.avatar,
   done = false,
 }: {
   unit: string;
@@ -20,6 +22,8 @@ export function ChatList({
   progressLabel?: string;
   /** Second line of the active chat, e.g. "✓ Done" after the lesson */
   activePreview?: string;
+  activeName?: string;
+  activeAvatar?: string;
   /** Lesson finished: green "Done" chip + check badge */
   done?: boolean;
 }) {
@@ -44,8 +48,8 @@ export function ChatList({
           status="online"
         />
         <ChatRow
-          name={characters.yuki.name}
-          avatar={characters.yuki.avatar}
+          name={activeName}
+          avatar={activeAvatar}
           preview={activePreview}
           status="unread"
           active

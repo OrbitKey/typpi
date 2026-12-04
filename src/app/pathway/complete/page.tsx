@@ -9,14 +9,14 @@ import { AppRail } from "@/components/app/app-rail";
 import { Avatar } from "@/components/chat/avatar";
 import { useLocale } from "@/components/i18n/locale-provider";
 import { characters } from "@/lib/characters";
-import { workLessons } from "@/lib/pathway";
+import { friendsLessons } from "@/lib/pathway";
 import { loadLessonProgress } from "@/lib/progress";
 
 const starsPerLesson = 3;
 
 /** D-PTH-03 · Section complete: Work. Opens only after every Work lesson is finished. */
 export default function SectionCompletePage() {
-  const yuki = characters.yuki;
+  const ren = characters.renFriend;
   const { t } = useLocale();
   const router = useRouter();
   const [stats, setStats] = useState<{ xp: number; stars: number; lessons: number } | null>(null);
@@ -26,8 +26,8 @@ export default function SectionCompletePage() {
     loadLessonProgress().then((rows) => {
       if (cancelled) return;
       const byId = new Map(rows.map((row) => [row.lesson_id, row]));
-      const done = workLessons.filter((lesson) => byId.has(lesson.id));
-      if (done.length < workLessons.length) {
+      const done = friendsLessons.filter((lesson) => byId.has(lesson.id));
+      if (done.length < friendsLessons.length) {
         router.replace("/pathway");
         return;
       }
@@ -54,7 +54,7 @@ export default function SectionCompletePage() {
             <span className="relative">
               <span aria-hidden className="absolute -inset-1 rounded-full bg-action-accent/15 motion-safe:animate-pulse" />
               <span className="relative block rounded-full border-[3px] border-action-accent">
-                <Avatar src={yuki.avatar} alt={yuki.name} size={90} />
+                <Avatar src={ren.avatar} alt={ren.name} size={90} />
               </span>
               <span className="absolute -bottom-2 left-1/2 flex size-8 -translate-x-1/2 items-center justify-center rounded-full border-2 border-white bg-action-accent text-white">
                 <Award className="size-4" aria-hidden />
@@ -62,7 +62,7 @@ export default function SectionCompletePage() {
             </span>
 
             <h1 className="pt-7 font-display text-[28px] leading-9 font-bold text-ink">
-              {t("secCompleteTitle", { section: t("pathWork") })}
+              {t("secCompleteTitle", { section: t("pathFriends") })}
             </h1>
             <p className="pt-2 text-[15px] leading-6 text-text-secondary">{t("secCompleteBody")}</p>
 
@@ -73,7 +73,7 @@ export default function SectionCompletePage() {
               </span>
               <span aria-hidden className="text-slate-300">•</span>
               <span>
-                {stats.stars} / {workLessons.length * starsPerLesson} <span className="text-action-accent">★</span>
+                {stats.stars} / {friendsLessons.length * starsPerLesson} <span className="text-action-accent">★</span>
               </span>
               <span aria-hidden className="text-slate-300">•</span>
               <span className="flex items-center gap-1 font-medium">
@@ -84,10 +84,10 @@ export default function SectionCompletePage() {
 
             <div className="flex w-full max-w-[360px] flex-col items-center gap-3 pt-6">
               <Link
-                href="/pathway#section-home"
+                href="/pathway#section-part-time"
                 className="flex h-[46px] w-full items-center justify-center gap-2 rounded-[12px] bg-brand-primary font-display text-[15px] font-medium text-white outline-none hover:bg-brand-primary/90 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
               >
-                {t("secCompleteNext", { section: t("secHome") })}
+                {t("secCompleteNext", { section: t("pathPartTime") })}
                 <ArrowRight className="size-4" aria-hidden />
               </Link>
               <Link

@@ -1,42 +1,50 @@
 import type { CharacterId } from "@/lib/characters";
+import type { MessageKey } from "@/lib/i18n";
 
-/* Pathway content (D-PTH-01/02). Greeting, XP and stars are sample data. */
+/* Pathway content. Friends lessons 1–5 are playable. Later sections are titles until their lessons exist. */
 export type LessonStatus = "done" | "current" | "locked" | "upgrade";
 
 export type PathLesson = {
   id: string;
   title: string;
   subtitle: string;
-  /** Lessons 4–6 need a paid plan */
+  /** Needs a paid plan. Friends lessons 4 and 5. */
   paid?: boolean;
-  /** Set only when the lesson script exists. Other rows have no duration yet. */
+  /** Set only when a duration is known. */
   minutes?: number;
 };
 
-/** Lessons that have a playable chat. The others are titles on the path only. */
+/** Lessons that have a playable chat. */
 export function isPlayableLesson(id: string) {
-  return id === "running-late";
+  return /^1-[1-5]$/.test(id);
 }
 
-export const workLessons: PathLesson[] = [
-  { id: "running-late", title: "Running late", subtitle: "Apologizing politely", minutes: 3 },
-  { id: "day-off", title: "Asking for a day off", subtitle: "Negotiating dates & requesting permissions" },
-  // TODO(copy): subtitle for "Changing a shift" isn't in Figma
-  { id: "changing-shift", title: "Changing a shift", subtitle: "Swapping shifts with a coworker" },
-  { id: "calling-in-sick", title: "Calling in sick", subtitle: "Formal notification to manager", paid: true },
-  { id: "asking-a-question", title: "Asking a question", subtitle: "Clarifying task instructions", paid: true },
-  { id: "thanking-manager", title: "Thanking your manager", subtitle: "Appreciation & closing conversations", paid: true },
+/** `/lesson/1/2` for a lesson id `1-2`. */
+export function lessonHref(id: string) {
+  const match = /^(\d+)-(\d+)$/.exec(id);
+  return match ? `/lesson/${match[1]}/${match[2]}` : "/lesson";
+}
+
+/** Friends section review. Other sections have no review file yet. */
+export function sectionReviewHref(section = 1) {
+  return `/lesson/${section}/review`;
+}
+
+export const friendsLessons: PathLesson[] = [
+  { id: "1-1", title: "Making plans", subtitle: "Agree on a day to meet" },
+  { id: "1-2", title: "Running late", subtitle: "Tell a friend you'll be late" },
+  { id: "1-3", title: "Inviting a friend", subtitle: "Invite them to lunch" },
+  { id: "1-4", title: "Saying no", subtitle: "Say a day doesn't work", paid: true },
+  { id: "1-5", title: "Sharing good news", subtitle: "Tell them your good news", paid: true },
 ];
 
 export const lockedSections: {
   id: string;
-  title: string;
   character: CharacterId;
-  description: string;
-  hint: string;
+  hint: MessageKey;
 }[] = [
-  { id: "home", title: "Home", character: "keiko", description: "Keiko Sato, your landlord", hint: "Finish Work to unlock" },
-  { id: "health", title: "Health", character: "drMori", description: "Dr. Mori, your doctor", hint: "Locked" },
-  { id: "coworkers", title: "Coworkers", character: "ren", description: "Ren Suzuki, your colleague", hint: "Locked" },
-  { id: "city", title: "City life", character: "ito", description: "Mr. Ito, city hall clerk", hint: "Locked" },
+  { id: "part-time", character: "daichi", hint: "pathComingSoon" },
+  { id: "work", character: "yuki", hint: "pathComingSoon" },
+  { id: "home", character: "keiko", hint: "pathComingSoon" },
+  { id: "health", character: "drMori", hint: "pathComingSoon" },
 ];

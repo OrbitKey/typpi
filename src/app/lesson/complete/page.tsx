@@ -2,8 +2,8 @@
 
 import { ArrowRight, Bookmark, BookmarkCheck, Check } from "lucide-react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
+import { Suspense, useEffect, useState } from "react";
 
 import { AppRail } from "@/components/app/app-rail";
 import { Avatar } from "@/components/chat/avatar";
@@ -13,48 +13,88 @@ import { LessonHeader } from "@/components/lesson/lesson-header";
 import { PlansDialog } from "@/components/plans/plans-dialog";
 import { StripeReturn } from "@/components/plans/stripe-return";
 import { Stars } from "@/components/ui/stars";
+import type { QuizQuestion } from "@/content/lessons/types";
 import { characters } from "@/lib/characters";
+import { getContentLesson } from "@/lib/lesson-content";
 import { runningLate as lesson } from "@/lib/lesson";
 import { syncBillingPlan } from "@/lib/billing";
 import { loadProfile } from "@/lib/profile";
 import type { PlanId } from "@/lib/plans";
+import { lessonPhraseId, persistLessonResult, resultStars } from "@/lib/guest-progress";
 import { cultureTipPhraseId, loadSavedPhraseIds, setPhraseSaved } from "@/lib/saved-phrases";
-import { createClient } from "@/lib/supabase/client";
 import { cn } from "@/lib/utils";
 
-type Option = { base: string; ruby: string; rest: string; correct: boolean };
+type Option = { text: string; correct: boolean; base?: string; ruby?: string; rest?: string };
 
-/* Q1 is designed in Figma; Q2–Q3 are TODO(copy) — confirm with the owner. */
-const questions: { question: string; options: Option[] }[] = [
+/* The old Running late quiz. Shown only when this page is opened without a lesson. */
+const fallbackQuestions: { question: string; options: Option[] }[] = [
   {
     question: "Which one means \"to be late\"?",
-    options: lesson.kanjiOptions.map((o) => ({ base: o.kanji[0], ruby: "おく", rest: o.kanji.slice(1), correct: o.correct })),
+    options: lesson.kanjiOptions.map((o) => ({
+      text: o.kanji,
+      base: o.kanji[0],
+      ruby: "おく",
+      rest: o.kanji.slice(1),
+      correct: o.correct,
+    })),
   },
   {
     question: "Which one means \"10 minutes\"?",
     options: [
-      { base: "10分", ruby: "じゅっぷん", rest: "", correct: true },
-      { base: "10時", ruby: "じゅうじ", rest: "", correct: false },
-      { base: "10日", ruby: "とおか", rest: "", correct: false },
+      { text: "10分", base: "10分", ruby: "じゅっぷん", rest: "", correct: true },
+      { text: "10時", base: "10時", ruby: "じゅうじ", rest: "", correct: false },
+      { text: "10日", base: "10日", ruby: "とおか", rest: "", correct: false },
     ],
   },
   {
     question: "Which one means \"What time?\"",
     options: [
-      { base: "何時", ruby: "なんじ", rest: "", correct: true },
-      { base: "何分", ruby: "なんぷん", rest: "", correct: false },
-      { base: "今日", ruby: "きょう", rest: "", correct: false },
+      { text: "何時", base: "何時", ruby: "なんじ", rest: "", correct: true },
+      { text: "何分", base: "何分", ruby: "なんぷん", rest: "", correct: false },
+      { text: "今日", base: "今日", ruby: "きょう", rest: "", correct: false },
     ],
   },
 ];
+
+/** Keep the correct answer off the first card, in a stable order. */
+function optionsFromQuiz(question: QuizQuestion, index: number): Option[] {
+  const items: Option[] = [
+    { text: question.correct, correct: true },
+    ...question.wrong.map((item) => ({ text: item.text, correct: false })),
+  ];
+  const shift = (index % Math.max(items.length - 1, 1)) + 1;
+  return [...items.slice(shift % items.length), ...items.slice(0, shift % items.length)];
+}
+
+function hasJapanese(text: string) {
+  return /[\u3040-\u30ff\u4e00-\u9faf]/.test(text);
+}
 
 const XP_PER_ANSWER = 5;
 
 /** D-END-01 (quick check) → D-END-02 (after quiz) → sign up (guests) or D-PAY-01 (paywall, signed-in free plan) */
 export default function LessonCompletePage() {
+  return (
+    <Suspense>
+      <LessonComplete />
+    </Suspense>
+  );
+}
+
+function LessonComplete() {
   const router = useRouter();
+  const params = useSearchParams();
   const { t } = useLocale();
-  const yuki = characters.yuki;
+  const section = Number(params.get("section"));
+  const lessonNo = Number(params.get("lesson"));
+  const content = Number.isInteger(section) && Number.isInteger(lessonNo) ? getContentLesson(section, lessonNo) : null;
+  const passedXp = Number(params.get("xp"));
+  const lessonXp = content && Number.isFinite(passedXp) && passedXp >= 0 ? passedXp : content ? 0 : 60;
+  const questions = content
+    ? content.quiz.map((item, index) => ({ question: item.question, options: optionsFromQuiz(item, index) }))
+    : fallbackQuestions;
+  const partner = content && content.section.number === 1 ? characters.renFriend : characters.yuki;
+  const lessonTitle = content?.lesson.title ?? "Running late";
   const [q, setQ] = useState(0);
   const [selected, setSelected] = useState(0);
   const [score, setScore] = useState(0);
@@ -70,7 +110,10 @@ export default function LessonCompletePage() {
 
   const current = questions[q];
   const quizXp = score * XP_PER_ANSWER;
-  const xp = 60 + (done ? quizXp : 0);
+  const xp = lessonXp + (done ? quizXp : 0);
+  const stars = done || skipped ? resultStars(score, questions.length, skipped) : 2;
+  const totalSteps = content?.exchanges.length ?? lesson.totalSteps;
+  const progressId = content ? `${content.section.number}-${content.lesson.number}` : "running-late";
 
   useEffect(() => {
     let cancelled = false;
@@ -137,21 +180,15 @@ export default function LessonCompletePage() {
 
   useEffect(() => {
     if (!done && !skipped) return;
-    const supabase = createClient();
-    supabase.auth.getUser().then(async ({ data: { user } }) => {
-      if (!user) return;
-      await supabase.from("lesson_progress").upsert(
-        {
-          user_id: user.id,
-          lesson_id: "running-late",
-          stars: 2,
-          xp,
-          completed_at: new Date().toISOString(),
-        },
-        { onConflict: "user_id,lesson_id" }
-      );
+    void persistLessonResult({
+      lessonId: progressId,
+      stars,
+      xp,
+      phraseIds: content
+        ? content.saveToPhrases.map((id) => lessonPhraseId(content.section.number, content.lesson.number, id))
+        : [],
     });
-  }, [done, skipped, xp]);
+  }, [content, done, progressId, skipped, stars, xp]);
 
   const check = () => {
     const nextScore = score + (current.options[selected].correct ? 1 : 0);
@@ -233,20 +270,23 @@ export default function LessonCompletePage() {
         <AppRail active="chats" />
       </div>
       <ChatList
-        unit={lesson.unit}
-        unitTitle={lesson.unitTitle}
-        scenarioProgress={lesson.scenarioProgress}
-        progressLabel={`${lesson.totalSteps}/${lesson.totalSteps}`}
+        unit={content ? `Section ${content.section.number}` : lesson.unit}
+        unitTitle={content ? content.section.title : lesson.unitTitle}
+        scenarioProgress={content ? `Lesson ${content.lesson.number} · ${content.lesson.title}` : lesson.scenarioProgress}
+        progressLabel={`${totalSteps}/${totalSteps}`}
+        activeName={partner.name}
+        activeAvatar={partner.avatar ?? ""}
+        activePreview={partner.role}
         done
       />
 
       <main className="flex h-dvh min-w-0 flex-1 flex-col md:h-screen">
         <LessonHeader
-          name={yuki.name}
-          subtitle="Your manager · Work"
-          avatar={yuki.avatar}
-          step={lesson.totalSteps}
-          totalSteps={lesson.totalSteps}
+          name={partner.name}
+          subtitle={content ? `${partner.role} · ${content.section.title}` : "Your manager · Work"}
+          avatar={partner.avatar ?? ""}
+          step={totalSteps}
+          totalSteps={totalSteps}
           xp={xp}
           translations={translations}
           onToggleTranslations={() => setTranslations((v) => !v)}
@@ -258,8 +298,8 @@ export default function LessonCompletePage() {
             {/* Result card */}
             <section className="flex flex-col items-center gap-3 rounded-[20px] border border-line bg-white px-5 py-6 text-center shadow-xs md:flex-row md:items-center md:gap-4 md:py-[18px] md:text-left">
               <span className="relative">
-                <Avatar src={yuki.avatar} alt={yuki.name} size={72} className="md:hidden" />
-                <Avatar src={yuki.avatar} alt="" size={52} className="hidden md:inline-flex" />
+                <Avatar src={partner.avatar ?? ""} alt={partner.name} size={72} className="md:hidden" />
+                <Avatar src={partner.avatar ?? ""} alt="" size={52} className="hidden md:inline-flex" />
                 <span className="absolute -right-0.5 -bottom-0.5 flex size-5 items-center justify-center rounded-full border-2 border-white bg-success text-white md:size-5">
                   <Check className="size-2.5" strokeWidth={3.5} aria-hidden />
                 </span>
@@ -270,22 +310,26 @@ export default function LessonCompletePage() {
                 </p>
                 <div className="flex items-center gap-2">
                   <h1 className="font-display text-xl leading-6 font-semibold text-text-primary md:text-base md:leading-5">
-                    <span className="md:hidden">Running late</span>
-                    <span className="hidden md:inline">Lesson complete · Running late</span>
+                    <span className="md:hidden">{lessonTitle}</span>
+                    <span className="hidden md:inline">Lesson complete · {lessonTitle}</span>
                   </h1>
                   <span className="hidden md:inline-flex">
-                    <Stars value={2} size={15} />
+                    <Stars value={stars} size={15} />
                   </span>
                 </div>
                 <span className="md:hidden">
-                  <Stars value={2} size={18} />
+                  <Stars value={stars} size={18} />
                 </span>
                 <p className="flex items-center gap-2 rounded-full bg-surface-tint px-3 py-1 font-display text-[13px] leading-4 text-text-secondary md:rounded-none md:bg-transparent md:px-0 md:py-0">
-                  <span className="font-semibold text-text-primary">+60 XP</span>
-                  <span aria-hidden>·</span>
-                  <span>3:12</span>
-                  <span aria-hidden>·</span>
-                  <span>1 mistake</span>
+                  <span className="font-semibold text-text-primary">+{lessonXp} XP</span>
+                  {content ? null : (
+                    <>
+                      <span aria-hidden>·</span>
+                      <span>3:12</span>
+                      <span aria-hidden>·</span>
+                      <span>1 mistake</span>
+                    </>
+                  )}
                 </p>
               </div>
             </section>
@@ -316,13 +360,13 @@ export default function LessonCompletePage() {
                 <div role="radiogroup" aria-labelledby="quiz-q" className="grid grid-cols-1 gap-3 md:grid-cols-3">
                   {current.options.map((o, i) => (
                     <button
-                      key={o.base + o.rest}
+                      key={o.text}
                       type="button"
                       role="radio"
                       aria-checked={selected === i}
                       onClick={() => setSelected(i)}
                       className={cn(
-                        "flex items-center justify-start gap-3 rounded-2xl border px-4 py-3.5 transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 md:h-24 md:justify-center md:px-0 md:py-0",
+                        "flex items-center justify-start gap-3 rounded-2xl border px-4 py-3.5 transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 md:h-24 md:justify-center md:px-3 md:py-0",
                         selected === i
                           ? "border-[1.5px] border-brand-primary bg-surface-tint"
                           : "border-line bg-white hover:bg-surface-page"
@@ -337,13 +381,25 @@ export default function LessonCompletePage() {
                       >
                         {selected === i && <span className="size-2.5 rounded-full bg-brand-primary" />}
                       </span>
-                      <span lang="ja" className="font-jp text-xl leading-8 text-text-primary md:text-2xl">
-                        <ruby>
-                          {o.base}
-                          <rt className="text-xs leading-[14px] text-text-secondary">{o.ruby}</rt>
-                        </ruby>
-                        {o.rest}
-                      </span>
+                      {o.base && o.ruby !== undefined ? (
+                        <span lang="ja" className="font-jp text-xl leading-8 text-text-primary md:text-2xl">
+                          <ruby>
+                            {o.base}
+                            <rt className="text-xs leading-[14px] text-text-secondary">{o.ruby}</rt>
+                          </ruby>
+                          {o.rest}
+                        </span>
+                      ) : (
+                        <span
+                          lang={hasJapanese(o.text) ? "ja" : undefined}
+                          className={cn(
+                            "text-center text-[15px] leading-6 text-text-primary",
+                            hasJapanese(o.text) && "font-jp text-xl leading-8 md:text-2xl"
+                          )}
+                        >
+                          {o.text}
+                        </span>
+                      )}
                     </button>
                   ))}
                 </div>
@@ -376,29 +432,37 @@ export default function LessonCompletePage() {
                         <span className="md:hidden">HANA · </span>CULTURE TIP
                       </span>
                     </span>
-                    <button
-                      type="button"
-                      aria-pressed={saved}
-                      onClick={toggleSavedPhrase}
-                      className="flex h-[30px] items-center gap-1.5 rounded-[10px] border border-line bg-white px-3 font-display text-xs font-semibold text-text-primary outline-none hover:bg-surface-page focus-visible:ring-2 focus-visible:ring-ring"
-                    >
-                      {saved ? <BookmarkCheck className="size-3.5" aria-hidden /> : <Bookmark className="size-3.5" aria-hidden />}
-                      <span className="md:hidden">{saved ? "Saved" : "Save phrase"}</span>
-                      <span className="hidden md:inline">{saved ? "Saved to Phrases" : "Save to Phrases"}</span>
-                    </button>
+                    {content ? null : (
+                      <button
+                        type="button"
+                        aria-pressed={saved}
+                        onClick={toggleSavedPhrase}
+                        className="flex h-[30px] items-center gap-1.5 rounded-[10px] border border-line bg-white px-3 font-display text-xs font-semibold text-text-primary outline-none hover:bg-surface-page focus-visible:ring-2 focus-visible:ring-ring"
+                      >
+                        {saved ? <BookmarkCheck className="size-3.5" aria-hidden /> : <Bookmark className="size-3.5" aria-hidden />}
+                        <span className="md:hidden">{saved ? "Saved" : "Save phrase"}</span>
+                        <span className="hidden md:inline">{saved ? "Saved to Phrases" : "Save to Phrases"}</span>
+                      </button>
+                    )}
                   </div>
-                  <h2 className="pt-4 text-[17px] leading-6 font-semibold text-text-primary">
-                    Prompt reporting – <span lang="ja">ホウレンソウ</span>
-                  </h2>
-                  <p className="pt-1.5 text-sm leading-[23px] text-text-primary">
-                    In Japan, message your manager before your shift starts if you&apos;ll be late. Always give an arrival time.
-                  </p>
-                  <div className="mt-3 rounded-xl bg-white px-3 py-2.5 md:hidden">
-                    <p className="font-display text-xs leading-4 text-text-secondary">Key pattern</p>
-                    <p className="pt-0.5 text-[15px] leading-6 font-medium text-text-primary">
-                      <span lang="ja">10分ほど遅れます</span> (I&apos;ll be ~10 mins late)
-                    </p>
-                  </div>
+                  {content ? (
+                    <p className="pt-4 text-sm leading-[23px] text-text-primary">{content.cultureTip}</p>
+                  ) : (
+                    <>
+                      <h2 className="pt-4 text-[17px] leading-6 font-semibold text-text-primary">
+                        Prompt reporting – <span lang="ja">ホウレンソウ</span>
+                      </h2>
+                      <p className="pt-1.5 text-sm leading-[23px] text-text-primary">
+                        In Japan, message your manager before your shift starts if you&apos;ll be late. Always give an arrival time.
+                      </p>
+                      <div className="mt-3 rounded-xl bg-white px-3 py-2.5 md:hidden">
+                        <p className="font-display text-xs leading-4 text-text-secondary">Key pattern</p>
+                        <p className="pt-0.5 text-[15px] leading-6 font-medium text-text-primary">
+                          <span lang="ja">10分ほど遅れます</span> (I&apos;ll be ~10 mins late)
+                        </p>
+                      </div>
+                    </>
+                  )}
                   {saveError ? (
                     <p role="alert" className="pt-2 text-sm text-error">
                       {saveError}

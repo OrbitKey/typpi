@@ -3,7 +3,7 @@
 import { Bookmark, GraduationCap, MessageCircle, UserRound } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { Suspense, useEffect, useState } from "react";
 
 import { useLocale } from "@/components/i18n/locale-provider";
 import { type MessageKey } from "@/lib/i18n";
@@ -26,6 +26,31 @@ export function AppRail({
 }: {
   active?: "pathway" | "chats" | "phrases" | "settings";
   /** Phone layout: bottom tabs instead of the side rail. */
+  mobileNav?: boolean;
+}) {
+  return (
+    <Suspense fallback={<RailFallback mobileNav={mobileNav} />}>
+      <AppRailNav active={active} mobileNav={mobileNav} />
+    </Suspense>
+  );
+}
+
+function RailFallback({ mobileNav }: { mobileNav: boolean }) {
+  return (
+    <aside
+      className={cn(
+        "sticky top-0 h-screen w-[72px] shrink-0 border-r border-slate-200 bg-white",
+        mobileNav ? "hidden md:block" : "block"
+      )}
+    />
+  );
+}
+
+function AppRailNav({
+  active,
+  mobileNav = false,
+}: {
+  active?: "pathway" | "chats" | "phrases" | "settings";
   mobileNav?: boolean;
 }) {
   const pathname = usePathname();

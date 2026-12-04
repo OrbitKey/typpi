@@ -1,4 +1,6 @@
+import { lessonPhraseId } from "@/lib/guest-progress";
 import type { RubyLine } from "@/lib/lesson";
+import { listContentLessons } from "@/lib/lesson-content";
 
 /* Phrases studied so far (D-PHR-01) — sample data from lesson 1 "Running late". */
 export type Phrase = { id: string; ja: RubyLine; en: string; section: string };
@@ -55,3 +57,28 @@ export const phraseGroups: { lessonId?: string; title: string; meta: string; phr
     ],
   },
 ];
+
+/** Phrases the JSON lessons mark with saveToPhrases. Shown once that lesson is finished. */
+export function contentPhraseGroups(): typeof phraseGroups {
+  return listContentLessons().map((lesson) => ({
+    lessonId: `${lesson.section.number}-${lesson.lesson.number}`,
+    title: lesson.lesson.title,
+    meta: `${lesson.section.title} · Lesson ${lesson.lesson.number}`,
+    phrases: lesson.saveToPhrases.flatMap((id) => {
+      const exchange = lesson.exchanges.find((item) => item.id === id);
+      if (!exchange) return [];
+      return [
+        {
+          id: lessonPhraseId(lesson.section.number, lesson.lesson.number, id),
+          section: lesson.section.title,
+          en: exchange.reply.translation,
+          ja: exchange.reply.segments,
+        },
+      ];
+    }),
+  }));
+}
+
+export function lessonPhraseCatalog() {
+  return [...phraseGroups, ...contentPhraseGroups()];
+}

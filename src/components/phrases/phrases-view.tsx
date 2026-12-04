@@ -9,7 +9,7 @@ import { Avatar } from "@/components/chat/avatar";
 import { useLocale } from "@/components/i18n/locale-provider";
 import { RubyText } from "@/components/lesson/messages";
 import { normalise } from "@/lib/languages";
-import { phraseGroups } from "@/lib/phrases";
+import { lessonPhraseCatalog } from "@/lib/phrases";
 import { loadProfile } from "@/lib/profile";
 import { loadLessonProgress } from "@/lib/progress";
 import { loadSavedPhraseIds } from "@/lib/saved-phrases";
@@ -20,7 +20,7 @@ export function PhrasesView({ empty = false }: { empty?: boolean }) {
   const { t } = useLocale();
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState("All");
-  const [groups, setGroups] = useState<typeof phraseGroups>([]);
+  const [groups, setGroups] = useState<ReturnType<typeof lessonPhraseCatalog>>([]);
   const [ready, setReady] = useState(false);
   const [avatarUrl, setAvatarUrl] = useState<string | null>(null);
 
@@ -46,7 +46,7 @@ export function PhrasesView({ empty = false }: { empty?: boolean }) {
       const done = new Set(rows.map((row) => row.lesson_id));
       const saved = new Set(savedIds);
       setGroups(
-        phraseGroups.flatMap((group) => {
+        lessonPhraseCatalog().flatMap((group) => {
           if (group.lessonId && done.has(group.lessonId)) return [group];
           const phrases = group.phrases.filter((phrase) => saved.has(phrase.id));
           return phrases.length > 0 ? [{ ...group, phrases }] : [];

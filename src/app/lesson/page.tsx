@@ -1,7 +1,11 @@
-import { LessonChat } from "@/components/lesson/lesson-chat";
-import { runningLate } from "@/lib/lesson";
+import { notFound } from "next/navigation";
 
-/** D-LSN-01…06 · Chat lesson ("Running late" with Yuki) */
+import { LessonPlayer } from "@/components/lesson/lesson-player";
+import { getContentLesson } from "@/lib/lesson-content";
+
+/** Friends, lesson 1. Other lessons live at /lesson/[section]/[lesson]. */
 export default function LessonPage() {
-  return <LessonChat lesson={runningLate} />;
+  const lesson = getContentLesson(1, 1);
+  if (!lesson) notFound();
+  return <LessonPlayer lesson={lesson} />;
 }

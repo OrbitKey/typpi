@@ -2,7 +2,7 @@
 
 import { ArrowRight } from "lucide-react";
 import { useRouter } from "next/navigation";
-import { Fragment, useCallback, useEffect, useMemo, useState } from "react";
+import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 import { AppRail } from "@/components/app/app-rail";
 import { ChatList } from "@/components/lesson/chat-list";
@@ -116,9 +116,12 @@ export function LessonPlayer({ lesson, onFinish }: { lesson: Lesson; onFinish?: 
   const [history, setHistory] = useState<Played[]>([]);
   const [xp, setXp] = useState(0);
   const [translations, setTranslations] = useState(true);
+  const step = useRef(0);
   const exchange = lesson.exchanges[index];
 
   const advance = (played: Played, gained: number) => {
+    if (step.current !== index) return;
+    step.current = index + 1;
     setHistory((items) => [...items, played]);
     setXp((value) => value + gained);
     if (index + 1 >= total) {
@@ -362,8 +365,8 @@ function ExchangeTurn({
     <div className="flex min-h-0 flex-1 flex-col">
       <div className="flex-1 overflow-y-auto overscroll-contain px-4 py-4 md:px-8 md:py-6">
         <div className="mx-auto flex min-h-full w-full max-w-[760px] flex-col justify-end gap-4 md:gap-6">
-          {history.map((item) => (
-            <Fragment key={item.id}>
+          {history.map((item, itemIndex) => (
+            <Fragment key={`${item.id}-${itemIndex}`}>
               <CharacterMessage
                 avatar={avatar}
                 name={partner.name}

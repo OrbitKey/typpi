@@ -21,6 +21,7 @@ import { syncBillingPlan } from "@/lib/billing";
 import { loadProfile } from "@/lib/profile";
 import type { PlanId } from "@/lib/plans";
 import { lessonPhraseId, persistLessonResult, resultStars } from "@/lib/guest-progress";
+import { friendsLessons, lessonHref } from "@/lib/pathway";
 import { cultureTipPhraseId, loadSavedPhraseIds, setPhraseSaved } from "@/lib/saved-phrases";
 import { cn } from "@/lib/utils";
 
@@ -156,9 +157,14 @@ function LessonComplete() {
   }, []);
 
   const paid = plan === "individual" || plan === "premium";
+  const nextLesson = content
+    ? friendsLessons.find((item) => item.id === `${content.section.number}-${content.lesson.number + 1}`)
+    : undefined;
+  const nextFree = !!nextLesson && !nextLesson.paid;
 
   const continueAfterLesson = () => {
     if (paid) router.push("/pathway");
+    else if (nextFree && nextLesson) router.push(lessonHref(nextLesson.id));
     else if (plan === "free") setPaywall(true);
   };
 
@@ -252,7 +258,7 @@ function LessonComplete() {
         disabled={plan === null}
         className="flex h-12 w-full items-center justify-center gap-1.5 rounded-[12px] bg-brand-primary font-display text-sm font-semibold text-white outline-none hover:bg-brand-primary/90 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:opacity-60"
       >
-        {paid ? t("goToPathway") : "Next lesson: Asking for a day off"}
+        {paid ? t("goToPathway") : nextFree && nextLesson ? t("nextLessonCta", { title: nextLesson.title }) : t("pathUnlockAll")}
         <ArrowRight className="size-4" aria-hidden />
       </button>
       <Link

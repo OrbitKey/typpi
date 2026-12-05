@@ -323,8 +323,10 @@ function ExchangeTurn({
         return;
       }
       const key = event.key.length === 1 ? event.key.toLowerCase() : event.key;
+      const choiceKey = phase === "choice" && (/^[1-9]$/.test(key) || key === " ");
       if (
         /^[a-z!?.,-]$/.test(key) ||
+        choiceKey ||
         ["Backspace", "Enter", "Escape", "ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"].includes(key)
       ) {
         if ((key === "Enter" || key === " ") && target.closest("button")) return;

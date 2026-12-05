@@ -67,26 +67,45 @@ export function LocaleProvider({ children }: { children: React.ReactNode }) {
     } catch {
       // storage unavailable
     }
+    const fromStore = stored && isLocale(stored) ? stored : null;
+    const fromGuess = isLocale(guess) ? guess : "en";
+
     /* eslint-disable react-hooks/set-state-in-effect -- one-time hydration from browser-only APIs */
     setDetected(guess);
-    if (stored && isLocale(stored)) {
-      setLocaleState(stored);
-      setConfirmed(true);
-    } else {
-      setLocaleState(isLocale(guess) ? guess : "en");
-      setConfirmed(false);
-    }
-    setReady(true);
+    // Wait for the profile before painting, so a signed-in English
+    // account does not flash the browser language first.
+    loadProfile()
+      .then((result) => {
+        if (cancelled || pinned.current) return;
+        const fromProfile = result?.profile.language;
+        if (fromProfile && isLocale(fromProfile)) {
+          setLocaleState(fromProfile);
+          setConfirmed(true);
+          return;
+        }
+        if (fromStore) {
+          setLocaleState(fromStore);
+          setConfirmed(true);
+        } else {
+          setLocaleState(fromGuess);
+          setConfirmed(false);
+        }
+      })
+      .catch(() => {
+        if (cancelled || pinned.current) return;
+        if (fromStore) {
+          setLocaleState(fromStore);
+          setConfirmed(true);
+        } else {
+          setLocaleState(fromGuess);
+          setConfirmed(false);
+        }
+      })
+      .finally(() => {
+        if (!cancelled) setReady(true);
+      });
     /* eslint-enable react-hooks/set-state-in-effect */
 
-    loadProfile().then((result) => {
-      if (cancelled || pinned.current) return;
-      const code = result?.profile.language;
-      if (code && isLocale(code)) {
-        setLocaleState(code);
-        setConfirmed(true);
-      }
-    });
     return () => {
       cancelled = true;
     };

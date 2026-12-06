@@ -28,10 +28,9 @@ import { cn } from "@/lib/utils";
  * browser inside LocaleProvider.
  *
  * TODO(copy): final wording, real testimonials once we have them.
- * TODO(backend): CONTACT_EMAIL for the "For companies" form.
  */
 const START = "/lesson";
-const CONTACT_EMAIL = "keiblokhin@gmail.com"; // TODO: replace with the real address
+const CONTACT_EMAIL = "keiblokhin@gmail.com";
 
 const sections: {
   titleKey: MessageKey;

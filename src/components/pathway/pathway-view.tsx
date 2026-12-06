@@ -1,6 +1,7 @@
 "use client";
 
-import { ArrowRight, Check, ChevronUp, Clock, Compass, Lock, Play, Sparkles, Trophy, X } from "lucide-react";
+import { ArrowRight, Check, ChevronUp, Clock, Lock, Play, Sparkles, Trophy, X } from "lucide-react";
+// import { Compass } from "lucide-react"; // Travel notify — no Travel section in current course
 import Link from "next/link";
 import { useEffect, useState } from "react";
 
@@ -16,7 +17,7 @@ import { syncBillingPlan } from "@/lib/billing";
 import { type PlanId } from "@/lib/plans";
 import { loadProfile } from "@/lib/profile";
 import { loadLessonProgress } from "@/lib/progress";
-import { createClient } from "@/lib/supabase/client";
+// import { createClient } from "@/lib/supabase/client"; // Travel notify
 import { cn } from "@/lib/utils";
 
 /**
@@ -28,8 +29,9 @@ export function PathwayView() {
   const [accountPlan, setAccountPlan] = useState<PlanId | null>(null);
   const [firstName, setFirstName] = useState("");
   const [partOfDay, setPartOfDay] = useState<PartOfDay>("pathAfternoon");
-  const [travelNotify, setTravelNotify] = useState(false);
-  const [notifyError, setNotifyError] = useState("");
+  // Travel notify — kept for when Travel returns
+  // const [travelNotify, setTravelNotify] = useState(false);
+  // const [notifyError, setNotifyError] = useState("");
   const [xp, setXp] = useState(0);
   const [completed, setCompleted] = useState(0);
   const [starsById, setStarsById] = useState<Record<string, number>>({});
@@ -49,21 +51,22 @@ export function PathwayView() {
     setAccountPlan(id);
   };
 
-  const notify = async () => {
-    if (travelNotify) return;
-    setNotifyError("");
-    const supabase = createClient();
-    const {
-      data: { user },
-    } = await supabase.auth.getUser();
-    if (!user) return;
-    const { error } = await supabase.from("profiles").update({ travel_notify: true }).eq("id", user.id);
-    if (error) {
-      setNotifyError(t("onbNotifyError"));
-      return;
-    }
-    setTravelNotify(true);
-  };
+  // Travel notify — no Travel section in current course
+  // const notify = async () => {
+  //   if (travelNotify) return;
+  //   setNotifyError("");
+  //   const supabase = createClient();
+  //   const {
+  //     data: { user },
+  //   } = await supabase.auth.getUser();
+  //   if (!user) return;
+  //   const { error } = await supabase.from("profiles").update({ travel_notify: true }).eq("id", user.id);
+  //   if (error) {
+  //     setNotifyError(t("onbNotifyError"));
+  //     return;
+  //   }
+  //   setTravelNotify(true);
+  // };
 
   useEffect(() => {
     setPartOfDay(partOfDayFor(new Date()));
@@ -71,39 +74,40 @@ export function PathwayView() {
     syncBillingPlan()
       .catch(() => null)
       .then(() => Promise.all([loadProfile(), loadLessonProgress()]))
-      .then(async ([profile, progress]) => {
-      if (cancelled) return;
-      const savedPlan = profile?.profile.plan;
-      const nextPlan: PlanId = savedPlan === "individual" || savedPlan === "premium" ? savedPlan : "free";
-      setAccountPlan(nextPlan);
-      const label = profile?.profile.display_name?.trim() || profile?.email.split("@")[0] || "";
-      setFirstName(label);
-      const byId = Object.fromEntries(progress.map((row) => [row.lesson_id, row.stars]));
-      setStarsById(byId);
-      setXp(progress.reduce((sum, row) => sum + row.xp, 0));
-      let doneCount = 0;
-      for (const lesson of friendsLessons) {
-        if (!byId[lesson.id] && byId[lesson.id] !== 0) break;
-        doneCount += 1;
-      }
-      setCompleted(doneCount);
-      if (!profile) return;
-      try {
-        const supabase = createClient();
-        const { data, error } = await supabase
-          .from("profiles")
-          .select("travel_notify")
-          .eq("id", profile.userId)
-          .maybeSingle();
-        if (cancelled || error || !data?.travel_notify) return;
-        setTravelNotify(true);
-      } catch {
-        // The plan is already loaded. A missed notify flag can be saved again from the row.
-      }
-    })
-    .catch(() => {
-      if (!cancelled) setAccountPlan("free");
-    });
+      .then(([profile, progress]) => {
+        if (cancelled) return;
+        const savedPlan = profile?.profile.plan;
+        const nextPlan: PlanId = savedPlan === "individual" || savedPlan === "premium" ? savedPlan : "free";
+        setAccountPlan(nextPlan);
+        const label = profile?.profile.display_name?.trim() || profile?.email.split("@")[0] || "";
+        setFirstName(label);
+        const byId = Object.fromEntries(progress.map((row) => [row.lesson_id, row.stars]));
+        setStarsById(byId);
+        setXp(progress.reduce((sum, row) => sum + row.xp, 0));
+        let doneCount = 0;
+        for (const lesson of friendsLessons) {
+          if (!byId[lesson.id] && byId[lesson.id] !== 0) break;
+          doneCount += 1;
+        }
+        setCompleted(doneCount);
+        // Travel notify — load flag when Travel returns
+        // if (!profile) return;
+        // try {
+        //   const supabase = createClient();
+        //   const { data, error } = await supabase
+        //     .from("profiles")
+        //     .select("travel_notify")
+        //     .eq("id", profile.userId)
+        //     .maybeSingle();
+        //   if (cancelled || error || !data?.travel_notify) return;
+        //   setTravelNotify(true);
+        // } catch {
+        //   // The plan is already loaded. A missed notify flag can be saved again from the row.
+        // }
+      })
+      .catch(() => {
+        if (!cancelled) setAccountPlan("free");
+      });
     return () => {
       cancelled = true;
     };
@@ -435,6 +439,7 @@ export function PathwayView() {
               );
             })}
 
+            {/* Travel notify — no Travel section in current course
             <div className="flex items-center gap-3 rounded-[20px] border border-line bg-white px-4 py-3 md:bg-surface-page md:px-6 md:py-4">
               <span className="flex size-8 items-center justify-center rounded-[10px] bg-surface-tint text-text-primary">
                 <Compass className="size-4" aria-hidden />
@@ -455,6 +460,7 @@ export function PathwayView() {
                 </button>
               )}
             </div>
+            */}
           </section>
         </div>
       </main>

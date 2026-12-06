@@ -132,9 +132,10 @@ export default function SignupPage() {
       reminder_enabled: boolean;
       reminder_time: string;
       language?: string;
-      purpose?: string;
-      level?: string;
-      travel_notify?: boolean;
+      // Unused in current course — columns stay in DB, do not write
+      // purpose?: string;
+      // level?: string;
+      // travel_notify?: boolean;
     } = {
       daily_goal_minutes: Number(goal),
       reminder_enabled: reminder,
@@ -145,11 +146,12 @@ export default function SignupPage() {
     patch.language = locale;
 
     let { error } = await supabase.from("profiles").update(patch).eq("id", user.id);
-    if (error && patch.travel_notify) {
-      const { travel_notify: _travelNotify, ...rest } = patch;
-      const retry = await supabase.from("profiles").update(rest).eq("id", user.id);
-      error = retry.error;
-    }
+    // Retry without travel_notify if that column write fails (legacy)
+    // if (error && patch.travel_notify) {
+    //   const { travel_notify: _travelNotify, ...rest } = patch;
+    //   const retry = await supabase.from("profiles").update(rest).eq("id", user.id);
+    //   error = retry.error;
+    // }
     setSaving(false);
     if (error) {
       setEmailError(error.message);

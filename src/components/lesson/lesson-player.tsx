@@ -26,8 +26,11 @@ import {
   TaskBubble,
   TypingMessage,
 } from "@/components/lesson/messages";
+import { useLocale } from "@/components/i18n/locale-provider";
+import { track } from "@/lib/analytics";
 import { characters, type Character } from "@/lib/characters";
 import type { Exchange, Lesson, Syllable } from "@/content/lessons/types";
+import { resolveLesson } from "@/lib/lesson-locale";
 import type { KanjiOption } from "@/lib/lesson";
 import { cn } from "@/lib/utils";
 
@@ -102,12 +105,14 @@ type Played = {
   romaji: string;
   translation: string;
   reply: string;
-  react: Exchange["react"];
+  react: { text: string; romaji?: string; translation?: string } | null;
 };
 
 /** Plays every exchange of a JSON lesson. `/lesson` opens section 1, lesson 1. */
-export function LessonPlayer({ lesson, onFinish }: { lesson: Lesson; onFinish?: (xp: number) => void }) {
+export function LessonPlayer({ lesson: rawLesson, onFinish }: { lesson: Lesson; onFinish?: (xp: number) => void }) {
   const router = useRouter();
+  const { locale } = useLocale();
+  const lesson = useMemo(() => resolveLesson(rawLesson, locale), [rawLesson, locale]);
   const partner = partnerFor(lesson);
   const hana = characters.hana;
   const total = lesson.exchanges.length;
@@ -117,14 +122,27 @@ export function LessonPlayer({ lesson, onFinish }: { lesson: Lesson; onFinish?: 
   const [xp, setXp] = useState(0);
   const [translations, setTranslations] = useState(true);
   const step = useRef(0);
+  const started = useRef(false);
+  const keyed = useRef(false);
   const exchange = lesson.exchanges[index];
+
+  useEffect(() => {
+    if (started.current) return;
+    started.current = true;
+    track("lesson_start", {
+      section: lesson.section.number,
+      lesson: lesson.lesson.number,
+    });
+  }, [lesson.section.number, lesson.lesson.number]);
 
   const advance = (played: Played, gained: number) => {
     if (step.current !== index) return;
     step.current = index + 1;
+    track("exchange_complete", { n: index + 1, section: lesson.section.number, lesson: lesson.lesson.number });
     setHistory((items) => [...items, played]);
     setXp((value) => value + gained);
     if (index + 1 >= total) {
+      track("lesson_complete", { section: lesson.section.number, lesson: lesson.lesson.number });
       if (onFinish) {
         onFinish(xp + gained);
       } else {
@@ -175,15 +193,30 @@ export function LessonPlayer({ lesson, onFinish }: { lesson: Lesson; onFinish?: 
             translations={translations}
             last={index + 1 === total}
             history={history}
+            onFirstKeystroke={() => {
+              if (keyed.current) return;
+              keyed.current = true;
+              track("first_keystroke", {
+                section: lesson.section.number,
+                lesson: lesson.lesson.number,
+              });
+            }}
             onAdvance={(gained) =>
               advance(
                 {
                   id: exchange.id,
                   lines: [exchange.character.segments],
                   romaji: exchange.character.romaji,
-                  translation: exchange.character.translation,
+                  translation: localizeDisplay(exchange.character.translation),
                   reply: exchange.reply.text,
-                  react: exchange.react,
+                  react: exchange.react
+                    ? {
+                        ...exchange.react,
+                        translation: exchange.react.translation
+                          ? localizeDisplay(exchange.react.translation)
+                          : undefined,
+                      }
+                    : null,
                 },
                 gained
               )
@@ -195,6 +228,11 @@ export function LessonPlayer({ lesson, onFinish }: { lesson: Lesson; onFinish?: 
   );
 }
 
+/** After resolveLesson, LocalizedString fields are plain English/locale strings. */
+function localizeDisplay(value: Exchange["character"]["translation"]): string {
+  return typeof value === "string" ? value : value.en;
+}
+
 function ExchangeTurn({
   exchange,
   partner,
@@ -203,6 +241,7 @@ function ExchangeTurn({
   last,
   history,
   onAdvance,
+  onFirstKeystroke,
 }: {
   exchange: Exchange;
   partner: Character;
@@ -211,6 +250,7 @@ function ExchangeTurn({
   last: boolean;
   history: Played[];
   onAdvance: (xp: number) => void;
+  onFirstKeystroke: () => void;
 }) {
   const syllables = exchange.reply.syllables;
   const [phase, setPhase] = useState<Phase>("typing");
@@ -222,6 +262,14 @@ function ExchangeTurn({
   const [choiceWrong, setChoiceWrong] = useState<number | null>(null);
   const [hints, setHints] = useState(0);
   const [showReact, setShowReact] = useState(false);
+
+  const useHint = useCallback(() => {
+    setHints((value) => {
+      if (value >= 3) return value;
+      track("hint_used", { n: value + 1, exchange: exchange.id });
+      return value + 1;
+    });
+  }, [exchange.id]);
 
   const options: KanjiOption[] = (exchange.choice?.options ?? []).map((option) => ({
     kanji: option.text,
@@ -253,6 +301,7 @@ function ExchangeTurn({
   const typeKey = useCallback(
     (key: string) => {
       if (phase !== "typing" || !current || error) return;
+      onFirstKeystroke();
       const next = buf + key;
       if (!spells.some((item) => item.startsWith(next))) {
         setError(key);
@@ -261,7 +310,7 @@ function ExchangeTurn({
       if (spells.some((item) => item === next)) finishSyllable(syl + 1);
       else setBuf(next);
     },
-    [phase, current, error, buf, spells, finishSyllable, syl]
+    [phase, current, error, buf, spells, finishSyllable, syl, onFirstKeystroke]
   );
 
   const choose = useCallback(
@@ -322,7 +371,7 @@ function ExchangeTurn({
       if (event.metaKey || event.ctrlKey || event.altKey) return;
       if (event.key === "Tab" && phase !== "sent") {
         event.preventDefault();
-        setHints((value) => Math.min(3, value + 1));
+        useHint();
         return;
       }
       const key = event.key.length === 1 ? event.key.toLowerCase() : event.key;
@@ -339,7 +388,7 @@ function ExchangeTurn({
     };
     window.addEventListener("keydown", handler);
     return () => window.removeEventListener("keydown", handler);
-  }, [onKey, phase]);
+  }, [onKey, phase, useHint]);
 
   useEffect(() => {
     if (phase !== "sent") return;
@@ -396,13 +445,13 @@ function ExchangeTurn({
           name={partner.name}
           lines={[exchange.character.segments]}
           romaji={exchange.character.romaji}
-          translation={exchange.character.translation}
+          translation={localizeDisplay(exchange.character.translation)}
           showTranslation={translations}
         />
       ) : null}
-      <TaskBubble avatar={hana.avatar ?? ""} goal={exchange.guidance} glossary={[]} xp={earned} done={phase === "sent"} />
+      <TaskBubble avatar={hana.avatar ?? ""} goal={localizeDisplay(exchange.guidance)} glossary={[]} xp={earned} done={phase === "sent"} />
       {phase === "sent" ? (
-        <SentBubble text={exchange.reply.text} sentAt="" stamp={["よく", "できた"]} xp={earned} praise={exchange.reply.translation} />
+        <SentBubble text={exchange.reply.text} sentAt="" stamp={["よく", "できた"]} xp={earned} praise={localizeDisplay(exchange.reply.translation)} />
       ) : (
         <DraftBubble
           error={!!error || choiceWrong !== null}
@@ -440,7 +489,7 @@ function ExchangeTurn({
           name={partner.name}
           lines={[[{ text: exchange.react.text }]]}
           romaji={exchange.react.romaji ?? ""}
-          translation={exchange.react.translation ?? ""}
+          translation={localizeDisplay(exchange.react.translation ?? "")}
           showTranslation={translations}
           withChips={false}
         />
@@ -450,7 +499,7 @@ function ExchangeTurn({
       </div>
       <footer className="border-t border-slate-200 bg-white px-3 pt-2.5 pb-[max(0.5rem,env(safe-area-inset-bottom))] md:px-8 md:pt-[17px] md:pb-4">
         <div className="mx-auto flex w-full max-w-[760px] flex-col gap-3">
-          <TaskCard className="hidden md:flex" goal={exchange.guidance} glossary={[]} xp={earned} hintCost={2} done={phase === "sent"} />
+          <TaskCard className="hidden md:flex" goal={localizeDisplay(exchange.guidance)} glossary={[]} xp={earned} hintCost={2} done={phase === "sent"} />
           {phase === "sent" && (showReact || !exchange.react) ? (
             <div className="flex justify-end">
               <button
@@ -484,7 +533,7 @@ function ExchangeTurn({
                     </Fragment>
                   ))}
                 </RomajiBar>
-                <HintButton used={hints} max={3} onClick={() => setHints((value) => Math.min(3, value + 1))} className="hidden md:flex" />
+                <HintButton used={hints} max={3} onClick={useHint} className="hidden md:flex" />
                 <ActionButton
                   label="Send"
                   enabled={phase === "choice" && choiceWrong === null}

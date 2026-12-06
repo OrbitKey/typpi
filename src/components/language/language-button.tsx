@@ -6,6 +6,7 @@ import { useState } from "react";
 import { useLocale } from "@/components/i18n/locale-provider";
 import { LanguagePicker } from "@/components/language/language-picker";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
+import { track } from "@/lib/analytics";
 import { isLocale } from "@/lib/i18n";
 import { languageLabel } from "@/lib/languages";
 import { loadProfile } from "@/lib/profile";
@@ -23,12 +24,16 @@ export function useChangeLanguage() {
     const previous = locale;
     setLocale(code);
     const result = await loadProfile();
-    if (!result) return true;
+    if (!result) {
+      track("language_changed", { from: previous, to: code });
+      return true;
+    }
     const { error } = await createClient().from("profiles").update({ language: code }).eq("id", result.userId);
     if (error) {
       setLocale(previous);
       return false;
     }
+    track("language_changed", { from: previous, to: code });
     return true;
   };
 }

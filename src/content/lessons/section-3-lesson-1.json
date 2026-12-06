@@ -55,9 +55,27 @@
           }
         ],
         "romaji": "Ohayō gozaimasu.",
-        "translation": "Good morning."
+        "translation": {
+          "en": "Good morning.",
+          "vi": "Chào buổi sáng.",
+          "id": "Selamat pagi.",
+          "fil": "Magandang umaga po.",
+          "pt": "Bom dia.",
+          "es": "Buenos días.",
+          "ru": "Доброе утро.",
+          "zh": "早上好。"
+        }
       },
-      "guidance": "Say good morning back, politely.",
+      "guidance": {
+        "en": "Say good morning back, politely.",
+        "vi": "Chào buổi sáng lại một cách lịch sự.",
+        "id": "Balas selamat pagi dengan sopan.",
+        "fil": "Bumati ng magandang umaga pabalik, nang magalang.",
+        "pt": "Responda bom dia com educação.",
+        "es": "Devuelve el buenos días con educación.",
+        "ru": "Вежливо ответьте «доброе утро».",
+        "zh": "礼貌地回一句早上好。"
+      },
       "reply": {
         "text": "おはようございます。",
         "segments": [
@@ -110,7 +128,16 @@
             "romaji": "."
           }
         ],
-        "translation": "Good morning."
+        "translation": {
+          "en": "Good morning.",
+          "vi": "Chào buổi sáng.",
+          "id": "Selamat pagi.",
+          "fil": "Magandang umaga po.",
+          "pt": "Bom dia.",
+          "es": "Buenos días.",
+          "ru": "Доброе утро.",
+          "zh": "早上好。"
+        }
       },
       "alsoAccept": [],
       "choice": null,
@@ -148,9 +175,27 @@
           }
         ],
         "romaji": "Kyō wa nanji ni kimasu ka?",
-        "translation": "What time are you coming today?"
+        "translation": {
+          "en": "What time are you coming today?",
+          "vi": "Hôm nay bạn đến lúc mấy giờ?",
+          "id": "Hari ini kamu datang jam berapa?",
+          "fil": "Anong oras ka darating ngayon?",
+          "pt": "A que horas você vem hoje?",
+          "es": "¿A qué hora vienes hoy?",
+          "ru": "Во сколько вы сегодня придёте?",
+          "zh": "你今天几点到？"
+        }
       },
-      "guidance": "Say sorry, and tell her you will be 10 minutes late.",
+      "guidance": {
+        "en": "Say sorry, and tell her you will be 10 minutes late.",
+        "vi": "Xin lỗi và báo chị ấy rằng bạn sẽ trễ 10 phút.",
+        "id": "Minta maaf, dan beri tahu dia kamu akan terlambat 10 menit.",
+        "fil": "Mag-sorry, at sabihin sa kanya na male-late ka nang 10 minuto.",
+        "pt": "Peça desculpas e diga a ela que vai se atrasar 10 minutos.",
+        "es": "Pide perdón y dile que llegarás 10 minutos tarde.",
+        "ru": "Извинитесь и скажите ей, что опоздаете на 10 минут.",
+        "zh": "道歉，并告诉她你会迟到 10 分钟。"
+      },
       "reply": {
         "text": "すみません、10分遅れます。",
         "segments": [
@@ -238,7 +283,16 @@
             "romaji": "."
           }
         ],
-        "translation": "I'm sorry, I will be 10 minutes late."
+        "translation": {
+          "en": "I'm sorry, I will be 10 minutes late.",
+          "vi": "Tôi xin lỗi, tôi sẽ đến trễ 10 phút.",
+          "id": "Mohon maaf, saya akan terlambat 10 menit.",
+          "fil": "Pasensya na po, male-late po ako nang 10 minuto.",
+          "pt": "Desculpe, vou me atrasar 10 minutos.",
+          "es": "Lo siento, llegaré 10 minutos tarde.",
+          "ru": "Прошу прощения, я опоздаю на 10 минут.",
+          "zh": "非常抱歉，我会迟到 10 分钟。"
+        }
       },
       "alsoAccept": [
         "10分遅れます。すみません。",
@@ -296,9 +350,27 @@
           }
         ],
         "romaji": "Densha ga okurete imasu ka?",
-        "translation": "Is the train late?"
+        "translation": {
+          "en": "Is the train late?",
+          "vi": "Tàu bị trễ à?",
+          "id": "Keretanya terlambat?",
+          "fil": "Late ba ang tren?",
+          "pt": "O trem está atrasado?",
+          "es": "¿El tren va con retraso?",
+          "ru": "Поезд опаздывает?",
+          "zh": "电车晚点了吗？"
+        }
       },
-      "guidance": "Say yes, and say sorry.",
+      "guidance": {
+        "en": "Say yes, and say sorry.",
+        "vi": "Nói vâng và xin lỗi.",
+        "id": "Bilang iya, dan minta maaf.",
+        "fil": "Sabihing opo, at mag-sorry.",
+        "pt": "Diga que sim e peça desculpas.",
+        "es": "Di que sí y pide perdón.",
+        "ru": "Скажите да и извинитесь.",
+        "zh": "说是的，并道歉。"
+      },
       "reply": {
         "text": "はい、すみません。",
         "segments": [
@@ -347,7 +419,16 @@
             "romaji": "."
           }
         ],
-        "translation": "Yes, I'm sorry."
+        "translation": {
+          "en": "Yes, I'm sorry.",
+          "vi": "Vâng, tôi xin lỗi.",
+          "id": "Iya, mohon maaf.",
+          "fil": "Opo, pasensya na po.",
+          "pt": "Sim, desculpe.",
+          "es": "Sí, lo siento.",
+          "ru": "Да, прошу прощения.",
+          "zh": "是的，非常抱歉。"
+        }
       },
       "alsoAccept": [],
       "choice": null,
@@ -373,9 +454,27 @@
           }
         ],
         "romaji": "Ima, doko desu ka?",
-        "translation": "Where are you now?"
+        "translation": {
+          "en": "Where are you now?",
+          "vi": "Bây giờ bạn đang ở đâu?",
+          "id": "Sekarang kamu di mana?",
+          "fil": "Nasaan ka na ngayon?",
+          "pt": "Onde você está agora?",
+          "es": "¿Dónde estás ahora?",
+          "ru": "Где вы сейчас?",
+          "zh": "你现在在哪里？"
+        }
       },
-      "guidance": "Tell her you are at the station now.",
+      "guidance": {
+        "en": "Tell her you are at the station now.",
+        "vi": "Báo chị ấy rằng bây giờ bạn đang ở nhà ga.",
+        "id": "Beri tahu dia kamu sekarang di stasiun.",
+        "fil": "Sabihin sa kanya na nasa istasyon ka na.",
+        "pt": "Diga a ela que está na estação agora.",
+        "es": "Dile que ahora estás en la estación.",
+        "ru": "Скажите ей, что вы сейчас на станции.",
+        "zh": "告诉她你现在在车站。"
+      },
       "reply": {
         "text": "今、駅にいます。",
         "segments": [
@@ -439,7 +538,16 @@
             "romaji": "."
           }
         ],
-        "translation": "I'm at the station now."
+        "translation": {
+          "en": "I'm at the station now.",
+          "vi": "Bây giờ tôi đang ở nhà ga.",
+          "id": "Saya sekarang di stasiun.",
+          "fil": "Nasa istasyon na po ako.",
+          "pt": "Estou na estação agora.",
+          "es": "Ahora estoy en la estación.",
+          "ru": "Я сейчас на станции.",
+          "zh": "我现在在车站。"
+        }
       },
       "alsoAccept": [
         "駅にいます。"
@@ -495,9 +603,27 @@
           }
         ],
         "romaji": "Nanji ni tsukimasu ka?",
-        "translation": "What time will you arrive?"
+        "translation": {
+          "en": "What time will you arrive?",
+          "vi": "Mấy giờ bạn sẽ đến?",
+          "id": "Jam berapa kamu akan tiba?",
+          "fil": "Anong oras ka darating?",
+          "pt": "A que horas você vai chegar?",
+          "es": "¿A qué hora llegarás?",
+          "ru": "Во сколько вы приедете?",
+          "zh": "你几点能到？"
+        }
       },
-      "guidance": "Tell her you will arrive at 9:10.",
+      "guidance": {
+        "en": "Tell her you will arrive at 9:10.",
+        "vi": "Báo chị ấy rằng bạn sẽ đến lúc 9:10.",
+        "id": "Beri tahu dia kamu akan tiba jam 9:10.",
+        "fil": "Sabihin sa kanya na darating ka nang 9:10.",
+        "pt": "Diga a ela que vai chegar às 9:10.",
+        "es": "Dile que llegarás a las 9:10.",
+        "ru": "Скажите ей, что приедете в 9:10.",
+        "zh": "告诉她你 9:10 到。"
+      },
       "reply": {
         "text": "9時10分に着きます。",
         "segments": [
@@ -573,7 +699,16 @@
             "romaji": "."
           }
         ],
-        "translation": "I will arrive at 9:10."
+        "translation": {
+          "en": "I will arrive at 9:10.",
+          "vi": "Tôi sẽ đến lúc 9:10.",
+          "id": "Saya akan tiba jam 9:10.",
+          "fil": "Darating po ako nang 9:10.",
+          "pt": "Vou chegar às 9:10.",
+          "es": "Llegaré a las 9:10.",
+          "ru": "Я приеду в 9:10.",
+          "zh": "我 9:10 到。"
+        }
       },
       "alsoAccept": [],
       "choice": {
@@ -634,9 +769,27 @@
           }
         ],
         "romaji": "Kaigi wa kuji-han kara desu. Maniaimasu ka?",
-        "translation": "The meeting starts at 9:30. Will you be in time?"
+        "translation": {
+          "en": "The meeting starts at 9:30. Will you be in time?",
+          "vi": "Cuộc họp bắt đầu lúc 9:30. Bạn có kịp không?",
+          "id": "Rapat dimulai jam 9:30. Kamu akan tepat waktu?",
+          "fil": "Magsisimula ang meeting nang 9:30. Aabot ka ba?",
+          "pt": "A reunião começa às 9:30. Você chega a tempo?",
+          "es": "La reunión empieza a las 9:30. ¿Llegarás a tiempo?",
+          "ru": "Совещание начинается в 9:30. Успеете?",
+          "zh": "会议 9:30 开始。来得及吗？"
+        }
       },
-      "guidance": "Tell her yes, you will be in time.",
+      "guidance": {
+        "en": "Tell her yes, you will be in time.",
+        "vi": "Nói với chị ấy là vâng, bạn sẽ kịp.",
+        "id": "Bilang iya, kamu akan tepat waktu.",
+        "fil": "Sabihin sa kanya na opo, aabot ka.",
+        "pt": "Diga a ela que sim, vai chegar a tempo.",
+        "es": "Dile que sí, que llegarás a tiempo.",
+        "ru": "Скажите ей, что да, успеете.",
+        "zh": "告诉她来得及。"
+      },
       "reply": {
         "text": "はい、間に合います。",
         "segments": [
@@ -696,7 +849,16 @@
             "romaji": "."
           }
         ],
-        "translation": "Yes, I'll be in time."
+        "translation": {
+          "en": "Yes, I'll be in time.",
+          "vi": "Vâng, tôi sẽ kịp.",
+          "id": "Iya, saya akan tepat waktu.",
+          "fil": "Opo, aabot po ako.",
+          "pt": "Sim, chego a tempo.",
+          "es": "Sí, llegaré a tiempo.",
+          "ru": "Да, успею.",
+          "zh": "是的，来得及。"
+        }
       },
       "alsoAccept": [
         "はい、大丈夫です。"
@@ -745,9 +907,27 @@
           }
         ],
         "romaji": "Kaigi no shiryō wa, tsukue no ue ni arimasu.",
-        "translation": "The meeting materials are on your desk."
+        "translation": {
+          "en": "The meeting materials are on your desk.",
+          "vi": "Tài liệu họp ở trên bàn của bạn.",
+          "id": "Bahan rapat ada di mejamu.",
+          "fil": "Nasa mesa mo ang mga materyales para sa meeting.",
+          "pt": "O material da reunião está na sua mesa.",
+          "es": "Los documentos de la reunión están en tu mesa.",
+          "ru": "Материалы к совещанию лежат на вашем столе.",
+          "zh": "会议资料在你桌上。"
+        }
       },
-      "guidance": "Thank her politely.",
+      "guidance": {
+        "en": "Thank her politely.",
+        "vi": "Cảm ơn chị ấy một cách lịch sự.",
+        "id": "Ucapkan terima kasih dengan sopan.",
+        "fil": "Magpasalamat sa kanya nang magalang.",
+        "pt": "Agradeça a ela com educação.",
+        "es": "Dale las gracias con educación.",
+        "ru": "Вежливо поблагодарите её.",
+        "zh": "礼貌地向她道谢。"
+      },
       "reply": {
         "text": "ありがとうございます。",
         "segments": [
@@ -804,7 +984,16 @@
             "romaji": "."
           }
         ],
-        "translation": "Thank you."
+        "translation": {
+          "en": "Thank you.",
+          "vi": "Xin cảm ơn.",
+          "id": "Terima kasih.",
+          "fil": "Salamat po.",
+          "pt": "Obrigado.",
+          "es": "Gracias.",
+          "ru": "Спасибо.",
+          "zh": "谢谢您。"
+        }
       },
       "alsoAccept": [],
       "choice": null,
@@ -837,9 +1026,27 @@
           }
         ],
         "romaji": "Tsuitara, renraku shite kudasai.",
-        "translation": "When you arrive, please let me know."
+        "translation": {
+          "en": "When you arrive, please let me know.",
+          "vi": "Khi đến nơi, hãy báo cho tôi nhé.",
+          "id": "Kalau sudah sampai, tolong kabari saya.",
+          "fil": "Pagdating mo, pakisabihan mo ako.",
+          "pt": "Quando chegar, por favor me avise.",
+          "es": "Cuando llegues, avísame, por favor.",
+          "ru": "Когда приедете, сообщите мне, пожалуйста.",
+          "zh": "到了以后请告诉我。"
+        }
       },
-      "guidance": "Tell her you understand.",
+      "guidance": {
+        "en": "Tell her you understand.",
+        "vi": "Nói với chị ấy là bạn đã hiểu.",
+        "id": "Bilang kamu mengerti.",
+        "fil": "Sabihin sa kanya na naiintindihan mo.",
+        "pt": "Diga a ela que entendeu.",
+        "es": "Dile que lo has entendido.",
+        "ru": "Скажите ей, что поняли.",
+        "zh": "告诉她你明白了。"
+      },
       "reply": {
         "text": "はい、わかりました。",
         "segments": [
@@ -892,7 +1099,16 @@
             "romaji": "."
           }
         ],
-        "translation": "Yes, I understand."
+        "translation": {
+          "en": "Yes, I understand.",
+          "vi": "Vâng, tôi hiểu rồi.",
+          "id": "Baik, saya mengerti.",
+          "fil": "Opo, naiintindihan ko po.",
+          "pt": "Sim, entendi.",
+          "es": "Sí, entendido.",
+          "ru": "Да, понял.",
+          "zh": "好的，我明白了。"
+        }
       },
       "alsoAccept": [
         "わかりました。"
@@ -923,9 +1139,27 @@
           }
         ],
         "romaji": "Dewa, mata ato de.",
-        "translation": "See you later, then."
+        "translation": {
+          "en": "See you later, then.",
+          "vi": "Vậy hẹn gặp lát nữa nhé.",
+          "id": "Kalau begitu, sampai nanti.",
+          "fil": "Sige, kita tayo mamaya.",
+          "pt": "Até daqui a pouco, então.",
+          "es": "Hasta luego, entonces.",
+          "ru": "Тогда до встречи.",
+          "zh": "那待会儿见。"
+        }
       },
-      "guidance": "Reply with a polite closing phrase.",
+      "guidance": {
+        "en": "Reply with a polite closing phrase.",
+        "vi": "Trả lời bằng một câu kết lịch sự.",
+        "id": "Balas dengan salam penutup yang sopan.",
+        "fil": "Sumagot ng magalang na pangwakas na pananalita.",
+        "pt": "Responda com uma frase de despedida educada.",
+        "es": "Responde con una frase de despedida educada.",
+        "ru": "Ответьте вежливой фразой на прощание.",
+        "zh": "用礼貌的结束语回复。"
+      },
       "reply": {
         "text": "よろしくお願いします。",
         "segments": [
@@ -993,7 +1227,16 @@
             "romaji": "."
           }
         ],
-        "translation": "I appreciate it."
+        "translation": {
+          "en": "I appreciate it.",
+          "vi": "Tôi rất cảm kích.",
+          "id": "Terima kasih banyak.",
+          "fil": "Maraming salamat po.",
+          "pt": "Agradeço muito.",
+          "es": "Se lo agradezco.",
+          "ru": "Благодарю вас.",
+          "zh": "非常感谢。"
+        }
       },
       "alsoAccept": [],
       "choice": null,
@@ -1019,9 +1262,27 @@
           }
         ],
         "romaji": "Ki o tsukete.",
-        "translation": "Take care."
+        "translation": {
+          "en": "Take care.",
+          "vi": "Đi cẩn thận nhé.",
+          "id": "Hati-hati di jalan.",
+          "fil": "Ingat ka.",
+          "pt": "Vá com cuidado.",
+          "es": "Ten cuidado.",
+          "ru": "Будьте осторожны.",
+          "zh": "路上小心。"
+        }
       },
-      "guidance": "Say a polite goodbye.",
+      "guidance": {
+        "en": "Say a polite goodbye.",
+        "vi": "Chào tạm biệt một cách lịch sự.",
+        "id": "Ucapkan salam perpisahan dengan sopan.",
+        "fil": "Magpaalam nang magalang.",
+        "pt": "Despeça-se com educação.",
+        "es": "Despídete con educación.",
+        "ru": "Вежливо попрощайтесь.",
+        "zh": "礼貌地道别。"
+      },
       "reply": {
         "text": "失礼します。",
         "segments": [
@@ -1070,7 +1331,16 @@
             "romaji": "."
           }
         ],
-        "translation": "Goodbye. (polite)"
+        "translation": {
+          "en": "Goodbye. (polite)",
+          "vi": "Tạm biệt. (lịch sự)",
+          "id": "Permisi. (sopan)",
+          "fil": "Paalam po. (magalang)",
+          "pt": "Até logo. (formal)",
+          "es": "Adiós. (formal)",
+          "ru": "До свидания. (вежливо)",
+          "zh": "再见。（礼貌）"
+        }
       },
       "alsoAccept": [
         "失礼いたします。"

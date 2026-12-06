@@ -14,6 +14,7 @@ import { PlansDialog } from "@/components/plans/plans-dialog";
 import { StripeReturn } from "@/components/plans/stripe-return";
 import { Stars } from "@/components/ui/stars";
 import type { QuizQuestion } from "@/content/lessons/types";
+import { track } from "@/lib/analytics";
 import { characters } from "@/lib/characters";
 import { getContentLesson } from "@/lib/lesson-content";
 import { runningLate as lesson } from "@/lib/lesson";
@@ -186,6 +187,13 @@ function LessonComplete() {
 
   useEffect(() => {
     if (!done && !skipped) return;
+    track("quiz_complete", {
+      score,
+      total: questions.length,
+      skipped,
+      section: content?.section.number ?? 0,
+      lesson: content?.lesson.number ?? 0,
+    });
     void persistLessonResult({
       lessonId: progressId,
       stars,
@@ -194,7 +202,7 @@ function LessonComplete() {
         ? content.saveToPhrases.map((id) => lessonPhraseId(content.section.number, content.lesson.number, id))
         : [],
     });
-  }, [content, done, progressId, skipped, stars, xp]);
+  }, [content, done, progressId, questions.length, score, skipped, stars, xp]);
 
   const check = () => {
     const nextScore = score + (current.options[selected].correct ? 1 : 0);

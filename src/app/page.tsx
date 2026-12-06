@@ -10,10 +10,12 @@ import {
   Sparkles,
 } from "lucide-react";
 import Link from "next/link";
+import { useEffect } from "react";
 
 import { Logo } from "@/components/brand/logo";
 import { Avatar } from "@/components/chat/avatar";
 import { useLocale } from "@/components/i18n/locale-provider";
+import { track } from "@/lib/analytics";
 import { characters, type CharacterId } from "@/lib/characters";
 import type { MessageKey } from "@/lib/i18n";
 import { languages } from "@/lib/languages";
@@ -86,13 +88,16 @@ const sections: {
 function CtaButton({
   className,
   label,
+  button,
 }: {
   className?: string;
   label: string;
+  button: string;
 }) {
   return (
     <Link
       href={START}
+      onClick={() => track("cta_click", { button })}
       className={cn(
         "inline-flex h-14 items-center justify-center gap-2 rounded-2xl bg-brand-primary px-7 font-display text-base font-semibold text-white shadow-cta outline-none transition-colors hover:bg-brand-primary/90 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
         className,
@@ -206,6 +211,9 @@ function ChatPreview({
 
 export default function LandingPage() {
   const { t, ready } = useLocale();
+  useEffect(() => {
+    if (ready) track("landing_view");
+  }, [ready]);
   if (!ready) return null;
   const faqs: { q: MessageKey; a: MessageKey }[] = [
     { q: "landFaq1Q", a: "landFaq1A" },
@@ -267,6 +275,7 @@ export default function LandingPage() {
             </Link>
             <Link
               href={START}
+              onClick={() => track("cta_click", { button: "header_try_free" })}
               className="rounded-[12px] bg-brand-primary px-4 py-2 font-display text-sm font-semibold text-white outline-none hover:bg-brand-primary/90 focus-visible:ring-2 focus-visible:ring-ring"
             >
               {t("landTryFree")}
@@ -292,7 +301,7 @@ export default function LandingPage() {
                 {t("landHeroBody")}
               </p>
               <div className="flex flex-col items-start gap-3 pt-8 sm:flex-row sm:items-center">
-                <CtaButton label={t("landCta")} />
+                <CtaButton label={t("landCta")} button="hero" />
                 <span className="text-sm text-text-secondary">
                   {t("landNoSignup")}
                 </span>
@@ -481,6 +490,7 @@ export default function LandingPage() {
                   </ul>
                   <Link
                     href={START}
+                    onClick={() => track("cta_click", { button: `pricing_${p.id}` })}
                     className={cn(
                       "mt-6 flex h-11 items-center justify-center rounded-[12px] font-display text-sm font-semibold outline-none focus-visible:ring-2 focus-visible:ring-ring",
                       p.highlighted
@@ -517,6 +527,7 @@ export default function LandingPage() {
               </div>
               <a
                 href={`mailto:${CONTACT_EMAIL}?subject=Typpi%20for%20teams`}
+                onClick={() => track("companies_contact_click")}
                 className="inline-flex h-12 shrink-0 items-center justify-center rounded-[12px] bg-white px-6 font-display text-sm font-semibold text-brand-primary outline-none hover:bg-white/90 focus-visible:ring-2 focus-visible:ring-white"
               >
                 {t("landTalkToUs")}
@@ -562,7 +573,7 @@ export default function LandingPage() {
               {t("landFinalTitle")}
             </h2>
             <p className="pt-3 text-text-secondary">{t("landFinalBody")}</p>
-            <CtaButton className="mt-8" label={t("landCta")} />
+            <CtaButton className="mt-8" label={t("landCta")} button="final" />
           </div>
         </section>
       </main>

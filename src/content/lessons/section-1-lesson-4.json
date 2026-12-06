@@ -67,9 +67,27 @@
           }
         ],
         "romaji": "Nē, konshū no doyōbi hima?",
-        "translation": "Hey, are you free this Saturday?"
+        "translation": {
+          "en": "Hey, are you free this Saturday?",
+          "vi": "Này, thứ Bảy này bạn rảnh không?",
+          "id": "Hei, Sabtu ini kamu senggang?",
+          "fil": "Uy, libre ka ba ngayong Sabado?",
+          "pt": "Ei, você está livre neste sábado?",
+          "es": "Oye, ¿estás libre este sábado?",
+          "ru": "Слушай, ты свободен в эту субботу?",
+          "zh": "嘿，这个星期六有空吗？"
+        }
       },
-      "guidance": "Say sorry, Saturday doesn't work.",
+      "guidance": {
+        "en": "Say sorry, Saturday doesn't work.",
+        "vi": "Xin lỗi, nói thứ Bảy không được.",
+        "id": "Minta maaf, Sabtu tidak bisa.",
+        "fil": "Mag-sorry, hindi puwede ang Sabado.",
+        "pt": "Peça desculpas, sábado não dá.",
+        "es": "Pide perdón, el sábado no te va bien.",
+        "ru": "Извинитесь: суббота не подходит.",
+        "zh": "道歉，说星期六不行。"
+      },
       "reply": {
         "text": "ごめん、土曜日はだめなんだ。",
         "segments": [
@@ -149,7 +167,16 @@
             "romaji": "."
           }
         ],
-        "translation": "Sorry, Saturday doesn't work for me."
+        "translation": {
+          "en": "Sorry, Saturday doesn't work for me.",
+          "vi": "Xin lỗi, thứ Bảy mình không được.",
+          "id": "Maaf, Sabtu aku nggak bisa.",
+          "fil": "Sorry, hindi ako puwede sa Sabado.",
+          "pt": "Desculpa, sábado não dá pra mim.",
+          "es": "Perdón, el sábado no me va bien.",
+          "ru": "Извини, в субботу у меня не получается.",
+          "zh": "抱歉，星期六我不行。"
+        }
       },
       "alsoAccept": [
         "ごめん、土曜日はちょっと…。"
@@ -178,9 +205,27 @@
           }
         ],
         "romaji": "Sokka~. Nanika aru no?",
-        "translation": "I see. Got something on?"
+        "translation": {
+          "en": "I see. Got something on?",
+          "vi": "Vậy à. Bạn có việc gì à?",
+          "id": "Oh, begitu. Ada urusan?",
+          "fil": "Ah, ganoon. May lakad ka?",
+          "pt": "Ah, entendi. Tem compromisso?",
+          "es": "Ya veo. ¿Tienes algo?",
+          "ru": "Понятно. Есть дела?",
+          "zh": "这样啊。有事吗？"
+        }
       },
-      "guidance": "Say you have plans.",
+      "guidance": {
+        "en": "Say you have plans.",
+        "vi": "Nói bạn có việc.",
+        "id": "Bilang kamu ada urusan.",
+        "fil": "Sabihing may lakad ka.",
+        "pt": "Diga que tem compromisso.",
+        "es": "Di que tienes planes.",
+        "ru": "Скажите, что у вас планы.",
+        "zh": "说你有安排。"
+      },
       "reply": {
         "text": "用事があるんだ。",
         "segments": [
@@ -233,7 +278,16 @@
             "romaji": "."
           }
         ],
-        "translation": "I have something to do."
+        "translation": {
+          "en": "I have something to do.",
+          "vi": "Mình có việc.",
+          "id": "Aku ada urusan.",
+          "fil": "May gagawin ako.",
+          "pt": "Tenho um compromisso.",
+          "es": "Tengo algo que hacer.",
+          "ru": "У меня есть дела.",
+          "zh": "我有点事。"
+        }
       },
       "alsoAccept": [
         "ちょっと用事があるんだ。"
@@ -259,9 +313,27 @@
           }
         ],
         "romaji": "Zannen….",
-        "translation": "That's a shame…."
+        "translation": {
+          "en": "That's a shame….",
+          "vi": "Tiếc quá….",
+          "id": "Sayang sekali….",
+          "fil": "Sayang naman….",
+          "pt": "Que pena….",
+          "es": "Qué pena….",
+          "ru": "Жаль….",
+          "zh": "好可惜啊…."
+        }
       },
-      "guidance": "Say sorry again.",
+      "guidance": {
+        "en": "Say sorry again.",
+        "vi": "Xin lỗi thêm lần nữa.",
+        "id": "Minta maaf sekali lagi.",
+        "fil": "Mag-sorry ulit.",
+        "pt": "Peça desculpas de novo.",
+        "es": "Pide perdón otra vez.",
+        "ru": "Извинитесь ещё раз.",
+        "zh": "再道一次歉。"
+      },
       "reply": {
         "text": "ごめんね。",
         "segments": [
@@ -294,7 +366,16 @@
             "romaji": "."
           }
         ],
-        "translation": "Sorry."
+        "translation": {
+          "en": "Sorry.",
+          "vi": "Xin lỗi nhé.",
+          "id": "Maaf, ya.",
+          "fil": "Sorry.",
+          "pt": "Desculpa.",
+          "es": "Perdón.",
+          "ru": "Извини.",
+          "zh": "抱歉。"
+        }
       },
       "alsoAccept": [
         "ごめん！"
@@ -321,9 +402,27 @@
           }
         ],
         "romaji": "Daijōbu!",
-        "translation": "It's OK!"
+        "translation": {
+          "en": "It's OK!",
+          "vi": "Không sao!",
+          "id": "Nggak apa-apa!",
+          "fil": "Ayos lang!",
+          "pt": "Tudo bem!",
+          "es": "¡No pasa nada!",
+          "ru": "Всё нормально!",
+          "zh": "没事！"
+        }
       },
-      "guidance": "Suggest next week instead.",
+      "guidance": {
+        "en": "Suggest next week instead.",
+        "vi": "Gợi ý tuần sau thay thế.",
+        "id": "Usulkan minggu depan saja.",
+        "fil": "Magmungkahi ng susunod na linggo.",
+        "pt": "Sugira a semana que vem.",
+        "es": "Propón la semana que viene.",
+        "ru": "Предложите вместо этого следующую неделю.",
+        "zh": "改为提议下周。"
+      },
       "reply": {
         "text": "来週はどう？",
         "segments": [
@@ -372,7 +471,16 @@
             "romaji": "?"
           }
         ],
-        "translation": "How about next week?"
+        "translation": {
+          "en": "How about next week?",
+          "vi": "Tuần sau thì sao?",
+          "id": "Bagaimana kalau minggu depan?",
+          "fil": "Sa susunod na linggo kaya?",
+          "pt": "Que tal semana que vem?",
+          "es": "¿Qué tal la semana que viene?",
+          "ru": "Как насчёт следующей недели?",
+          "zh": "下周怎么样？"
+        }
       },
       "alsoAccept": [
         "来週は？"
@@ -426,9 +534,27 @@
           }
         ],
         "romaji": "Raishū no nan'yōbi?",
-        "translation": "Which day next week?"
+        "translation": {
+          "en": "Which day next week?",
+          "vi": "Tuần sau ngày nào?",
+          "id": "Minggu depan hari apa?",
+          "fil": "Anong araw sa susunod na linggo?",
+          "pt": "Que dia da semana que vem?",
+          "es": "¿Qué día de la semana que viene?",
+          "ru": "В какой день на следующей неделе?",
+          "zh": "下周哪天？"
+        }
       },
-      "guidance": "Suggest Sunday.",
+      "guidance": {
+        "en": "Suggest Sunday.",
+        "vi": "Gợi ý Chủ Nhật.",
+        "id": "Usulkan hari Minggu.",
+        "fil": "Magmungkahi ng Linggo.",
+        "pt": "Sugira domingo.",
+        "es": "Propón el domingo.",
+        "ru": "Предложите воскресенье.",
+        "zh": "提议星期天。"
+      },
       "reply": {
         "text": "日曜日はどう？",
         "segments": [
@@ -481,7 +607,16 @@
             "romaji": "?"
           }
         ],
-        "translation": "How about Sunday?"
+        "translation": {
+          "en": "How about Sunday?",
+          "vi": "Chủ Nhật thì sao?",
+          "id": "Bagaimana kalau hari Minggu?",
+          "fil": "Linggo kaya?",
+          "pt": "Que tal domingo?",
+          "es": "¿Qué tal el domingo?",
+          "ru": "Как насчёт воскресенья?",
+          "zh": "星期天怎么样？"
+        }
       },
       "alsoAccept": [
         "日曜日は？"
@@ -515,9 +650,27 @@
           }
         ],
         "romaji": "Nichiyōbi nara daijōbu!",
-        "translation": "Sunday works!"
+        "translation": {
+          "en": "Sunday works!",
+          "vi": "Chủ Nhật được!",
+          "id": "Hari Minggu bisa!",
+          "fil": "Puwede ang Linggo!",
+          "pt": "Domingo dá!",
+          "es": "¡El domingo me va bien!",
+          "ru": "Воскресенье подходит!",
+          "zh": "星期天可以！"
+        }
       },
-      "guidance": "Say \"great!\"",
+      "guidance": {
+        "en": "Say \"great!\"",
+        "vi": "Nói \"tuyệt!\"",
+        "id": "Bilang \"bagus!\"",
+        "fil": "Sabihin ang \"ayos!\"",
+        "pt": "Diga \"ótimo!\"",
+        "es": "Di \"¡genial!\"",
+        "ru": "Скажите \"отлично!\"",
+        "zh": "说\"太好了！\""
+      },
       "reply": {
         "text": "よかった！",
         "segments": [
@@ -550,7 +703,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "Great!"
+        "translation": {
+          "en": "Great!",
+          "vi": "Tuyệt!",
+          "id": "Bagus!",
+          "fil": "Ayos!",
+          "pt": "Ótimo!",
+          "es": "¡Genial!",
+          "ru": "Отлично!",
+          "zh": "太好了！"
+        }
       },
       "alsoAccept": [
         "やった！"
@@ -576,9 +738,27 @@
           }
         ],
         "romaji": "Nanji ga ii?",
-        "translation": "What time is good?"
+        "translation": {
+          "en": "What time is good?",
+          "vi": "Mấy giờ thì được?",
+          "id": "Jam berapa yang pas?",
+          "fil": "Anong oras ang ayos?",
+          "pt": "Que horas é bom?",
+          "es": "¿A qué hora te va bien?",
+          "ru": "Во сколько удобно?",
+          "zh": "几点方便？"
+        }
       },
-      "guidance": "Say 2 o'clock is good.",
+      "guidance": {
+        "en": "Say 2 o'clock is good.",
+        "vi": "Nói 2 giờ là được.",
+        "id": "Bilang jam 2 pas.",
+        "fil": "Sabihing ayos ang 2 o'clock.",
+        "pt": "Diga que 2 horas é bom.",
+        "es": "Di que a las 2 está bien.",
+        "ru": "Скажите, что в 2 часа удобно.",
+        "zh": "说 2 点可以。"
+      },
       "reply": {
         "text": "2時がいい！",
         "segments": [
@@ -619,7 +799,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "2 o'clock is good!"
+        "translation": {
+          "en": "2 o'clock is good!",
+          "vi": "2 giờ được đó!",
+          "id": "Jam 2 pas!",
+          "fil": "Ayos ang 2 o'clock!",
+          "pt": "2 horas é bom!",
+          "es": "¡A las 2 está bien!",
+          "ru": "В 2 часа удобно!",
+          "zh": "2 点可以！"
+        }
       },
       "alsoAccept": [
         "14時がいい！"
@@ -649,9 +838,27 @@
           }
         ],
         "romaji": "Jā, kafe ni ikō!",
-        "translation": "Then let's go to a café!"
+        "translation": {
+          "en": "Then let's go to a café!",
+          "vi": "Vậy mình đi quán cà phê nhé!",
+          "id": "Kalau begitu, ayo ke kafe!",
+          "fil": "Kung gano'n, punta tayo sa café!",
+          "pt": "Então vamos a um café!",
+          "es": "¡Entonces vamos a una cafetería!",
+          "ru": "Тогда пойдём в кафе!",
+          "zh": "那我们去咖啡馆吧！"
+        }
       },
-      "guidance": "Say \"sounds good!\"",
+      "guidance": {
+        "en": "Say \"sounds good!\"",
+        "vi": "Nói \"nghe hay đấy!\"",
+        "id": "Bilang \"kedengarannya bagus!\"",
+        "fil": "Sabihin ang \"ayos 'yan!\"",
+        "pt": "Diga \"boa ideia!\"",
+        "es": "Di \"¡suena bien!\"",
+        "ru": "Скажите \"звучит отлично!\"",
+        "zh": "说\"不错啊！\""
+      },
       "reply": {
         "text": "いいね！",
         "segments": [
@@ -680,7 +887,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "Sounds good!"
+        "translation": {
+          "en": "Sounds good!",
+          "vi": "Nghe hay đấy!",
+          "id": "Kedengarannya bagus!",
+          "fil": "Ayos 'yan!",
+          "pt": "Boa ideia!",
+          "es": "¡Suena bien!",
+          "ru": "Звучит отлично!",
+          "zh": "不错啊！"
+        }
       },
       "alsoAccept": [
         "うん、いいね！"
@@ -716,9 +932,27 @@
           }
         ],
         "romaji": "Honto ni nichiyōbi de daijōbu?",
-        "translation": "Is Sunday really OK for you?"
+        "translation": {
+          "en": "Is Sunday really OK for you?",
+          "vi": "Chủ Nhật bạn thật sự được chứ?",
+          "id": "Hari Minggu beneran bisa?",
+          "fil": "Okay ka ba talaga sa Linggo?",
+          "pt": "Domingo dá mesmo pra você?",
+          "es": "¿Seguro que el domingo te va bien?",
+          "ru": "Тебе точно подходит воскресенье?",
+          "zh": "星期天你真的可以吗？"
+        }
       },
-      "guidance": "Say yes, it's fine.",
+      "guidance": {
+        "en": "Say yes, it's fine.",
+        "vi": "Nói ừ, được mà.",
+        "id": "Bilang iya, bisa.",
+        "fil": "Sabihing oo, ayos lang.",
+        "pt": "Diga que sim, tudo bem.",
+        "es": "Di que sí, que está bien.",
+        "ru": "Скажите да, всё нормально.",
+        "zh": "说嗯，没问题。"
+      },
       "reply": {
         "text": "うん、大丈夫！",
         "segments": [
@@ -774,7 +1008,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "Yeah, it's fine!"
+        "translation": {
+          "en": "Yeah, it's fine!",
+          "vi": "Ừ, được mà!",
+          "id": "Iya, bisa!",
+          "fil": "Oo, ayos lang!",
+          "pt": "Sim, tudo bem!",
+          "es": "¡Sí, está bien!",
+          "ru": "Да, всё нормально!",
+          "zh": "嗯，没问题！"
+        }
       },
       "alsoAccept": [
         "大丈夫！"
@@ -810,9 +1053,27 @@
           }
         ],
         "romaji": "Jā, nichiyōbi no niji ne!",
-        "translation": "So, Sunday at 2!"
+        "translation": {
+          "en": "So, Sunday at 2!",
+          "vi": "Vậy là 2 giờ Chủ Nhật nhé!",
+          "id": "Jadi, hari Minggu jam 2!",
+          "fil": "So, Linggo, 2 o'clock!",
+          "pt": "Então, domingo às 2!",
+          "es": "Entonces, ¡el domingo a las 2!",
+          "ru": "Итак, воскресенье, в 2!",
+          "zh": "那就星期天 2 点！"
+        }
       },
-      "guidance": "Repeat it to confirm.",
+      "guidance": {
+        "en": "Repeat it to confirm.",
+        "vi": "Nhắc lại để xác nhận.",
+        "id": "Ulangi untuk memastikan.",
+        "fil": "Ulitin para kumpirmahin.",
+        "pt": "Repita para confirmar.",
+        "es": "Repítelo para confirmar.",
+        "ru": "Повторите для подтверждения.",
+        "zh": "重复一遍确认。"
+      },
       "reply": {
         "text": "うん、日曜日の2時ね！",
         "segments": [
@@ -891,7 +1152,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "Yeah, Sunday at 2!"
+        "translation": {
+          "en": "Yeah, Sunday at 2!",
+          "vi": "Ừ, 2 giờ Chủ Nhật!",
+          "id": "Iya, Minggu jam 2!",
+          "fil": "Oo, Linggo, 2 o'clock!",
+          "pt": "Sim, domingo às 2!",
+          "es": "¡Sí, el domingo a las 2!",
+          "ru": "Да, воскресенье, в 2!",
+          "zh": "嗯，星期天 2 点！"
+        }
       },
       "alsoAccept": [
         "うん、2時ね！"
@@ -904,7 +1174,16 @@
       "react": {
         "text": "またね〜👋",
         "romaji": "Mata ne~",
-        "translation": "See you~"
+        "translation": {
+          "en": "See you~",
+          "vi": "Hẹn gặp nhé~",
+          "id": "Sampai jumpa~",
+          "fil": "See you~",
+          "pt": "Até~",
+          "es": "Nos vemos~",
+          "ru": "До встречи~",
+          "zh": "回见~"
+        }
       }
     }
   ],

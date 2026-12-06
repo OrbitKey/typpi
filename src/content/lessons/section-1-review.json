@@ -320,7 +320,16 @@
         "romaji": "?"
       }
     ],
-    "translation": "Sorry, I have plans. How about next week?",
+    "translation": {
+      "en": "Sorry, I have plans. How about next week?",
+      "vi": "Xin lỗi, mình có việc. Tuần sau thì sao?",
+      "id": "Maaf, aku ada urusan. Bagaimana kalau minggu depan?",
+      "fil": "Sorry, may lakad ako. Sa susunod na linggo kaya?",
+      "pt": "Desculpa, tenho compromisso. Que tal semana que vem?",
+      "es": "Perdón, tengo planes. ¿Qué tal la semana que viene?",
+      "ru": "Извини, у меня планы. Как насчёт следующей недели?",
+      "zh": "抱歉，我有安排。下周怎么样？"
+    },
     "alsoAccept": [
       "ごめんね、用事があるんだ。来週はどう？",
       "ごめん、土曜日はだめなんだ。来週はどう？",

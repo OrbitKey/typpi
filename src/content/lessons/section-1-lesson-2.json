@@ -72,9 +72,27 @@
           }
         ],
         "romaji": "Ima doko? Mō eki ni tsuita yo!",
-        "translation": "Where are you? I'm already at the station!"
+        "translation": {
+          "en": "Where are you? I'm already at the station!",
+          "vi": "Bạn đang ở đâu? Mình đến nhà ga rồi!",
+          "id": "Kamu di mana? Aku sudah di stasiun!",
+          "fil": "Nasaan ka na? Nasa istasyon na ako!",
+          "pt": "Cadê você? Já estou na estação!",
+          "es": "¿Dónde estás? ¡Ya estoy en la estación!",
+          "ru": "Ты где? Я уже на станции!",
+          "zh": "你在哪儿？我已经到车站了！"
+        }
       },
-      "guidance": "Say sorry, casually.",
+      "guidance": {
+        "en": "Say sorry, casually.",
+        "vi": "Xin lỗi một cách thân mật.",
+        "id": "Minta maaf dengan santai.",
+        "fil": "Mag-sorry nang casual.",
+        "pt": "Peça desculpas de forma informal.",
+        "es": "Pide perdón de forma informal.",
+        "ru": "Извинитесь неформально.",
+        "zh": "随意地道个歉。"
+      },
       "reply": {
         "text": "ごめんね！",
         "segments": [
@@ -107,7 +125,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "Sorry!"
+        "translation": {
+          "en": "Sorry!",
+          "vi": "Xin lỗi nha!",
+          "id": "Maaf!",
+          "fil": "Sorry!",
+          "pt": "Desculpa!",
+          "es": "¡Perdón!",
+          "ru": "Извини!",
+          "zh": "抱歉！"
+        }
       },
       "alsoAccept": [
         "ごめん！"
@@ -129,9 +156,27 @@
           }
         ],
         "romaji": "Dō shita no?",
-        "translation": "What happened?"
+        "translation": {
+          "en": "What happened?",
+          "vi": "Có chuyện gì vậy?",
+          "id": "Ada apa?",
+          "fil": "Anong nangyari?",
+          "pt": "O que aconteceu?",
+          "es": "¿Qué ha pasado?",
+          "ru": "Что случилось?",
+          "zh": "怎么了？"
+        }
       },
-      "guidance": "Say you'll be a little late.",
+      "guidance": {
+        "en": "Say you'll be a little late.",
+        "vi": "Nói bạn sẽ trễ một chút.",
+        "id": "Bilang kamu akan sedikit terlambat.",
+        "fil": "Sabihing male-late ka nang kaunti.",
+        "pt": "Diga que vai se atrasar um pouco.",
+        "es": "Di que llegarás un poco tarde.",
+        "ru": "Скажите, что немного опоздаете.",
+        "zh": "说你会晚一点。"
+      },
       "reply": {
         "text": "ちょっと遅れる！",
         "segments": [
@@ -183,7 +228,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "I'll be a little late!"
+        "translation": {
+          "en": "I'll be a little late!",
+          "vi": "Mình sẽ trễ một chút!",
+          "id": "Aku bakal sedikit terlambat!",
+          "fil": "Male-late ako nang kaunti!",
+          "pt": "Vou me atrasar um pouco!",
+          "es": "¡Voy a llegar un poco tarde!",
+          "ru": "Я немного опоздаю!",
+          "zh": "我会晚一点到！"
+        }
       },
       "alsoAccept": [
         "ごめん、ちょっと遅れる！"
@@ -217,7 +271,16 @@
       "react": {
         "text": "そっか！",
         "romaji": "Sokka!",
-        "translation": "I see!"
+        "translation": {
+          "en": "I see!",
+          "vi": "À, ra vậy!",
+          "id": "Oh, begitu!",
+          "fil": "Ah, ganoon pala!",
+          "pt": "Entendi!",
+          "es": "¡Ya veo!",
+          "ru": "Понятно!",
+          "zh": "原来如此！"
+        }
       }
     },
     {
@@ -234,9 +297,27 @@
           }
         ],
         "romaji": "Nanpun kurai?",
-        "translation": "About how many minutes?"
+        "translation": {
+          "en": "About how many minutes?",
+          "vi": "Khoảng bao nhiêu phút?",
+          "id": "Kira-kira berapa menit?",
+          "fil": "Mga ilang minuto?",
+          "pt": "Mais ou menos quantos minutos?",
+          "es": "¿Más o menos cuántos minutos?",
+          "ru": "Примерно на сколько минут?",
+          "zh": "大概几分钟？"
+        }
       },
-      "guidance": "Say about 10 minutes.",
+      "guidance": {
+        "en": "Say about 10 minutes.",
+        "vi": "Nói khoảng 10 phút.",
+        "id": "Bilang sekitar 10 menit.",
+        "fil": "Sabihing mga 10 minuto.",
+        "pt": "Diga uns 10 minutos.",
+        "es": "Di unos 10 minutos.",
+        "ru": "Скажите, примерно на 10 минут.",
+        "zh": "说大概 10 分钟。"
+      },
       "reply": {
         "text": "10分くらい！",
         "segments": [
@@ -285,7 +366,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "About 10 minutes!"
+        "translation": {
+          "en": "About 10 minutes!",
+          "vi": "Khoảng 10 phút!",
+          "id": "Sekitar 10 menit!",
+          "fil": "Mga 10 minuto!",
+          "pt": "Uns 10 minutos!",
+          "es": "¡Unos 10 minutos!",
+          "ru": "Примерно на 10 минут!",
+          "zh": "大概 10 分钟！"
+        }
       },
       "alsoAccept": [
         "10分！",
@@ -312,9 +402,27 @@
           }
         ],
         "romaji": "Densha?",
-        "translation": "Is it the train?"
+        "translation": {
+          "en": "Is it the train?",
+          "vi": "Do tàu à?",
+          "id": "Keretanya, ya?",
+          "fil": "Dahil ba sa tren?",
+          "pt": "É o trem?",
+          "es": "¿Es el tren?",
+          "ru": "Из-за поезда?",
+          "zh": "是电车吗？"
+        }
       },
-      "guidance": "Say yeah, it's running late.",
+      "guidance": {
+        "en": "Say yeah, it's running late.",
+        "vi": "Nói ừ, tàu bị trễ.",
+        "id": "Bilang iya, keretanya terlambat.",
+        "fil": "Sabihing oo, late ang tren.",
+        "pt": "Diga que sim, está atrasado.",
+        "es": "Di que sí, que va con retraso.",
+        "ru": "Скажите да, поезд опаздывает.",
+        "zh": "说嗯，电车晚点了。"
+      },
       "reply": {
         "text": "うん、遅れてる。",
         "segments": [
@@ -370,7 +478,16 @@
             "romaji": "."
           }
         ],
-        "translation": "Yeah, it's late."
+        "translation": {
+          "en": "Yeah, it's late.",
+          "vi": "Ừ, tàu bị trễ.",
+          "id": "Iya, keretanya terlambat.",
+          "fil": "Oo, late ang tren.",
+          "pt": "Sim, está atrasado.",
+          "es": "Sí, va con retraso.",
+          "ru": "Да, опаздывает.",
+          "zh": "嗯，晚点了。"
+        }
       },
       "alsoAccept": [
         "うん、電車が遅れてる。"
@@ -404,9 +521,27 @@
           }
         ],
         "romaji": "Daijōbu! Kafe de matteru ne.",
-        "translation": "No problem! I'll wait at the café."
+        "translation": {
+          "en": "No problem! I'll wait at the café.",
+          "vi": "Không sao đâu! Mình sẽ đợi ở quán cà phê.",
+          "id": "Nggak apa-apa! Aku tunggu di kafe.",
+          "fil": "Walang problema! Hihintayin kita sa café.",
+          "pt": "Sem problema! Vou esperar no café.",
+          "es": "¡No pasa nada! Te espero en la cafetería.",
+          "ru": "Ничего страшного! Подожду в кафе.",
+          "zh": "没关系！我在咖啡馆等你。"
+        }
       },
-      "guidance": "Say thanks.",
+      "guidance": {
+        "en": "Say thanks.",
+        "vi": "Nói cảm ơn.",
+        "id": "Bilang terima kasih.",
+        "fil": "Mag-thank you.",
+        "pt": "Agradeça.",
+        "es": "Da las gracias.",
+        "ru": "Скажите спасибо.",
+        "zh": "说谢谢。"
+      },
       "reply": {
         "text": "ありがとう！",
         "segments": [
@@ -443,7 +578,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "Thanks!"
+        "translation": {
+          "en": "Thanks!",
+          "vi": "Cảm ơn nha!",
+          "id": "Makasih!",
+          "fil": "Salamat!",
+          "pt": "Valeu!",
+          "es": "¡Gracias!",
+          "ru": "Спасибо!",
+          "zh": "谢谢！"
+        }
       },
       "alsoAccept": [
         "ありがとう、ごめんね！"
@@ -476,9 +620,27 @@
           }
         ],
         "romaji": "Nanika nomu?",
-        "translation": "Want something to drink?"
+        "translation": {
+          "en": "Want something to drink?",
+          "vi": "Bạn muốn uống gì không?",
+          "id": "Mau minum sesuatu?",
+          "fil": "Gusto mo ng maiinom?",
+          "pt": "Quer alguma coisa para beber?",
+          "es": "¿Quieres algo de beber?",
+          "ru": "Хочешь что-нибудь выпить?",
+          "zh": "想喝点什么吗？"
+        }
       },
-      "guidance": "Say coffee would be great.",
+      "guidance": {
+        "en": "Say coffee would be great.",
+        "vi": "Nói cà phê là được.",
+        "id": "Bilang kopi saja.",
+        "fil": "Sabihing ayos ang kape.",
+        "pt": "Diga que um café seria ótimo.",
+        "es": "Di que un café estaría genial.",
+        "ru": "Скажите, что кофе было бы здорово.",
+        "zh": "说来杯咖啡就好。"
+      },
       "reply": {
         "text": "コーヒーがいい！",
         "segments": [
@@ -523,7 +685,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "Coffee would be great!"
+        "translation": {
+          "en": "Coffee would be great!",
+          "vi": "Cà phê là được rồi!",
+          "id": "Kopi boleh banget!",
+          "fil": "Kape na lang, salamat!",
+          "pt": "Um café seria ótimo!",
+          "es": "¡Un café estaría genial!",
+          "ru": "Кофе было бы здорово!",
+          "zh": "来杯咖啡就太好了！"
+        }
       },
       "alsoAccept": [
         "コーヒー！"
@@ -537,7 +708,16 @@
       "react": {
         "text": "OK！",
         "romaji": "Ōkē!",
-        "translation": "OK!"
+        "translation": {
+          "en": "OK!",
+          "vi": "OK!",
+          "id": "Oke!",
+          "fil": "Sige!",
+          "pt": "Beleza!",
+          "es": "¡Vale!",
+          "ru": "Окей!",
+          "zh": "好！"
+        }
       }
     },
     {
@@ -557,9 +737,27 @@
           }
         ],
         "romaji": "Ato nanpun?",
-        "translation": "How many more minutes?"
+        "translation": {
+          "en": "How many more minutes?",
+          "vi": "Còn mấy phút nữa?",
+          "id": "Berapa menit lagi?",
+          "fil": "Ilang minuto pa?",
+          "pt": "Faltam quantos minutos?",
+          "es": "¿Cuántos minutos más?",
+          "ru": "Сколько ещё минут?",
+          "zh": "还要几分钟？"
+        }
       },
-      "guidance": "Say you'll arrive soon.",
+      "guidance": {
+        "en": "Say you'll arrive soon.",
+        "vi": "Nói bạn sắp đến rồi.",
+        "id": "Bilang kamu sebentar lagi sampai.",
+        "fil": "Sabihing malapit ka na.",
+        "pt": "Diga que vai chegar logo.",
+        "es": "Di que llegarás pronto.",
+        "ru": "Скажите, что скоро будете.",
+        "zh": "说你马上到。"
+      },
       "reply": {
         "text": "もうすぐ着く！",
         "segments": [
@@ -607,7 +805,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "I'll be there soon!"
+        "translation": {
+          "en": "I'll be there soon!",
+          "vi": "Mình sắp đến rồi!",
+          "id": "Sebentar lagi aku sampai!",
+          "fil": "Malapit na ako!",
+          "pt": "Já estou chegando!",
+          "es": "¡Llego enseguida!",
+          "ru": "Скоро буду!",
+          "zh": "我马上到！"
+        }
       },
       "alsoAccept": [
         "もうすぐ！"
@@ -657,9 +864,27 @@
           }
         ],
         "romaji": "A, mieta!",
-        "translation": "Oh, I can see you!"
+        "translation": {
+          "en": "Oh, I can see you!",
+          "vi": "À, mình thấy bạn rồi!",
+          "id": "Oh, aku lihat kamu!",
+          "fil": "Uy, nakikita na kita!",
+          "pt": "Ah, estou te vendo!",
+          "es": "¡Ah, ya te veo!",
+          "ru": "О, я тебя вижу!",
+          "zh": "啊，我看到你了！"
+        }
       },
-      "guidance": "Say sorry again.",
+      "guidance": {
+        "en": "Say sorry again.",
+        "vi": "Xin lỗi thêm lần nữa.",
+        "id": "Minta maaf sekali lagi.",
+        "fil": "Mag-sorry ulit.",
+        "pt": "Peça desculpas de novo.",
+        "es": "Pide perdón otra vez.",
+        "ru": "Извинитесь ещё раз.",
+        "zh": "再道一次歉。"
+      },
       "reply": {
         "text": "ごめんね！",
         "segments": [
@@ -692,7 +917,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "Sorry!"
+        "translation": {
+          "en": "Sorry!",
+          "vi": "Xin lỗi nha!",
+          "id": "Maaf!",
+          "fil": "Sorry!",
+          "pt": "Desculpa!",
+          "es": "¡Perdón!",
+          "ru": "Извини!",
+          "zh": "抱歉！"
+        }
       },
       "alsoAccept": [
         "ごめん！"
@@ -706,7 +940,16 @@
       "react": {
         "text": "ぜんぜん大丈夫だよ😊",
         "romaji": "Zenzen daijōbu da yo.",
-        "translation": "It's totally fine."
+        "translation": {
+          "en": "It's totally fine.",
+          "vi": "Hoàn toàn không sao đâu.",
+          "id": "Sama sekali nggak apa-apa.",
+          "fil": "Ayos lang talaga.",
+          "pt": "Está tudo bem, sério.",
+          "es": "No pasa nada, de verdad.",
+          "ru": "Всё совершенно нормально.",
+          "zh": "完全没关系。"
+        }
       }
     },
     {
@@ -726,9 +969,27 @@
           }
         ],
         "romaji": "Kōhī, kattoita yo.",
-        "translation": "I bought you a coffee."
+        "translation": {
+          "en": "I bought you a coffee.",
+          "vi": "Mình mua cà phê cho bạn rồi.",
+          "id": "Aku sudah belikan kamu kopi.",
+          "fil": "Binilhan kita ng kape.",
+          "pt": "Comprei um café para você.",
+          "es": "Te he comprado un café.",
+          "ru": "Я купил тебе кофе.",
+          "zh": "我给你买了咖啡。"
+        }
       },
-      "guidance": "Say thanks.",
+      "guidance": {
+        "en": "Say thanks.",
+        "vi": "Nói cảm ơn.",
+        "id": "Bilang terima kasih.",
+        "fil": "Mag-thank you.",
+        "pt": "Agradeça.",
+        "es": "Da las gracias.",
+        "ru": "Скажите спасибо.",
+        "zh": "说谢谢。"
+      },
       "reply": {
         "text": "ありがとう！",
         "segments": [
@@ -765,7 +1026,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "Thanks!"
+        "translation": {
+          "en": "Thanks!",
+          "vi": "Cảm ơn nha!",
+          "id": "Makasih!",
+          "fil": "Salamat!",
+          "pt": "Valeu!",
+          "es": "¡Gracias!",
+          "ru": "Спасибо!",
+          "zh": "谢谢！"
+        }
       },
       "alsoAccept": [
         "やった、ありがとう！"
@@ -794,9 +1064,27 @@
           }
         ],
         "romaji": "Jā, ikō!",
-        "translation": "OK, let's go!"
+        "translation": {
+          "en": "OK, let's go!",
+          "vi": "OK, đi thôi!",
+          "id": "Oke, ayo jalan!",
+          "fil": "Sige, tara na!",
+          "pt": "Beleza, vamos!",
+          "es": "¡Vale, vamos!",
+          "ru": "Окей, пошли!",
+          "zh": "好，走吧！"
+        }
       },
-      "guidance": "Say \"sounds good!\"",
+      "guidance": {
+        "en": "Say \"sounds good!\"",
+        "vi": "Nói \"nghe hay đấy!\"",
+        "id": "Bilang \"kedengarannya bagus!\"",
+        "fil": "Sabihin ang \"ayos 'yan!\"",
+        "pt": "Diga \"boa ideia!\"",
+        "es": "Di \"¡suena bien!\"",
+        "ru": "Скажите \"звучит отлично!\"",
+        "zh": "说\"不错啊！\""
+      },
       "reply": {
         "text": "いいね！",
         "segments": [
@@ -825,7 +1113,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "Sounds good!"
+        "translation": {
+          "en": "Sounds good!",
+          "vi": "Nghe hay đấy!",
+          "id": "Kedengarannya bagus!",
+          "fil": "Ayos 'yan!",
+          "pt": "Boa ideia!",
+          "es": "¡Suena bien!",
+          "ru": "Звучит отлично!",
+          "zh": "不错啊！"
+        }
       },
       "alsoAccept": [
         "うん！"

@@ -7,6 +7,7 @@ import { useEffect, useState } from "react";
 import { Avatar } from "@/components/chat/avatar";
 import { useLocale } from "@/components/i18n/locale-provider";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
+import { track } from "@/lib/analytics";
 import type { MessageKey } from "@/lib/i18n";
 import { characters } from "@/lib/characters";
 import { plans, type PlanId } from "@/lib/plans";
@@ -61,7 +62,10 @@ export function PlansDialog({
   const [picked, setPicked] = useState<PlanId>(currentPlan === "individual" ? "premium" : "individual");
 
   useEffect(() => {
-    if (open) setPicked(currentPlan === "individual" ? "premium" : "individual");
+    if (open) {
+      setPicked(currentPlan === "individual" ? "premium" : "individual");
+      track("paywall_view");
+    }
   }, [open, currentPlan]);
 
   const choose = async (id: PlanId) => {
@@ -76,6 +80,7 @@ export function PlansDialog({
       return;
     }
     setSaving(id);
+    track("checkout_start", { plan: id });
     const here = new URL(window.location.href);
     here.searchParams.delete("session_id");
     const response = await fetch("/api/stripe/checkout", {

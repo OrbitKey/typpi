@@ -14,6 +14,7 @@ import { ChoiceGroup } from "@/components/ui/choice-cards";
 import { Label } from "@/components/ui/label";
 import { Stars } from "@/components/ui/stars";
 import { Switch } from "@/components/ui/switch";
+import { identifyUser, track } from "@/lib/analytics";
 import { characters } from "@/lib/characters";
 import { flushGuestProgress } from "@/lib/guest-progress";
 import { createClient } from "@/lib/supabase/client";
@@ -42,6 +43,10 @@ export default function SignupPage() {
     if (step === "email") emailRef.current?.focus();
   }, [step]);
 
+  useEffect(() => {
+    track("signup_start");
+  }, []);
+
   // Returning from the magic link: the callback set the session, then sent us here.
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
@@ -59,6 +64,7 @@ export default function SignupPage() {
         }
         return;
       }
+      identifyUser(data.user.id);
       const { data: profile } = await supabase
         .from("profiles")
         .select("daily_goal_minutes")
@@ -149,6 +155,8 @@ export default function SignupPage() {
       setEmailError(error.message);
       return;
     }
+    identifyUser(user.id);
+    track("signup_complete");
     await flushGuestProgress();
     router.push("/pathway");
   };

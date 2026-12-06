@@ -1,6 +1,7 @@
 import { lessonPhraseId } from "@/lib/guest-progress";
 import type { RubyLine } from "@/lib/lesson";
 import { listContentLessons } from "@/lib/lesson-content";
+import { localize } from "@/lib/lesson-locale";
 
 /* Phrases studied so far (D-PHR-01) — sample data from lesson 1 "Running late". */
 export type Phrase = { id: string; ja: RubyLine; en: string; section: string };
@@ -71,7 +72,7 @@ export function contentPhraseGroups(): typeof phraseGroups {
         {
           id: lessonPhraseId(lesson.section.number, lesson.lesson.number, id),
           section: lesson.section.title,
-          en: exchange.reply.translation,
+          en: localize(exchange.reply.translation, "en"),
           ja: exchange.reply.segments,
         },
       ];

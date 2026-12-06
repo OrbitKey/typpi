@@ -12,6 +12,7 @@ import "@fontsource-variable/noto-sans-bengali";
 import "@fontsource-variable/noto-sans-sinhala";
 import "@fontsource/noto-sans-myanmar";
 
+import { AnalyticsProvider } from "@/components/analytics/analytics-provider";
 import { LocaleProvider } from "@/components/i18n/locale-provider";
 
 import "./globals.css";
@@ -45,7 +46,9 @@ export default function RootLayout({
   return (
     <html lang="en" className="h-full">
       <body className="min-h-full">
-        <LocaleProvider>{children}</LocaleProvider>
+        <LocaleProvider>
+          <AnalyticsProvider>{children}</AnalyticsProvider>
+        </LocaleProvider>
       </body>
     </html>
   );

@@ -100,10 +100,17 @@ function fields(block) {
 const none = (v) => (!v || /^none$/i.test(v.trim()) ? null : v.trim());
 const list = (v, sep = /\s+\/\s+/) => (none(v) ? v.split(sep).map((x) => x.trim()).filter(Boolean) : []);
 
+/** Learner-facing English → `{ en }` for now; other locales fill in later. */
+function L(en) {
+  return en == null || en === "" ? en : { en };
+}
+
 function parseReact(v) {
   if (!none(v)) return null;
   const parts = v.split(/\s+\/\s+/);
-  return parts.length >= 3 ? { text: parts[0], romaji: parts[1], translation: parts.slice(2).join(" / ") } : { text: v.trim() };
+  return parts.length >= 3
+    ? { text: parts[0], romaji: parts[1], translation: L(parts.slice(2).join(" / ")) }
+    : { text: v.trim() };
 }
 function parseChoice(v) {
   if (!none(v)) return null;
@@ -164,11 +171,11 @@ function parseLesson(txt, file) {
         const [tag, ...note] = (f["NEW / REVIEW"] ?? "").split(/\s+(?=\()/);
         exchanges.push({
           id: n,
-          character: { text: f["CHARACTER SAYS"], segments: cSegs, romaji: f["ROMAJI"], translation: f["TRANSLATION"] },
-          guidance: f["LEARNER GUIDANCE"],
+          character: { text: f["CHARACTER SAYS"], segments: cSegs, romaji: f["ROMAJI"], translation: L(f["TRANSLATION"]) },
+          guidance: L(f["LEARNER GUIDANCE"]),
           reply: {
             text: f["LEARNER REPLY"], segments: rSegs, kana, romaji: f["REPLY ROMAJI"], keys, syllables,
-            translation: f["REPLY TRANSLATION"],
+            translation: L(f["REPLY TRANSLATION"]),
           },
           alsoAccept: list(f["ALSO ACCEPT"]),
           choice: parseChoice(f["KANJI CHOICE"]),
@@ -204,7 +211,7 @@ function parseReview(txt, file) {
       const segs = segment(f["ANSWER"], parseReadings(f["READINGS"]));
       const kana = segmentsToKana(segs);
       typed = { prompt: f["ENGLISH PROMPT"], answer: f["ANSWER"], segments: segs, kana, romaji: f["ROMAJI"], keys: f["TYPING KEYS"],
-        syllables: syllabify(kana), translation: f["TRANSLATION"], alsoAccept: list(f["ALSO ACCEPT"]), check: f["CHECK"] };
+        syllables: syllabify(kana), translation: L(f["TRANSLATION"]), alsoAccept: list(f["ALSO ACCEPT"]), check: f["CHECK"] };
       if (typed.keys && typed.syllables.map((s) => s.romaji).join("") !== typed.keys)
         warnings.push(`${path.basename(file)} typed message: TYPING KEYS ≠ generated`);
     }

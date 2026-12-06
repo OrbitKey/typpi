@@ -3,6 +3,8 @@
 import { useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useState } from "react";
 
+import { track } from "@/lib/analytics";
+
 function StripeReturnInner() {
   const sessionId = useSearchParams().get("session_id");
   const [error, setError] = useState("");
@@ -16,12 +18,14 @@ function StripeReturnInner() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ sessionId }),
       });
-      const body = (await response.json().catch(() => null)) as { error?: string } | null;
+      const body = (await response.json().catch(() => null)) as { error?: string; plan?: string } | null;
       if (ignore) return;
       if (!response.ok) {
         setError(body?.error || "Couldn't confirm the payment.");
         return;
       }
+      if (body?.plan) track("purchase", { plan: body.plan });
+      else track("purchase");
       const url = new URL(window.location.href);
       url.searchParams.delete("session_id");
       url.searchParams.delete("plan");

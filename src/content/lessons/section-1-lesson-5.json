@@ -61,9 +61,27 @@
           }
         ],
         "romaji": "Yahhō! Genki?",
-        "translation": "Hey! How are you?"
+        "translation": {
+          "en": "Hey! How are you?",
+          "vi": "Này! Khỏe không?",
+          "id": "Hei! Apa kabar?",
+          "fil": "Uy! Kumusta?",
+          "pt": "Ei! Tudo bem?",
+          "es": "¡Hey! ¿Qué tal?",
+          "ru": "Привет! Как дела?",
+          "zh": "嘿！最近好吗？"
+        }
       },
-      "guidance": "Say you're good, and that you have news.",
+      "guidance": {
+        "en": "Say you're good, and that you have news.",
+        "vi": "Nói bạn khỏe và có tin muốn kể.",
+        "id": "Bilang kamu baik, dan kamu punya kabar.",
+        "fil": "Sabihing mabuti ka, at may balita ka.",
+        "pt": "Diga que está bem e que tem uma novidade.",
+        "es": "Di que estás bien y que tienes noticias.",
+        "ru": "Скажите, что у вас всё хорошо и что есть новость.",
+        "zh": "说你很好，并且有消息要说。"
+      },
       "reply": {
         "text": "元気だよ！ニュースがあるんだ！",
         "segments": [
@@ -140,7 +158,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "I'm good! I have some news!"
+        "translation": {
+          "en": "I'm good! I have some news!",
+          "vi": "Mình khỏe! Mình có tin này!",
+          "id": "Aku baik! Aku punya kabar!",
+          "fil": "Mabuti ako! May balita ako!",
+          "pt": "Tudo bem! Tenho uma novidade!",
+          "es": "¡Estoy bien! ¡Tengo noticias!",
+          "ru": "У меня всё хорошо! У меня есть новость!",
+          "zh": "我很好！我有个消息！"
+        }
       },
       "alsoAccept": [
         "ニュースがあるんだ！"
@@ -183,9 +210,27 @@
           }
         ],
         "romaji": "E, nani nani?",
-        "translation": "Oh, what is it?"
+        "translation": {
+          "en": "Oh, what is it?",
+          "vi": "Ồ, tin gì vậy?",
+          "id": "Oh, kabar apa?",
+          "fil": "Uy, ano 'yon?",
+          "pt": "Ah, o que é?",
+          "es": "Ah, ¿qué es?",
+          "ru": "О, какая?",
+          "zh": "哦，什么消息？"
+        }
       },
-      "guidance": "Say you got a job.",
+      "guidance": {
+        "en": "Say you got a job.",
+        "vi": "Nói bạn đã có việc làm.",
+        "id": "Bilang kamu dapat pekerjaan.",
+        "fil": "Sabihing natanggap ka sa trabaho.",
+        "pt": "Diga que conseguiu um emprego.",
+        "es": "Di que te han dado un trabajo.",
+        "ru": "Скажите, что нашли работу.",
+        "zh": "说你找到工作了。"
+      },
       "reply": {
         "text": "仕事が決まった！",
         "segments": [
@@ -245,7 +290,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "I got a job!"
+        "translation": {
+          "en": "I got a job!",
+          "vi": "Mình có việc làm rồi!",
+          "id": "Aku dapat kerja!",
+          "fil": "May trabaho na ako!",
+          "pt": "Consegui um emprego!",
+          "es": "¡Tengo trabajo!",
+          "ru": "Меня взяли на работу!",
+          "zh": "我找到工作了！"
+        }
       },
       "alsoAccept": [
         "仕事、決まった！"
@@ -288,9 +342,27 @@
           }
         ],
         "romaji": "Sugoi! Omedetō!",
-        "translation": "Amazing! Congratulations!"
+        "translation": {
+          "en": "Amazing! Congratulations!",
+          "vi": "Tuyệt vời! Chúc mừng nhé!",
+          "id": "Keren! Selamat!",
+          "fil": "Ang galing! Congrats!",
+          "pt": "Incrível! Parabéns!",
+          "es": "¡Increíble! ¡Enhorabuena!",
+          "ru": "Здорово! Поздравляю!",
+          "zh": "太棒了！恭喜！"
+        }
       },
-      "guidance": "Say thanks.",
+      "guidance": {
+        "en": "Say thanks.",
+        "vi": "Nói cảm ơn.",
+        "id": "Bilang terima kasih.",
+        "fil": "Mag-thank you.",
+        "pt": "Agradeça.",
+        "es": "Da las gracias.",
+        "ru": "Скажите спасибо.",
+        "zh": "说谢谢。"
+      },
       "reply": {
         "text": "ありがとう！",
         "segments": [
@@ -327,7 +399,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "Thanks!"
+        "translation": {
+          "en": "Thanks!",
+          "vi": "Cảm ơn nha!",
+          "id": "Makasih!",
+          "fil": "Salamat!",
+          "pt": "Valeu!",
+          "es": "¡Gracias!",
+          "ru": "Спасибо!",
+          "zh": "谢谢！"
+        }
       },
       "alsoAccept": [
         "ありがとう〜！"
@@ -356,9 +437,27 @@
           }
         ],
         "romaji": "Donna shigoto?",
-        "translation": "What kind of job?"
+        "translation": {
+          "en": "What kind of job?",
+          "vi": "Công việc gì vậy?",
+          "id": "Kerja apa?",
+          "fil": "Anong klaseng trabaho?",
+          "pt": "Que tipo de trabalho?",
+          "es": "¿Qué tipo de trabajo?",
+          "ru": "Какая работа?",
+          "zh": "什么工作？"
+        }
       },
-      "guidance": "Say a job at a café.",
+      "guidance": {
+        "en": "Say a job at a café.",
+        "vi": "Nói làm ở quán cà phê.",
+        "id": "Bilang kerja di kafe.",
+        "fil": "Sabihing trabaho sa café.",
+        "pt": "Diga um trabalho num café.",
+        "es": "Di un trabajo en una cafetería.",
+        "ru": "Скажите, работа в кафе.",
+        "zh": "说在咖啡馆工作。"
+      },
       "reply": {
         "text": "カフェの仕事！",
         "segments": [
@@ -406,7 +505,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "A job at a café!"
+        "translation": {
+          "en": "A job at a café!",
+          "vi": "Làm ở quán cà phê!",
+          "id": "Kerja di kafe!",
+          "fil": "Trabaho sa café!",
+          "pt": "Um trabalho num café!",
+          "es": "¡Un trabajo en una cafetería!",
+          "ru": "Работа в кафе!",
+          "zh": "在咖啡馆工作！"
+        }
       },
       "alsoAccept": [
         "カフェのバイト！"
@@ -429,9 +537,27 @@
           }
         ],
         "romaji": "Ii ne! Doko no kafe?",
-        "translation": "Nice! Which café?"
+        "translation": {
+          "en": "Nice! Which café?",
+          "vi": "Hay quá! Quán nào?",
+          "id": "Mantap! Kafe yang mana?",
+          "fil": "Nice! Aling café?",
+          "pt": "Que legal! Qual café?",
+          "es": "¡Qué bien! ¿Qué cafetería?",
+          "ru": "Классно! В каком кафе?",
+          "zh": "不错嘛！哪家咖啡馆？"
+        }
       },
-      "guidance": "Say the café at the station.",
+      "guidance": {
+        "en": "Say the café at the station.",
+        "vi": "Nói quán cà phê ở nhà ga.",
+        "id": "Bilang kafe di stasiun.",
+        "fil": "Sabihing ang café sa istasyon.",
+        "pt": "Diga o café da estação.",
+        "es": "Di la cafetería de la estación.",
+        "ru": "Скажите, в кафе на станции.",
+        "zh": "说车站的那家咖啡馆。"
+      },
       "reply": {
         "text": "駅のカフェ！",
         "segments": [
@@ -472,7 +598,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "The café at the station!"
+        "translation": {
+          "en": "The café at the station!",
+          "vi": "Quán cà phê ở nhà ga!",
+          "id": "Kafe di stasiun!",
+          "fil": "Ang café sa istasyon!",
+          "pt": "O café da estação!",
+          "es": "¡La cafetería de la estación!",
+          "ru": "В кафе на станции!",
+          "zh": "车站的那家咖啡馆！"
+        }
       },
       "alsoAccept": [
         "駅のカフェだよ！"
@@ -495,9 +630,27 @@
           }
         ],
         "romaji": "Itsu kara?",
-        "translation": "From when?"
+        "translation": {
+          "en": "From when?",
+          "vi": "Từ khi nào?",
+          "id": "Mulai kapan?",
+          "fil": "Kailan magsisimula?",
+          "pt": "A partir de quando?",
+          "es": "¿Desde cuándo?",
+          "ru": "С какого числа?",
+          "zh": "从什么时候开始？"
+        }
       },
-      "guidance": "Say from next month.",
+      "guidance": {
+        "en": "Say from next month.",
+        "vi": "Nói từ tháng sau.",
+        "id": "Bilang mulai bulan depan.",
+        "fil": "Sabihing sa susunod na buwan.",
+        "pt": "Diga a partir do mês que vem.",
+        "es": "Di desde el mes que viene.",
+        "ru": "Скажите, со следующего месяца.",
+        "zh": "说从下个月开始。"
+      },
       "reply": {
         "text": "来月から！",
         "segments": [
@@ -542,7 +695,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "From next month!"
+        "translation": {
+          "en": "From next month!",
+          "vi": "Từ tháng sau!",
+          "id": "Mulai bulan depan!",
+          "fil": "Sa susunod na buwan!",
+          "pt": "A partir do mês que vem!",
+          "es": "¡Desde el mes que viene!",
+          "ru": "Со следующего месяца!",
+          "zh": "从下个月开始！"
+        }
       },
       "alsoAccept": [
         "来月からだよ！"
@@ -568,9 +730,27 @@
           }
         ],
         "romaji": "Kinchō suru?",
-        "translation": "Are you nervous?"
+        "translation": {
+          "en": "Are you nervous?",
+          "vi": "Bạn có hồi hộp không?",
+          "id": "Kamu deg-degan?",
+          "fil": "Kinakabahan ka ba?",
+          "pt": "Está nervoso?",
+          "es": "¿Estás nervioso?",
+          "ru": "Волнуешься?",
+          "zh": "紧张吗？"
+        }
       },
-      "guidance": "Say a little.",
+      "guidance": {
+        "en": "Say a little.",
+        "vi": "Nói một chút.",
+        "id": "Bilang sedikit.",
+        "fil": "Sabihing medyo.",
+        "pt": "Diga um pouco.",
+        "es": "Di un poco.",
+        "ru": "Скажите, немного.",
+        "zh": "说有一点。"
+      },
       "reply": {
         "text": "ちょっとね。",
         "segments": [
@@ -603,7 +783,16 @@
             "romaji": "."
           }
         ],
-        "translation": "A little."
+        "translation": {
+          "en": "A little.",
+          "vi": "Một chút.",
+          "id": "Sedikit.",
+          "fil": "Medyo.",
+          "pt": "Um pouco.",
+          "es": "Un poco.",
+          "ru": "Немного.",
+          "zh": "有一点。"
+        }
       },
       "alsoAccept": [
         "ちょっと！"
@@ -637,9 +826,27 @@
           }
         ],
         "romaji": "Daijōbu! Zettai dekiru yo!",
-        "translation": "Don't worry! You can definitely do it!"
+        "translation": {
+          "en": "Don't worry! You can definitely do it!",
+          "vi": "Đừng lo! Bạn chắc chắn làm được!",
+          "id": "Jangan khawatir! Kamu pasti bisa!",
+          "fil": "Huwag kang mag-alala! Kayang-kaya mo 'yan!",
+          "pt": "Não se preocupe! Você com certeza consegue!",
+          "es": "¡No te preocupes! ¡Seguro que puedes!",
+          "ru": "Не переживай! У тебя точно всё получится!",
+          "zh": "别担心！你一定没问题！"
+        }
       },
-      "guidance": "Say thanks, you'll do your best.",
+      "guidance": {
+        "en": "Say thanks, you'll do your best.",
+        "vi": "Nói cảm ơn, bạn sẽ cố gắng.",
+        "id": "Bilang terima kasih, kamu akan berusaha.",
+        "fil": "Mag-thank you, at sabihing gagawin mo ang best mo.",
+        "pt": "Agradeça e diga que vai dar o seu melhor.",
+        "es": "Da las gracias y di que darás lo mejor de ti.",
+        "ru": "Поблагодарите и скажите, что постараетесь.",
+        "zh": "说谢谢，你会加油的。"
+      },
       "reply": {
         "text": "ありがとう、がんばる！",
         "segments": [
@@ -696,7 +903,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "Thanks, I'll do my best!"
+        "translation": {
+          "en": "Thanks, I'll do my best!",
+          "vi": "Cảm ơn, mình sẽ cố gắng!",
+          "id": "Makasih, aku akan berusaha!",
+          "fil": "Salamat, gagawin ko ang best ko!",
+          "pt": "Valeu, vou dar o meu melhor!",
+          "es": "¡Gracias, daré lo mejor de mí!",
+          "ru": "Спасибо, я постараюсь!",
+          "zh": "谢谢，我会加油的！"
+        }
       },
       "alsoAccept": [
         "がんばる！"
@@ -707,7 +923,16 @@
       "react": {
         "text": "その調子！",
         "romaji": "Sono chōshi!",
-        "translation": "That's the spirit!"
+        "translation": {
+          "en": "That's the spirit!",
+          "vi": "Tinh thần thế là tốt!",
+          "id": "Nah, begitu semangatnya!",
+          "fil": "'Yan ang gusto ko!",
+          "pt": "Esse é o espírito!",
+          "es": "¡Así se habla!",
+          "ru": "Вот это настрой!",
+          "zh": "就是要这股劲儿！"
+        }
       }
     },
     {
@@ -731,9 +956,27 @@
           }
         ],
         "romaji": "Kondo, oiwai shiyō!",
-        "translation": "Let's celebrate sometime!"
+        "translation": {
+          "en": "Let's celebrate sometime!",
+          "vi": "Hôm nào mình ăn mừng nhé!",
+          "id": "Kapan-kapan kita rayakan, yuk!",
+          "fil": "Mag-celebrate tayo minsan!",
+          "pt": "Vamos comemorar qualquer dia!",
+          "es": "¡Celebrémoslo algún día!",
+          "ru": "Давай как-нибудь отметим!",
+          "zh": "找时间庆祝一下吧！"
+        }
       },
-      "guidance": "Say \"yeah, let's go for lunch!\"",
+      "guidance": {
+        "en": "Say \"yeah, let's go for lunch!\"",
+        "vi": "Nói \"ừ, đi ăn trưa nhé!\"",
+        "id": "Bilang \"iya, ayo makan siang!\"",
+        "fil": "Sabihin ang \"oo, lunch tayo!\"",
+        "pt": "Diga \"sim, vamos almoçar!\"",
+        "es": "Di \"¡sí, vamos a comer!\"",
+        "ru": "Скажите \"да, пойдём пообедаем!\"",
+        "zh": "说\"嗯，一起去吃午饭吧！\""
+      },
       "reply": {
         "text": "うん、ランチ行こう！",
         "segments": [
@@ -793,7 +1036,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "Yeah, let's go for lunch!"
+        "translation": {
+          "en": "Yeah, let's go for lunch!",
+          "vi": "Ừ, đi ăn trưa nhé!",
+          "id": "Iya, ayo makan siang!",
+          "fil": "Oo, lunch tayo!",
+          "pt": "Sim, vamos almoçar!",
+          "es": "¡Sí, vamos a comer!",
+          "ru": "Да, пойдём пообедаем!",
+          "zh": "嗯，一起去吃午饭吧！"
+        }
       },
       "alsoAccept": [
         "いいね、ランチ行こう！"
@@ -823,9 +1075,27 @@
           }
         ],
         "romaji": "Jā, mata ne! Shigoto ganbatte!",
-        "translation": "See you! Good luck with the job!"
+        "translation": {
+          "en": "See you! Good luck with the job!",
+          "vi": "Hẹn gặp lại! Chúc công việc suôn sẻ!",
+          "id": "Sampai jumpa! Semangat kerjanya!",
+          "fil": "See you! Good luck sa trabaho!",
+          "pt": "Até mais! Boa sorte no trabalho!",
+          "es": "¡Nos vemos! ¡Suerte con el trabajo!",
+          "ru": "До встречи! Удачи на работе!",
+          "zh": "回见！工作加油！"
+        }
       },
-      "guidance": "Say thanks and see you.",
+      "guidance": {
+        "en": "Say thanks and see you.",
+        "vi": "Nói cảm ơn và hẹn gặp lại.",
+        "id": "Bilang terima kasih dan sampai jumpa.",
+        "fil": "Mag-thank you at mag-see you.",
+        "pt": "Agradeça e diga até mais.",
+        "es": "Da las gracias y di nos vemos.",
+        "ru": "Поблагодарите и попрощайтесь.",
+        "zh": "说谢谢和再见。"
+      },
       "reply": {
         "text": "ありがとう！またね！",
         "segments": [
@@ -878,7 +1148,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "Thanks! See you!"
+        "translation": {
+          "en": "Thanks! See you!",
+          "vi": "Cảm ơn! Hẹn gặp lại!",
+          "id": "Makasih! Sampai jumpa!",
+          "fil": "Salamat! See you!",
+          "pt": "Valeu! Até mais!",
+          "es": "¡Gracias! ¡Nos vemos!",
+          "ru": "Спасибо! До встречи!",
+          "zh": "谢谢！回见！"
+        }
       },
       "alsoAccept": [
         "またね！"

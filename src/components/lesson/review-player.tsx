@@ -10,7 +10,9 @@ import { ChatList } from "@/components/lesson/chat-list";
 import { LessonHeader } from "@/components/lesson/lesson-header";
 import { LessonPlayer } from "@/components/lesson/lesson-player";
 import type { Lesson, QuizQuestion, SectionReview } from "@/content/lessons/types";
+import { track } from "@/lib/analytics";
 import { characters } from "@/lib/characters";
+import { resolveSectionReview } from "@/lib/lesson-locale";
 import { cn } from "@/lib/utils";
 
 type Option = { text: string; correct: boolean };
@@ -71,8 +73,9 @@ function lessonFromReview(review: SectionReview): Lesson | null {
 }
 
 /** 12 questions from the section review, then the one message the learner types. */
-export function ReviewPlayer({ review }: { review: SectionReview }) {
-  const { t } = useLocale();
+export function ReviewPlayer({ review: rawReview }: { review: SectionReview }) {
+  const { t, locale } = useLocale();
+  const review = resolveSectionReview(rawReview, locale);
   const partner = characters.renFriend;
   const questions = review.quiz.map((item, index) => ({
     question: item.question,
@@ -110,6 +113,13 @@ export function ReviewPlayer({ review }: { review: SectionReview }) {
       setQ(q + 1);
       setSelected(0);
     } else {
+      track("quiz_complete", {
+        score: nextScore,
+        total: questions.length,
+        skipped: false,
+        section: review.section.number,
+        lesson: 0,
+      });
       setPhase(typedLesson ? "type" : "done");
     }
   };
@@ -134,7 +144,16 @@ export function ReviewPlayer({ review }: { review: SectionReview }) {
       </button>
       <button
         type="button"
-        onClick={() => setPhase(typedLesson ? "type" : "done")}
+        onClick={() => {
+          track("quiz_complete", {
+            score,
+            total: questions.length,
+            skipped: true,
+            section: review.section.number,
+            lesson: 0,
+          });
+          setPhase(typedLesson ? "type" : "done");
+        }}
         className="mx-auto block rounded-sm py-1 font-display text-sm font-medium text-text-secondary outline-none hover:underline focus-visible:ring-2 focus-visible:ring-ring max-md:order-1"
       >
         Skip quiz

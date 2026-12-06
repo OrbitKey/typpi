@@ -59,9 +59,27 @@
           }
         ],
         "romaji": "Yahhō! Genki?",
-        "translation": "Hey! How are you?"
+        "translation": {
+          "en": "Hey! How are you?",
+          "vi": "Này! Khỏe không?",
+          "id": "Hei! Apa kabar?",
+          "fil": "Uy! Kumusta?",
+          "pt": "Ei! Tudo bem?",
+          "es": "¡Hey! ¿Qué tal?",
+          "ru": "Привет! Как дела?",
+          "zh": "嘿！最近好吗？"
+        }
       },
-      "guidance": "Say you're good.",
+      "guidance": {
+        "en": "Say you're good.",
+        "vi": "Nói bạn khỏe.",
+        "id": "Bilang kamu baik.",
+        "fil": "Sabihing mabuti ka.",
+        "pt": "Diga que está bem.",
+        "es": "Di que estás bien.",
+        "ru": "Скажите, что у вас всё хорошо.",
+        "zh": "说你很好。"
+      },
       "reply": {
         "text": "元気だよ！",
         "segments": [
@@ -102,7 +120,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "I'm good!"
+        "translation": {
+          "en": "I'm good!",
+          "vi": "Mình khỏe!",
+          "id": "Aku baik!",
+          "fil": "Mabuti ako!",
+          "pt": "Tudo bem!",
+          "es": "¡Estoy bien!",
+          "ru": "У меня всё хорошо!",
+          "zh": "我很好！"
+        }
       },
       "alsoAccept": [
         "うん、元気！"
@@ -123,9 +150,27 @@
           }
         ],
         "romaji": "Dō shita no?",
-        "translation": "What's up?"
+        "translation": {
+          "en": "What's up?",
+          "vi": "Có gì vậy?",
+          "id": "Ada apa?",
+          "fil": "Bakit?",
+          "pt": "O que foi?",
+          "es": "¿Qué pasa?",
+          "ru": "Что такое?",
+          "zh": "怎么了？"
+        }
       },
-      "guidance": "Ask if Ren is free today.",
+      "guidance": {
+        "en": "Ask if Ren is free today.",
+        "vi": "Hỏi xem hôm nay Ren có rảnh không.",
+        "id": "Tanya apakah Ren senggang hari ini.",
+        "fil": "Itanong kung libre si Ren ngayon.",
+        "pt": "Pergunte se Ren está livre hoje.",
+        "es": "Pregunta si Ren está libre hoy.",
+        "ru": "Спросите, свободен ли Рен сегодня.",
+        "zh": "问 Ren 今天有没有空。"
+      },
       "reply": {
         "text": "今日ひま？",
         "segments": [
@@ -162,7 +207,16 @@
             "romaji": "?"
           }
         ],
-        "translation": "Are you free today?"
+        "translation": {
+          "en": "Are you free today?",
+          "vi": "Hôm nay bạn rảnh không?",
+          "id": "Hari ini kamu senggang?",
+          "fil": "Libre ka ba ngayon?",
+          "pt": "Você está livre hoje?",
+          "es": "¿Estás libre hoy?",
+          "ru": "Ты сегодня свободен?",
+          "zh": "你今天有空吗？"
+        }
       },
       "alsoAccept": [
         "今日、ひま？"
@@ -185,9 +239,27 @@
           }
         ],
         "romaji": "Un, hima da yo!",
-        "translation": "Yeah, I'm free!"
+        "translation": {
+          "en": "Yeah, I'm free!",
+          "vi": "Ừ, mình rảnh!",
+          "id": "Iya, aku senggang!",
+          "fil": "Oo, libre ako!",
+          "pt": "Sim, estou livre!",
+          "es": "¡Sí, estoy libre!",
+          "ru": "Да, я свободен!",
+          "zh": "嗯，我有空！"
+        }
       },
-      "guidance": "Invite Ren to lunch together.",
+      "guidance": {
+        "en": "Invite Ren to lunch together.",
+        "vi": "Rủ Ren cùng đi ăn trưa.",
+        "id": "Ajak Ren makan siang bersama.",
+        "fil": "Yayain si Ren na mag-lunch nang magkasama.",
+        "pt": "Convide Ren para almoçar junto.",
+        "es": "Invita a Ren a comer juntos.",
+        "ru": "Пригласите Рена пообедать вместе.",
+        "zh": "约 Ren 一起吃午饭。"
+      },
       "reply": {
         "text": "一緒にランチ行かない？",
         "segments": [
@@ -259,7 +331,16 @@
             "romaji": "?"
           }
         ],
-        "translation": "Want to get lunch together?"
+        "translation": {
+          "en": "Want to get lunch together?",
+          "vi": "Đi ăn trưa cùng nhau không?",
+          "id": "Mau makan siang bareng?",
+          "fil": "Tara, lunch tayo?",
+          "pt": "Bora almoçar juntos?",
+          "es": "¿Comemos juntos?",
+          "ru": "Пообедаем вместе?",
+          "zh": "要不要一起吃午饭？"
+        }
       },
       "alsoAccept": [
         "ランチ行かない？"
@@ -293,7 +374,16 @@
       "react": {
         "text": "行く行く！",
         "romaji": "Iku iku!",
-        "translation": "I'm in!"
+        "translation": {
+          "en": "I'm in!",
+          "vi": "Mình đi!",
+          "id": "Aku ikut!",
+          "fil": "G ako!",
+          "pt": "Tô dentro!",
+          "es": "¡Me apunto!",
+          "ru": "Я в деле!",
+          "zh": "算我一个！"
+        }
       }
     },
     {
@@ -314,9 +404,27 @@
           }
         ],
         "romaji": "Nani taberu?",
-        "translation": "What shall we eat?"
+        "translation": {
+          "en": "What shall we eat?",
+          "vi": "Mình ăn gì đây?",
+          "id": "Kita makan apa?",
+          "fil": "Ano'ng kakainin natin?",
+          "pt": "O que a gente come?",
+          "es": "¿Qué comemos?",
+          "ru": "Что будем есть?",
+          "zh": "吃什么好呢？"
+        }
       },
-      "guidance": "Suggest ramen.",
+      "guidance": {
+        "en": "Suggest ramen.",
+        "vi": "Gợi ý ăn ramen.",
+        "id": "Usulkan ramen.",
+        "fil": "Magmungkahi ng ramen.",
+        "pt": "Sugira lámen.",
+        "es": "Propón ramen.",
+        "ru": "Предложите рамен.",
+        "zh": "提议吃拉面。"
+      },
       "reply": {
         "text": "ラーメンはどう？",
         "segments": [
@@ -361,7 +469,16 @@
             "romaji": "?"
           }
         ],
-        "translation": "How about ramen?"
+        "translation": {
+          "en": "How about ramen?",
+          "vi": "Ăn ramen thì sao?",
+          "id": "Bagaimana kalau ramen?",
+          "fil": "Ramen kaya?",
+          "pt": "Que tal lámen?",
+          "es": "¿Qué tal ramen?",
+          "ru": "Как насчёт рамена?",
+          "zh": "吃拉面怎么样？"
+        }
       },
       "alsoAccept": [
         "ラーメン！",
@@ -392,9 +509,27 @@
           }
         ],
         "romaji": "Rāmen daisuki!",
-        "translation": "I love ramen!"
+        "translation": {
+          "en": "I love ramen!",
+          "vi": "Mình mê ramen lắm!",
+          "id": "Aku suka banget ramen!",
+          "fil": "Gustong-gusto ko ang ramen!",
+          "pt": "Eu amo lámen!",
+          "es": "¡Me encanta el ramen!",
+          "ru": "Обожаю рамен!",
+          "zh": "我超爱拉面！"
+        }
       },
-      "guidance": "Say \"me too!\"",
+      "guidance": {
+        "en": "Say \"me too!\"",
+        "vi": "Nói \"mình cũng vậy!\"",
+        "id": "Bilang \"aku juga!\"",
+        "fil": "Sabihin ang \"ako rin!\"",
+        "pt": "Diga \"eu também!\"",
+        "es": "Di \"¡yo también!\"",
+        "ru": "Скажите \"я тоже!\"",
+        "zh": "说\"我也是！\""
+      },
       "reply": {
         "text": "わたしも！",
         "segments": [
@@ -427,7 +562,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "Me too!"
+        "translation": {
+          "en": "Me too!",
+          "vi": "Mình cũng vậy!",
+          "id": "Aku juga!",
+          "fil": "Ako rin!",
+          "pt": "Eu também!",
+          "es": "¡Yo también!",
+          "ru": "Я тоже!",
+          "zh": "我也是！"
+        }
       },
       "alsoAccept": [
         "私も！",
@@ -456,9 +600,27 @@
           }
         ],
         "romaji": "Doko de au?",
-        "translation": "Where shall we meet?"
+        "translation": {
+          "en": "Where shall we meet?",
+          "vi": "Mình gặp nhau ở đâu?",
+          "id": "Kita ketemu di mana?",
+          "fil": "Saan tayo magkikita?",
+          "pt": "Onde a gente se encontra?",
+          "es": "¿Dónde quedamos?",
+          "ru": "Где встретимся?",
+          "zh": "在哪儿见？"
+        }
       },
-      "guidance": "Say at the station.",
+      "guidance": {
+        "en": "Say at the station.",
+        "vi": "Nói ở nhà ga.",
+        "id": "Bilang di stasiun.",
+        "fil": "Sabihing sa istasyon.",
+        "pt": "Diga na estação.",
+        "es": "Di que en la estación.",
+        "ru": "Скажите, что на станции.",
+        "zh": "说在车站。"
+      },
       "reply": {
         "text": "駅で！",
         "segments": [
@@ -491,7 +653,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "At the station!"
+        "translation": {
+          "en": "At the station!",
+          "vi": "Ở nhà ga!",
+          "id": "Di stasiun!",
+          "fil": "Sa istasyon!",
+          "pt": "Na estação!",
+          "es": "¡En la estación!",
+          "ru": "На станции!",
+          "zh": "在车站！"
+        }
       },
       "alsoAccept": [
         "駅で会おう！"
@@ -518,9 +689,27 @@
           }
         ],
         "romaji": "Nanji ni suru?",
-        "translation": "What time?"
+        "translation": {
+          "en": "What time?",
+          "vi": "Mấy giờ?",
+          "id": "Jam berapa?",
+          "fil": "Anong oras?",
+          "pt": "Que horas?",
+          "es": "¿A qué hora?",
+          "ru": "Во сколько?",
+          "zh": "几点？"
+        }
       },
-      "guidance": "Suggest 12 o'clock.",
+      "guidance": {
+        "en": "Suggest 12 o'clock.",
+        "vi": "Gợi ý 12 giờ.",
+        "id": "Usulkan jam 12.",
+        "fil": "Magmungkahi ng 12 o'clock.",
+        "pt": "Sugira meio-dia (12 horas).",
+        "es": "Propón las 12.",
+        "ru": "Предложите 12 часов.",
+        "zh": "提议 12 点。"
+      },
       "reply": {
         "text": "12時はどう？",
         "segments": [
@@ -569,7 +758,16 @@
             "romaji": "?"
           }
         ],
-        "translation": "How about 12?"
+        "translation": {
+          "en": "How about 12?",
+          "vi": "12 giờ thì sao?",
+          "id": "Bagaimana kalau jam 12?",
+          "fil": "12 kaya?",
+          "pt": "Que tal às 12?",
+          "es": "¿Qué tal a las 12?",
+          "ru": "Как насчёт 12?",
+          "zh": "12 点怎么样？"
+        }
       },
       "alsoAccept": [
         "12時！",
@@ -600,9 +798,27 @@
           }
         ],
         "romaji": "Ōkē! Tanoshimi~",
-        "translation": "OK! Can't wait~"
+        "translation": {
+          "en": "OK! Can't wait~",
+          "vi": "OK! Mong quá đi~",
+          "id": "Oke! Nggak sabar~",
+          "fil": "Sige! Excited na ako~",
+          "pt": "Beleza! Mal posso esperar~",
+          "es": "¡Vale! ¡Qué ganas~!",
+          "ru": "Окей! Жду не дождусь~",
+          "zh": "好！好期待~"
+        }
       },
-      "guidance": "Say \"me too!\"",
+      "guidance": {
+        "en": "Say \"me too!\"",
+        "vi": "Nói \"mình cũng vậy!\"",
+        "id": "Bilang \"aku juga!\"",
+        "fil": "Sabihin ang \"ako rin!\"",
+        "pt": "Diga \"eu também!\"",
+        "es": "Di \"¡yo también!\"",
+        "ru": "Скажите \"я тоже!\"",
+        "zh": "说\"我也是！\""
+      },
       "reply": {
         "text": "わたしも！",
         "segments": [
@@ -635,7 +851,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "Me too!"
+        "translation": {
+          "en": "Me too!",
+          "vi": "Mình cũng vậy!",
+          "id": "Aku juga!",
+          "fil": "Ako rin!",
+          "pt": "Eu também!",
+          "es": "¡Yo también!",
+          "ru": "Я тоже!",
+          "zh": "我也是！"
+        }
       },
       "alsoAccept": [
         "私も！",
@@ -672,9 +897,27 @@
           }
         ],
         "romaji": "A, tomodachi no Miki mo yonde ii?",
-        "translation": "Oh, can I invite my friend Miki too?"
+        "translation": {
+          "en": "Oh, can I invite my friend Miki too?",
+          "vi": "À, mình rủ thêm bạn mình là Miki được không?",
+          "id": "Oh, boleh aku ajak temanku Miki juga?",
+          "fil": "Uy, puwede ko bang isama ang kaibigan kong si Miki?",
+          "pt": "Ah, posso chamar minha amiga Miki também?",
+          "es": "Ah, ¿puedo invitar también a mi amiga Miki?",
+          "ru": "О, а можно я позову ещё подругу Мики?",
+          "zh": "啊，我可以也叫上我朋友 Miki 吗？"
+        }
       },
-      "guidance": "Say \"yeah, sounds good!\"",
+      "guidance": {
+        "en": "Say \"yeah, sounds good!\"",
+        "vi": "Nói \"ừ, hay đấy!\"",
+        "id": "Bilang \"iya, boleh tuh!\"",
+        "fil": "Sabihin ang \"oo, ayos 'yan!\"",
+        "pt": "Diga \"sim, boa ideia!\"",
+        "es": "Di \"¡sí, suena bien!\"",
+        "ru": "Скажите \"да, отличная идея!\"",
+        "zh": "说\"嗯，好啊！\""
+      },
       "reply": {
         "text": "うん、いいね！",
         "segments": [
@@ -715,7 +958,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "Yeah, sounds good!"
+        "translation": {
+          "en": "Yeah, sounds good!",
+          "vi": "Ừ, hay đấy!",
+          "id": "Iya, boleh tuh!",
+          "fil": "Oo, ayos 'yan!",
+          "pt": "Sim, boa ideia!",
+          "es": "¡Sí, suena bien!",
+          "ru": "Да, отличная идея!",
+          "zh": "嗯，好啊！"
+        }
       },
       "alsoAccept": [
         "いいよ！"
@@ -751,9 +1003,27 @@
           }
         ],
         "romaji": "Jā, jūniji ni eki de!",
-        "translation": "So, 12 o'clock at the station!"
+        "translation": {
+          "en": "So, 12 o'clock at the station!",
+          "vi": "Vậy là 12 giờ ở nhà ga nhé!",
+          "id": "Jadi, jam 12 di stasiun!",
+          "fil": "So, 12 o'clock sa istasyon!",
+          "pt": "Então, 12 horas na estação!",
+          "es": "Entonces, ¡a las 12 en la estación!",
+          "ru": "Итак, в 12 часов на станции!",
+          "zh": "那就 12 点在车站！"
+        }
       },
-      "guidance": "Say see you.",
+      "guidance": {
+        "en": "Say see you.",
+        "vi": "Nói hẹn gặp lại.",
+        "id": "Bilang sampai jumpa.",
+        "fil": "Sabihing see you.",
+        "pt": "Diga até mais.",
+        "es": "Di nos vemos.",
+        "ru": "Попрощайтесь.",
+        "zh": "说再见。"
+      },
       "reply": {
         "text": "うん、またね！",
         "segments": [
@@ -794,7 +1064,16 @@
             "romaji": "!"
           }
         ],
-        "translation": "Yeah, see you!"
+        "translation": {
+          "en": "Yeah, see you!",
+          "vi": "Ừ, hẹn gặp lại!",
+          "id": "Iya, sampai jumpa!",
+          "fil": "Oo, see you!",
+          "pt": "Sim, até mais!",
+          "es": "¡Sí, nos vemos!",
+          "ru": "Да, до встречи!",
+          "zh": "嗯，回见！"
+        }
       },
       "alsoAccept": [
         "またね！"

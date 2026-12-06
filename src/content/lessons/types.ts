@@ -1,5 +1,12 @@
 /** Types for the JSON made by scripts/parse-lessons.mjs. */
 
+/**
+ * Learner-facing copy in lesson JSON: `{ en, vi, … }`.
+ * A plain `string` is allowed after resolveLesson (display) or as a short-lived legacy form.
+ * Missing locales fall back to `en`.
+ */
+export type LocalizedString = string | ({ en: string } & Partial<Record<string, string>>);
+
 /** A piece of Japanese text with an optional furigana reading. */
 export type Segment = { text: string; ruby?: string };
 /** One typed unit: what appears (kana) and the keys to press (romaji). ん = "nn", っ = doubled letter, ー = "-" */
@@ -20,8 +27,8 @@ export type QuizQuestion = {
 
 export type Exchange = {
   id: number; // 1–10
-  character: { text: string; segments: Segment[]; romaji: string; translation: string };
-  guidance: string; // task card text, e.g. "Say sorry, casually."
+  character: { text: string; segments: Segment[]; romaji: string; translation: LocalizedString };
+  guidance: LocalizedString; // task card text, e.g. "Say sorry, casually."
   reply: {
     text: string; // final reply with kanji, e.g. "ちょっと遅れる！"
     segments: Segment[];
@@ -29,14 +36,14 @@ export type Exchange = {
     romaji: string; // display romaji (Hepburn)
     keys: string; // exact keys, e.g. "chottookureru!"
     syllables: Syllable[]; // keys split per kana – drives the keyboard and hints
-    translation: string;
+    translation: LocalizedString;
   };
   alsoAccept: string[];
   choice: Choice | null;
   commonMistakes: string[];
   tag: "NEW" | "REVIEW" | string;
   tagNote?: string;
-  react: { text: string; romaji?: string; translation?: string } | null;
+  react: { text: string; romaji?: string; translation?: LocalizedString } | null;
 };
 
 export type Lesson = {
@@ -64,7 +71,7 @@ export type SectionReview = {
     romaji: string;
     keys: string;
     syllables: Syllable[];
-    translation: string;
+    translation: LocalizedString;
     alsoAccept: string[];
     check: string;
   } | null;

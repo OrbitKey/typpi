@@ -6,6 +6,7 @@ import { useState } from "react";
 import { Avatar } from "@/components/chat/avatar";
 import { useLocale } from "@/components/i18n/locale-provider";
 import { LanguageDialog } from "@/components/language/language-button";
+import { track } from "@/lib/analytics";
 import { characters } from "@/lib/characters";
 import { languageLabel } from "@/lib/languages";
 
@@ -47,7 +48,10 @@ export function LanguageNotice() {
       </button>
       <button
         type="button"
-        onClick={confirm}
+        onClick={() => {
+          track("language_notice_dismissed");
+          confirm();
+        }}
         aria-label={t("hide")}
         className="flex size-7 shrink-0 items-center justify-center rounded-full text-text-secondary outline-none hover:bg-white focus-visible:ring-2 focus-visible:ring-ring"
       >

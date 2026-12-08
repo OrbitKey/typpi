@@ -1,0 +1,964 @@
+{
+  "section": {
+    "number": 1,
+    "title": "Friends"
+  },
+  "lesson": {
+    "number": 4,
+    "title": "Saying no"
+  },
+  "description": "Say you cannot go, and suggest another day.",
+  "taskGoal": "Say Saturday doesn't work, give a short reason, and suggest another day.",
+  "newWords": [
+    {
+      "text": "だめ",
+      "meaning": "no good, doesn't work"
+    },
+    {
+      "text": "用事",
+      "reading": "ようじ",
+      "meaning": "something to do, plans"
+    },
+    {
+      "text": "来週",
+      "reading": "らいしゅう",
+      "meaning": "next week"
+    },
+    {
+      "text": "よかった",
+      "meaning": "great, good"
+    },
+    {
+      "text": "大丈夫",
+      "reading": "だいじょうぶ",
+      "meaning": "OK, fine"
+    }
+  ],
+  "reviewWords": "ごめん · ちょっと · いいね · 〜時 · 土曜日 (in Ren's messages)",
+  "hanaTip": "Typing tip: long vowels are typed as you see them in kana: ようじ = yo-u-ji, らいしゅう = ra-i-shu-u, だいじょうぶ = da-i-jo-u-bu.",
+  "cultureTip": "Japanese people often say no softly. ごめん + a short reason (用事がある) + another day is the friendly way. You don't need to explain the details.",
+  "saveToPhrases": [
+    1,
+    2,
+    4
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "character": {
+        "text": "ねえ、今週の土曜日ひま？",
+        "segments": [
+          {
+            "text": "ねえ、"
+          },
+          {
+            "text": "今週",
+            "ruby": "こんしゅう"
+          },
+          {
+            "text": "の"
+          },
+          {
+            "text": "土曜日",
+            "ruby": "どようび"
+          },
+          {
+            "text": "ひま？"
+          }
+        ],
+        "romaji": "Nē, konshū no doyōbi hima?",
+        "translation": "Hey, are you free this Saturday?"
+      },
+      "guidance": "Say sorry, Saturday doesn't work.",
+      "reply": {
+        "text": "ごめん、土曜日はだめなんだ。",
+        "segments": [
+          {
+            "text": "ごめん、"
+          },
+          {
+            "text": "土曜日",
+            "ruby": "どようび"
+          },
+          {
+            "text": "はだめなんだ。"
+          }
+        ],
+        "kana": "ごめん、どようびはだめなんだ。",
+        "romaji": "Gomen, doyōbi wa dame nan da.",
+        "keys": "gomenn,doyoubihadamenannda.",
+        "syllables": [
+          {
+            "kana": "ご",
+            "romaji": "go"
+          },
+          {
+            "kana": "め",
+            "romaji": "me"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ど",
+            "romaji": "do"
+          },
+          {
+            "kana": "よ",
+            "romaji": "yo"
+          },
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "び",
+            "romaji": "bi"
+          },
+          {
+            "kana": "は",
+            "romaji": "ha"
+          },
+          {
+            "kana": "だ",
+            "romaji": "da"
+          },
+          {
+            "kana": "め",
+            "romaji": "me"
+          },
+          {
+            "kana": "な",
+            "romaji": "na"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "だ",
+            "romaji": "da"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "translation": "Sorry, Saturday doesn't work for me."
+      },
+      "alsoAccept": [
+        "ごめん、土曜日はちょっと…。"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "gomenn,doyoubiwadamenannda. → ごめん、どようびわだめなんだ。 (は is typed ha)"
+      ],
+      "tag": "NEW",
+      "react": null
+    },
+    {
+      "id": 2,
+      "character": {
+        "text": "そっか〜。何かあるの？",
+        "segments": [
+          {
+            "text": "そっか〜。"
+          },
+          {
+            "text": "何",
+            "ruby": "なに"
+          },
+          {
+            "text": "かあるの？"
+          }
+        ],
+        "romaji": "Sokka~. Nanika aru no?",
+        "translation": "I see. Got something on?"
+      },
+      "guidance": "Say you have plans.",
+      "reply": {
+        "text": "用事があるんだ。",
+        "segments": [
+          {
+            "text": "用事",
+            "ruby": "ようじ"
+          },
+          {
+            "text": "があるんだ。"
+          }
+        ],
+        "kana": "ようじがあるんだ。",
+        "romaji": "Yōji ga aru n da.",
+        "keys": "youjigaarunnda.",
+        "syllables": [
+          {
+            "kana": "よ",
+            "romaji": "yo"
+          },
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "じ",
+            "romaji": "ji"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "あ",
+            "romaji": "a"
+          },
+          {
+            "kana": "る",
+            "romaji": "ru"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "だ",
+            "romaji": "da"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "translation": "I have something to do."
+      },
+      "alsoAccept": [
+        "ちょっと用事があるんだ。"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "yojigaarunnda. → よじがあるんだ。 (the long う in ようじ is missing)"
+      ],
+      "tag": "NEW",
+      "react": null
+    },
+    {
+      "id": 3,
+      "character": {
+        "text": "残念…。",
+        "segments": [
+          {
+            "text": "残念",
+            "ruby": "ざんねん"
+          },
+          {
+            "text": "…。"
+          }
+        ],
+        "romaji": "Zannen….",
+        "translation": "That's a shame…."
+      },
+      "guidance": "Say sorry again.",
+      "reply": {
+        "text": "ごめんね。",
+        "segments": [
+          {
+            "text": "ごめんね。"
+          }
+        ],
+        "kana": "ごめんね。",
+        "romaji": "Gomen ne.",
+        "keys": "gomennne.",
+        "syllables": [
+          {
+            "kana": "ご",
+            "romaji": "go"
+          },
+          {
+            "kana": "め",
+            "romaji": "me"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "ね",
+            "romaji": "ne"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "translation": "Sorry."
+      },
+      "alsoAccept": [
+        "ごめん！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "gomene. → ごめね。 (the ん is missing – type \"nn\" for ん, then \"ne\")"
+      ],
+      "tag": "REVIEW",
+      "tagNote": "ごめんね",
+      "react": null
+    },
+    {
+      "id": 4,
+      "character": {
+        "text": "大丈夫！",
+        "segments": [
+          {
+            "text": "大丈夫",
+            "ruby": "だいじょうぶ"
+          },
+          {
+            "text": "！"
+          }
+        ],
+        "romaji": "Daijōbu!",
+        "translation": "It's OK!"
+      },
+      "guidance": "Suggest next week instead.",
+      "reply": {
+        "text": "来週はどう？",
+        "segments": [
+          {
+            "text": "来週",
+            "ruby": "らいしゅう"
+          },
+          {
+            "text": "はどう？"
+          }
+        ],
+        "kana": "らいしゅうはどう？",
+        "romaji": "Raishū wa dō?",
+        "keys": "raishuuhadou?",
+        "syllables": [
+          {
+            "kana": "ら",
+            "romaji": "ra"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "しゅ",
+            "romaji": "shu"
+          },
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "は",
+            "romaji": "ha"
+          },
+          {
+            "kana": "ど",
+            "romaji": "do"
+          },
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "？",
+            "romaji": "?"
+          }
+        ],
+        "translation": "How about next week?"
+      },
+      "alsoAccept": [
+        "来週は？"
+      ],
+      "choice": {
+        "kana": "らいしゅう",
+        "options": [
+          {
+            "text": "来週",
+            "meaning": "next week",
+            "correct": true
+          },
+          {
+            "text": "来襲",
+            "meaning": "invasion, attack",
+            "why": "same reading, but it means an attack",
+            "correct": false
+          },
+          {
+            "text": "来周",
+            "meaning": "",
+            "why": "周 looks like 週, but this is not a word",
+            "correct": false
+          }
+        ]
+      },
+      "commonMistakes": [
+        "raishuhadou? → らいしゅはどう？ (the long う in しゅう is missing)"
+      ],
+      "tag": "NEW",
+      "react": null
+    },
+    {
+      "id": 5,
+      "character": {
+        "text": "来週の何曜日？",
+        "segments": [
+          {
+            "text": "来週",
+            "ruby": "らいしゅう"
+          },
+          {
+            "text": "の"
+          },
+          {
+            "text": "何曜日",
+            "ruby": "なんようび"
+          },
+          {
+            "text": "？"
+          }
+        ],
+        "romaji": "Raishū no nan'yōbi?",
+        "translation": "Which day next week?"
+      },
+      "guidance": "Suggest Sunday.",
+      "reply": {
+        "text": "日曜日はどう？",
+        "segments": [
+          {
+            "text": "日曜日",
+            "ruby": "にちようび"
+          },
+          {
+            "text": "はどう？"
+          }
+        ],
+        "kana": "にちようびはどう？",
+        "romaji": "Nichiyōbi wa dō?",
+        "keys": "nichiyoubihadou?",
+        "syllables": [
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "ち",
+            "romaji": "chi"
+          },
+          {
+            "kana": "よ",
+            "romaji": "yo"
+          },
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "び",
+            "romaji": "bi"
+          },
+          {
+            "kana": "は",
+            "romaji": "ha"
+          },
+          {
+            "kana": "ど",
+            "romaji": "do"
+          },
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "？",
+            "romaji": "?"
+          }
+        ],
+        "translation": "How about Sunday?"
+      },
+      "alsoAccept": [
+        "日曜日は？"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "nichiyobihadou? → にちよびはどう？ (the long う in ようび is missing)"
+      ],
+      "tag": "REVIEW",
+      "tagNote": "〜曜日",
+      "react": null
+    },
+    {
+      "id": 6,
+      "character": {
+        "text": "日曜日なら大丈夫！",
+        "segments": [
+          {
+            "text": "日曜日",
+            "ruby": "にちようび"
+          },
+          {
+            "text": "なら"
+          },
+          {
+            "text": "大丈夫",
+            "ruby": "だいじょうぶ"
+          },
+          {
+            "text": "！"
+          }
+        ],
+        "romaji": "Nichiyōbi nara daijōbu!",
+        "translation": "Sunday works!"
+      },
+      "guidance": "Say \"great!\"",
+      "reply": {
+        "text": "よかった！",
+        "segments": [
+          {
+            "text": "よかった！"
+          }
+        ],
+        "kana": "よかった！",
+        "romaji": "Yokatta!",
+        "keys": "yokatta!",
+        "syllables": [
+          {
+            "kana": "よ",
+            "romaji": "yo"
+          },
+          {
+            "kana": "か",
+            "romaji": "ka"
+          },
+          {
+            "kana": "っ",
+            "romaji": "t"
+          },
+          {
+            "kana": "た",
+            "romaji": "ta"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Great!"
+      },
+      "alsoAccept": [
+        "やった！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "yokata! → よかた！ (small っ is missing – double the t)"
+      ],
+      "tag": "NEW",
+      "react": null
+    },
+    {
+      "id": 7,
+      "character": {
+        "text": "何時がいい？",
+        "segments": [
+          {
+            "text": "何時",
+            "ruby": "なんじ"
+          },
+          {
+            "text": "がいい？"
+          }
+        ],
+        "romaji": "Nanji ga ii?",
+        "translation": "What time is good?"
+      },
+      "guidance": "Say 2 o'clock is good.",
+      "reply": {
+        "text": "2時がいい！",
+        "segments": [
+          {
+            "text": "2時",
+            "ruby": "にじ"
+          },
+          {
+            "text": "がいい！"
+          }
+        ],
+        "kana": "にじがいい！",
+        "romaji": "Niji ga ii!",
+        "keys": "nijigaii!",
+        "syllables": [
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "じ",
+            "romaji": "ji"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "2 o'clock is good!"
+      },
+      "alsoAccept": [
+        "14時がいい！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "nijigai! → にじがい！ (いい has two i's)"
+      ],
+      "tag": "REVIEW",
+      "tagNote": "〜時",
+      "react": null
+    },
+    {
+      "id": 8,
+      "character": {
+        "text": "じゃあ、カフェに行こう！☕",
+        "segments": [
+          {
+            "text": "じゃあ、カフェに"
+          },
+          {
+            "text": "行",
+            "ruby": "い"
+          },
+          {
+            "text": "こう！☕"
+          }
+        ],
+        "romaji": "Jā, kafe ni ikō!",
+        "translation": "Then let's go to a café!"
+      },
+      "guidance": "Say \"sounds good!\"",
+      "reply": {
+        "text": "いいね！",
+        "segments": [
+          {
+            "text": "いいね！"
+          }
+        ],
+        "kana": "いいね！",
+        "romaji": "Ii ne!",
+        "keys": "iine!",
+        "syllables": [
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "ね",
+            "romaji": "ne"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Sounds good!"
+      },
+      "alsoAccept": [
+        "うん、いいね！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "ine! → いね！ (いい has two i's)"
+      ],
+      "tag": "REVIEW",
+      "react": null
+    },
+    {
+      "id": 9,
+      "character": {
+        "text": "ほんとに日曜日で大丈夫？",
+        "segments": [
+          {
+            "text": "ほんとに"
+          },
+          {
+            "text": "日曜日",
+            "ruby": "にちようび"
+          },
+          {
+            "text": "で"
+          },
+          {
+            "text": "大丈夫",
+            "ruby": "だいじょうぶ"
+          },
+          {
+            "text": "？"
+          }
+        ],
+        "romaji": "Honto ni nichiyōbi de daijōbu?",
+        "translation": "Is Sunday really OK for you?"
+      },
+      "guidance": "Say yes, it's fine.",
+      "reply": {
+        "text": "うん、大丈夫！",
+        "segments": [
+          {
+            "text": "うん、"
+          },
+          {
+            "text": "大丈夫",
+            "ruby": "だいじょうぶ"
+          },
+          {
+            "text": "！"
+          }
+        ],
+        "kana": "うん、だいじょうぶ！",
+        "romaji": "Un, daijōbu!",
+        "keys": "unn,daijoubu!",
+        "syllables": [
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "だ",
+            "romaji": "da"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "じょ",
+            "romaji": "jo"
+          },
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "ぶ",
+            "romaji": "bu"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Yeah, it's fine!"
+      },
+      "alsoAccept": [
+        "大丈夫！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "un,daijobu! → うん、だいじょぶ！ (the long う in じょう is missing)"
+      ],
+      "tag": "NEW",
+      "react": null
+    },
+    {
+      "id": 10,
+      "character": {
+        "text": "じゃあ、日曜日の2時ね！",
+        "segments": [
+          {
+            "text": "じゃあ、"
+          },
+          {
+            "text": "日曜日",
+            "ruby": "にちようび"
+          },
+          {
+            "text": "の"
+          },
+          {
+            "text": "2時",
+            "ruby": "にじ"
+          },
+          {
+            "text": "ね！"
+          }
+        ],
+        "romaji": "Jā, nichiyōbi no niji ne!",
+        "translation": "So, Sunday at 2!"
+      },
+      "guidance": "Repeat it to confirm.",
+      "reply": {
+        "text": "うん、日曜日の2時ね！",
+        "segments": [
+          {
+            "text": "うん、"
+          },
+          {
+            "text": "日曜日",
+            "ruby": "にちようび"
+          },
+          {
+            "text": "の"
+          },
+          {
+            "text": "2時",
+            "ruby": "にじ"
+          },
+          {
+            "text": "ね！"
+          }
+        ],
+        "kana": "うん、にちようびのにじね！",
+        "romaji": "Un, nichiyōbi no niji ne!",
+        "keys": "unn,nichiyoubinonijine!",
+        "syllables": [
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "ち",
+            "romaji": "chi"
+          },
+          {
+            "kana": "よ",
+            "romaji": "yo"
+          },
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "び",
+            "romaji": "bi"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "に",
+            "romaji": "ni"
+          },
+          {
+            "kana": "じ",
+            "romaji": "ji"
+          },
+          {
+            "kana": "ね",
+            "romaji": "ne"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Yeah, Sunday at 2!"
+      },
+      "alsoAccept": [
+        "うん、2時ね！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "unnichiyoubinonijine! → うんいちようびのにじね！ (the nn eats the n of にちようび – type the comma: unn,nichiyoubi)"
+      ],
+      "tag": "REVIEW",
+      "react": {
+        "text": "またね〜👋",
+        "romaji": "Mata ne~",
+        "translation": "See you~"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "type": "Meaning → kanji",
+      "question": "Which one means \"next week\"?",
+      "correct": "来週 (らいしゅう)",
+      "wrong": [
+        {
+          "text": "来襲 (らいしゅう)",
+          "why": "means \"invasion, attack\""
+        },
+        {
+          "text": "来周",
+          "why": "周 looks like 週, but this is not a word"
+        }
+      ],
+      "explanation": "来 = coming, 週 = week.",
+      "fromLesson": 4
+    },
+    {
+      "type": "Typing keys",
+      "question": "Which keys type だいじょうぶ?",
+      "correct": "daijoubu",
+      "wrong": [
+        {
+          "text": "daijobu",
+          "why": "gives だいじょぶ – the long う is missing"
+        },
+        {
+          "text": "daijiyoubu",
+          "why": "gives だいじようぶ – a big よ instead of the small ょ"
+        }
+      ],
+      "explanation": "だいじょうぶ = da-i-jo-u-bu.",
+      "fromLesson": 4
+    },
+    {
+      "type": "Fill the gap",
+      "question": "ごめん、＿＿＿があるんだ。",
+      "correct": "用事",
+      "wrong": [
+        {
+          "text": "来週",
+          "why": "\"I have next week\" doesn't make sense"
+        },
+        {
+          "text": "大丈夫",
+          "why": "\"I have OK\" doesn't make sense"
+        }
+      ],
+      "explanation": "用事があるんだ = I have something to do.",
+      "fromLesson": 4
+    }
+  ]
+}

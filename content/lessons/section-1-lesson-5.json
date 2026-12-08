@@ -1,0 +1,947 @@
+{
+  "section": {
+    "number": 1,
+    "title": "Friends"
+  },
+  "lesson": {
+    "number": 5,
+    "title": "Sharing good news"
+  },
+  "description": "Tell your friend your good news.",
+  "taskGoal": "Tell Ren you got a job at a café, say when you start, and thank Ren.",
+  "newWords": [
+    {
+      "text": "ニュース",
+      "meaning": "news"
+    },
+    {
+      "text": "仕事",
+      "reading": "しごと",
+      "meaning": "job, work"
+    },
+    {
+      "text": "決まった",
+      "reading": "きまった",
+      "meaning": "it's decided"
+    },
+    {
+      "text": "来月",
+      "reading": "らいげつ",
+      "meaning": "next month"
+    },
+    {
+      "text": "がんばる",
+      "meaning": "I'll do my best"
+    }
+  ],
+  "reviewWords": "元気 · ありがとう · ちょっと · 駅 · ランチ · いいね · またね",
+  "hanaTip": "You now know the main typing rules: nn for ん, double letters for small っ, the minus key for ー, and Space to pick kanji. 決まった has a small っ: ki-ma-tta.",
+  "cultureTip": "Friends in Japan often celebrate good news with a meal (お祝い). A new job is a great reason!",
+  "saveToPhrases": [
+    1,
+    2,
+    6,
+    8
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "character": {
+        "text": "やっほー！元気？",
+        "segments": [
+          {
+            "text": "やっほー！"
+          },
+          {
+            "text": "元気",
+            "ruby": "げんき"
+          },
+          {
+            "text": "？"
+          }
+        ],
+        "romaji": "Yahhō! Genki?",
+        "translation": "Hey! How are you?"
+      },
+      "guidance": "Say you're good, and that you have news.",
+      "reply": {
+        "text": "元気だよ！ニュースがあるんだ！",
+        "segments": [
+          {
+            "text": "元気",
+            "ruby": "げんき"
+          },
+          {
+            "text": "だよ！ニュースがあるんだ！"
+          }
+        ],
+        "kana": "げんきだよ！ニュースがあるんだ！",
+        "romaji": "Genki da yo! Nyūsu ga aru n da!",
+        "keys": "gennkidayo!nyu-sugaarunnda!",
+        "syllables": [
+          {
+            "kana": "げ",
+            "romaji": "ge"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "き",
+            "romaji": "ki"
+          },
+          {
+            "kana": "だ",
+            "romaji": "da"
+          },
+          {
+            "kana": "よ",
+            "romaji": "yo"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          },
+          {
+            "kana": "ニュ",
+            "romaji": "nyu"
+          },
+          {
+            "kana": "ー",
+            "romaji": "-"
+          },
+          {
+            "kana": "ス",
+            "romaji": "su"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "あ",
+            "romaji": "a"
+          },
+          {
+            "kana": "る",
+            "romaji": "ru"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "だ",
+            "romaji": "da"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "I'm good! I have some news!"
+      },
+      "alsoAccept": [
+        "ニュースがあるんだ！"
+      ],
+      "choice": {
+        "kana": "にゅーす",
+        "options": [
+          {
+            "text": "ニュース",
+            "meaning": "news",
+            "correct": true
+          },
+          {
+            "text": "ニユース",
+            "meaning": "",
+            "why": "big ユ – it reads ni-yu",
+            "correct": false
+          },
+          {
+            "text": "ニュウス",
+            "meaning": "",
+            "why": "ウ instead of ー",
+            "correct": false
+          }
+        ]
+      },
+      "commonMistakes": [
+        "genkidayo!nyusugaarunnda! → げんきだよ！にゅすがあるんだ！ (ー is missing in ニュース)"
+      ],
+      "tag": "NEW",
+      "react": null
+    },
+    {
+      "id": 2,
+      "character": {
+        "text": "え、なになに？",
+        "segments": [
+          {
+            "text": "え、なになに？"
+          }
+        ],
+        "romaji": "E, nani nani?",
+        "translation": "Oh, what is it?"
+      },
+      "guidance": "Say you got a job.",
+      "reply": {
+        "text": "仕事が決まった！",
+        "segments": [
+          {
+            "text": "仕事",
+            "ruby": "しごと"
+          },
+          {
+            "text": "が"
+          },
+          {
+            "text": "決",
+            "ruby": "き"
+          },
+          {
+            "text": "まった！"
+          }
+        ],
+        "kana": "しごとがきまった！",
+        "romaji": "Shigoto ga kimatta!",
+        "keys": "shigotogakimatta!",
+        "syllables": [
+          {
+            "kana": "し",
+            "romaji": "shi"
+          },
+          {
+            "kana": "ご",
+            "romaji": "go"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "き",
+            "romaji": "ki"
+          },
+          {
+            "kana": "ま",
+            "romaji": "ma"
+          },
+          {
+            "kana": "っ",
+            "romaji": "t"
+          },
+          {
+            "kana": "た",
+            "romaji": "ta"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "I got a job!"
+      },
+      "alsoAccept": [
+        "仕事、決まった！"
+      ],
+      "choice": {
+        "kana": "しごと",
+        "options": [
+          {
+            "text": "仕事",
+            "meaning": "job, work",
+            "correct": true
+          },
+          {
+            "text": "私事",
+            "meaning": "private matters",
+            "why": "same reading, but it means personal matters",
+            "correct": false
+          },
+          {
+            "text": "指事",
+            "meaning": "",
+            "why": "指 is also read し, but this is not a word",
+            "correct": false
+          }
+        ]
+      },
+      "commonMistakes": [
+        "shigotogakimata! → しごとがきまた！ (small っ is missing – double the t)"
+      ],
+      "tag": "NEW",
+      "react": null
+    },
+    {
+      "id": 3,
+      "character": {
+        "text": "すごい！おめでとう！🎉",
+        "segments": [
+          {
+            "text": "すごい！おめでとう！🎉"
+          }
+        ],
+        "romaji": "Sugoi! Omedetō!",
+        "translation": "Amazing! Congratulations!"
+      },
+      "guidance": "Say thanks.",
+      "reply": {
+        "text": "ありがとう！",
+        "segments": [
+          {
+            "text": "ありがとう！"
+          }
+        ],
+        "kana": "ありがとう！",
+        "romaji": "Arigatō!",
+        "keys": "arigatou!",
+        "syllables": [
+          {
+            "kana": "あ",
+            "romaji": "a"
+          },
+          {
+            "kana": "り",
+            "romaji": "ri"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Thanks!"
+      },
+      "alsoAccept": [
+        "ありがとう〜！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "arigato! → ありがと！ (the long う is missing)"
+      ],
+      "tag": "REVIEW",
+      "react": null
+    },
+    {
+      "id": 4,
+      "character": {
+        "text": "どんな仕事？",
+        "segments": [
+          {
+            "text": "どんな"
+          },
+          {
+            "text": "仕事",
+            "ruby": "しごと"
+          },
+          {
+            "text": "？"
+          }
+        ],
+        "romaji": "Donna shigoto?",
+        "translation": "What kind of job?"
+      },
+      "guidance": "Say a job at a café.",
+      "reply": {
+        "text": "カフェの仕事！",
+        "segments": [
+          {
+            "text": "カフェの"
+          },
+          {
+            "text": "仕事",
+            "ruby": "しごと"
+          },
+          {
+            "text": "！"
+          }
+        ],
+        "kana": "カフェのしごと！",
+        "romaji": "Kafe no shigoto!",
+        "keys": "kafenoshigoto!",
+        "syllables": [
+          {
+            "kana": "カ",
+            "romaji": "ka"
+          },
+          {
+            "kana": "フェ",
+            "romaji": "fe"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "し",
+            "romaji": "shi"
+          },
+          {
+            "kana": "ご",
+            "romaji": "go"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "A job at a café!"
+      },
+      "alsoAccept": [
+        "カフェのバイト！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "kahenoshigoto! → かへのしごと！ (gives かへ – カフェ is ka-fe)"
+      ],
+      "tag": "REVIEW",
+      "tagNote": "仕事",
+      "react": null
+    },
+    {
+      "id": 5,
+      "character": {
+        "text": "いいね！どこのカフェ？",
+        "segments": [
+          {
+            "text": "いいね！どこのカフェ？"
+          }
+        ],
+        "romaji": "Ii ne! Doko no kafe?",
+        "translation": "Nice! Which café?"
+      },
+      "guidance": "Say the café at the station.",
+      "reply": {
+        "text": "駅のカフェ！",
+        "segments": [
+          {
+            "text": "駅",
+            "ruby": "えき"
+          },
+          {
+            "text": "のカフェ！"
+          }
+        ],
+        "kana": "えきのカフェ！",
+        "romaji": "Eki no kafe!",
+        "keys": "ekinokafe!",
+        "syllables": [
+          {
+            "kana": "え",
+            "romaji": "e"
+          },
+          {
+            "kana": "き",
+            "romaji": "ki"
+          },
+          {
+            "kana": "の",
+            "romaji": "no"
+          },
+          {
+            "kana": "カ",
+            "romaji": "ka"
+          },
+          {
+            "kana": "フェ",
+            "romaji": "fe"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "The café at the station!"
+      },
+      "alsoAccept": [
+        "駅のカフェだよ！"
+      ],
+      "choice": null,
+      "commonMistakes": [],
+      "tag": "REVIEW",
+      "tagNote": "駅",
+      "react": null
+    },
+    {
+      "id": 6,
+      "character": {
+        "text": "いつから？",
+        "segments": [
+          {
+            "text": "いつから？"
+          }
+        ],
+        "romaji": "Itsu kara?",
+        "translation": "From when?"
+      },
+      "guidance": "Say from next month.",
+      "reply": {
+        "text": "来月から！",
+        "segments": [
+          {
+            "text": "来月",
+            "ruby": "らいげつ"
+          },
+          {
+            "text": "から！"
+          }
+        ],
+        "kana": "らいげつから！",
+        "romaji": "Raigetsu kara!",
+        "keys": "raigetsukara!",
+        "syllables": [
+          {
+            "kana": "ら",
+            "romaji": "ra"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "げ",
+            "romaji": "ge"
+          },
+          {
+            "kana": "つ",
+            "romaji": "tsu"
+          },
+          {
+            "kana": "か",
+            "romaji": "ka"
+          },
+          {
+            "kana": "ら",
+            "romaji": "ra"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "From next month!"
+      },
+      "alsoAccept": [
+        "来月からだよ！"
+      ],
+      "choice": null,
+      "commonMistakes": [],
+      "tag": "NEW",
+      "react": null
+    },
+    {
+      "id": 7,
+      "character": {
+        "text": "緊張する？",
+        "segments": [
+          {
+            "text": "緊張",
+            "ruby": "きんちょう"
+          },
+          {
+            "text": "する？"
+          }
+        ],
+        "romaji": "Kinchō suru?",
+        "translation": "Are you nervous?"
+      },
+      "guidance": "Say a little.",
+      "reply": {
+        "text": "ちょっとね。",
+        "segments": [
+          {
+            "text": "ちょっとね。"
+          }
+        ],
+        "kana": "ちょっとね。",
+        "romaji": "Chotto ne.",
+        "keys": "chottone.",
+        "syllables": [
+          {
+            "kana": "ちょ",
+            "romaji": "cho"
+          },
+          {
+            "kana": "っ",
+            "romaji": "t"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "ね",
+            "romaji": "ne"
+          },
+          {
+            "kana": "。",
+            "romaji": "."
+          }
+        ],
+        "translation": "A little."
+      },
+      "alsoAccept": [
+        "ちょっと！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "chotone. → ちょとね。 (small っ is missing – double the t)"
+      ],
+      "tag": "REVIEW",
+      "tagNote": "ちょっと",
+      "react": null
+    },
+    {
+      "id": 8,
+      "character": {
+        "text": "大丈夫！絶対できるよ！",
+        "segments": [
+          {
+            "text": "大丈夫",
+            "ruby": "だいじょうぶ"
+          },
+          {
+            "text": "！"
+          },
+          {
+            "text": "絶対",
+            "ruby": "ぜったい"
+          },
+          {
+            "text": "できるよ！"
+          }
+        ],
+        "romaji": "Daijōbu! Zettai dekiru yo!",
+        "translation": "Don't worry! You can definitely do it!"
+      },
+      "guidance": "Say thanks, you'll do your best.",
+      "reply": {
+        "text": "ありがとう、がんばる！",
+        "segments": [
+          {
+            "text": "ありがとう、がんばる！"
+          }
+        ],
+        "kana": "ありがとう、がんばる！",
+        "romaji": "Arigatō, ganbaru!",
+        "keys": "arigatou,gannbaru!",
+        "syllables": [
+          {
+            "kana": "あ",
+            "romaji": "a"
+          },
+          {
+            "kana": "り",
+            "romaji": "ri"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "ば",
+            "romaji": "ba"
+          },
+          {
+            "kana": "る",
+            "romaji": "ru"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Thanks, I'll do my best!"
+      },
+      "alsoAccept": [
+        "がんばる！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "arigato,gannbaru! → ありがと、がんばる！ (the long う in ありがとう is missing)"
+      ],
+      "tag": "NEW",
+      "react": {
+        "text": "その調子！",
+        "romaji": "Sono chōshi!",
+        "translation": "That's the spirit!"
+      }
+    },
+    {
+      "id": 9,
+      "character": {
+        "text": "今度、お祝いしよう！🍰",
+        "segments": [
+          {
+            "text": "今度",
+            "ruby": "こんど"
+          },
+          {
+            "text": "、お"
+          },
+          {
+            "text": "祝",
+            "ruby": "いわ"
+          },
+          {
+            "text": "いしよう！🍰"
+          }
+        ],
+        "romaji": "Kondo, oiwai shiyō!",
+        "translation": "Let's celebrate sometime!"
+      },
+      "guidance": "Say \"yeah, let's go for lunch!\"",
+      "reply": {
+        "text": "うん、ランチ行こう！",
+        "segments": [
+          {
+            "text": "うん、ランチ"
+          },
+          {
+            "text": "行",
+            "ruby": "い"
+          },
+          {
+            "text": "こう！"
+          }
+        ],
+        "kana": "うん、ランチいこう！",
+        "romaji": "Un, ranchi ikō!",
+        "keys": "unn,rannchiikou!",
+        "syllables": [
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "ん",
+            "romaji": "nn"
+          },
+          {
+            "kana": "、",
+            "romaji": ","
+          },
+          {
+            "kana": "ラ",
+            "romaji": "ra"
+          },
+          {
+            "kana": "ン",
+            "romaji": "nn"
+          },
+          {
+            "kana": "チ",
+            "romaji": "chi"
+          },
+          {
+            "kana": "い",
+            "romaji": "i"
+          },
+          {
+            "kana": "こ",
+            "romaji": "ko"
+          },
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Yeah, let's go for lunch!"
+      },
+      "alsoAccept": [
+        "いいね、ランチ行こう！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "un,ranchiiko! → うん、らんちいこ！ (the long う in 行こう is missing)"
+      ],
+      "tag": "REVIEW",
+      "tagNote": "ランチ",
+      "react": null
+    },
+    {
+      "id": 10,
+      "character": {
+        "text": "じゃあ、またね！仕事がんばって！",
+        "segments": [
+          {
+            "text": "じゃあ、またね！"
+          },
+          {
+            "text": "仕事",
+            "ruby": "しごと"
+          },
+          {
+            "text": "がんばって！"
+          }
+        ],
+        "romaji": "Jā, mata ne! Shigoto ganbatte!",
+        "translation": "See you! Good luck with the job!"
+      },
+      "guidance": "Say thanks and see you.",
+      "reply": {
+        "text": "ありがとう！またね！",
+        "segments": [
+          {
+            "text": "ありがとう！またね！"
+          }
+        ],
+        "kana": "ありがとう！またね！",
+        "romaji": "Arigatō! Mata ne!",
+        "keys": "arigatou!matane!",
+        "syllables": [
+          {
+            "kana": "あ",
+            "romaji": "a"
+          },
+          {
+            "kana": "り",
+            "romaji": "ri"
+          },
+          {
+            "kana": "が",
+            "romaji": "ga"
+          },
+          {
+            "kana": "と",
+            "romaji": "to"
+          },
+          {
+            "kana": "う",
+            "romaji": "u"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          },
+          {
+            "kana": "ま",
+            "romaji": "ma"
+          },
+          {
+            "kana": "た",
+            "romaji": "ta"
+          },
+          {
+            "kana": "ね",
+            "romaji": "ne"
+          },
+          {
+            "kana": "！",
+            "romaji": "!"
+          }
+        ],
+        "translation": "Thanks! See you!"
+      },
+      "alsoAccept": [
+        "またね！"
+      ],
+      "choice": null,
+      "commonMistakes": [
+        "arigato!matane! → ありがと！またね！ (the long う is missing)"
+      ],
+      "tag": "REVIEW",
+      "react": {
+        "text": "(sends a cheering sticker)"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "type": "Meaning → kanji",
+      "question": "Which one means \"job, work\"?",
+      "correct": "仕事 (しごと)",
+      "wrong": [
+        {
+          "text": "私事 (しごと)",
+          "why": "means \"private matters\""
+        },
+        {
+          "text": "指事",
+          "why": "not a word"
+        }
+      ],
+      "explanation": "仕事が決まった！ = I got a job!",
+      "fromLesson": 5
+    },
+    {
+      "type": "Katakana choice",
+      "question": "Which one is \"news\"?",
+      "correct": "ニュース",
+      "wrong": [
+        {
+          "text": "ニユース",
+          "why": "big ユ – it reads ni-yu"
+        },
+        {
+          "text": "ニュウス",
+          "why": "ウ instead of ー"
+        }
+      ],
+      "explanation": "ニュース = nyu-u-su, with a small ュ and ー.",
+      "fromLesson": 5
+    },
+    {
+      "type": "Kanji → meaning",
+      "question": "What does 来月から mean?",
+      "correct": "from next month",
+      "wrong": [
+        {
+          "text": "from next week",
+          "why": "that's 来週から"
+        },
+        {
+          "text": "from tomorrow",
+          "why": "that's 明日から"
+        }
+      ],
+      "explanation": "来月 = next month.",
+      "fromLesson": 5
+    }
+  ]
+}

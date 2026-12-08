@@ -21,6 +21,7 @@ import { Label } from "@/components/ui/label";
 import { useLocale } from "@/components/i18n/locale-provider";
 import { loadProfile, profileInitial } from "@/lib/profile";
 import { createClient } from "@/lib/supabase/client";
+import Image from "next/image";
 
 /** Profile editor. `back` is the phone header that returns to the menu. */
 export function ProfileForm({ back = false }: { back?: boolean }) {
@@ -86,13 +87,20 @@ export function ProfileForm({ back = false }: { back?: boolean }) {
 
     setUploading(true);
     setError("");
-    const ext = file.type === "image/png" ? "png" : file.type === "image/gif" ? "gif" : "jpg";
+    const ext =
+      file.type === "image/png"
+        ? "png"
+        : file.type === "image/gif"
+          ? "gif"
+          : "jpg";
     const path = `${userId}/avatar.${ext}`;
     const supabase = createClient();
-    const { error: uploadError } = await supabase.storage.from("avatars").upload(path, file, {
-      upsert: true,
-      contentType: file.type,
-    });
+    const { error: uploadError } = await supabase.storage
+      .from("avatars")
+      .upload(path, file, {
+        upsert: true,
+        contentType: file.type,
+      });
     if (uploadError) {
       setUploading(false);
       setError(uploadError.message);
@@ -101,7 +109,10 @@ export function ProfileForm({ back = false }: { back?: boolean }) {
 
     const { data } = supabase.storage.from("avatars").getPublicUrl(path);
     const url = `${data.publicUrl}?v=${Date.now()}`;
-    const { error: updateError } = await supabase.from("profiles").update({ avatar_url: url }).eq("id", userId);
+    const { error: updateError } = await supabase
+      .from("profiles")
+      .update({ avatar_url: url })
+      .eq("id", userId);
     setUploading(false);
     if (updateError) {
       setError(updateError.message);
@@ -133,7 +144,12 @@ export function ProfileForm({ back = false }: { back?: boolean }) {
         <div className="flex items-center gap-4 md:gap-5">
           <span className="relative shrink-0">
             {avatarUrl ? (
-              <img src={avatarUrl} alt="" className="size-16 rounded-full object-cover md:size-20" />
+              <Image
+                src={avatarUrl}
+                alt=""
+                fill
+                className="size-16 rounded-full object-cover md:size-20"
+              />
             ) : (
               <span className="flex size-16 items-center justify-center rounded-full bg-brand-primary font-display text-xl font-semibold text-white md:size-20 md:text-2xl">
                 {profileInitial(name, email)}
@@ -169,12 +185,16 @@ export function ProfileForm({ back = false }: { back?: boolean }) {
             >
               {uploading ? t("uploading") : t("changePhoto")}
             </Button>
-            <p className="pt-1 text-xs text-text-secondary">JPG, GIF or PNG. 1MB max.</p>
+            <p className="pt-1 text-xs text-text-secondary">
+              JPG, GIF or PNG. 1MB max.
+            </p>
           </div>
         </div>
 
         <div className="flex flex-col gap-2">
-          <Label htmlFor="name" className="font-normal">{t("name")}</Label>
+          <Label htmlFor="name" className="font-normal">
+            {t("name")}
+          </Label>
           <Input
             id="name"
             autoComplete="name"
@@ -184,7 +204,9 @@ export function ProfileForm({ back = false }: { back?: boolean }) {
           />
         </div>
         <div className="flex flex-col gap-2">
-          <Label htmlFor="email" className="font-normal">{t("email")}</Label>
+          <Label htmlFor="email" className="font-normal">
+            {t("email")}
+          </Label>
           <div className="relative">
             <Input
               id="email"
@@ -194,7 +216,10 @@ export function ProfileForm({ back = false }: { back?: boolean }) {
               readOnly
               className="border-transparent bg-surface-tint pr-11 shadow-none md:border-line md:bg-white md:pr-4 md:shadow-xs"
             />
-            <Mail className="pointer-events-none absolute top-1/2 right-4 size-4 -translate-y-1/2 text-text-secondary md:hidden" aria-hidden />
+            <Mail
+              className="pointer-events-none absolute top-1/2 right-4 size-4 -translate-y-1/2 text-text-secondary md:hidden"
+              aria-hidden
+            />
           </div>
         </div>
 
@@ -216,10 +241,19 @@ export function ProfileForm({ back = false }: { back?: boolean }) {
 
       <div className="mt-4 hidden items-center justify-between gap-4 border-t border-line pt-6 md:flex">
         <div>
-          <h2 className="font-display text-sm text-text-primary">{t("deleteAccount")}</h2>
-          <p className="text-xs text-text-secondary">Permanently remove your account and all associated data.</p>
+          <h2 className="font-display text-sm text-text-primary">
+            {t("deleteAccount")}
+          </h2>
+          <p className="text-xs text-text-secondary">
+            Permanently remove your account and all associated data.
+          </p>
         </div>
-        <DeleteAccount deleting={deleting} onDelete={removeAccount} label={t("deleteAccount")} cancel={t("cancel")} />
+        <DeleteAccount
+          deleting={deleting}
+          onDelete={removeAccount}
+          label={t("deleteAccount")}
+          cancel={t("cancel")}
+        />
       </div>
 
       <section className="rounded-[20px] border border-rose-100 bg-white p-4 md:hidden">
@@ -228,13 +262,22 @@ export function ProfileForm({ back = false }: { back?: boolean }) {
             <AlertTriangle className="size-4" aria-hidden />
           </span>
           <div>
-            <h2 className="font-display text-sm font-semibold text-error">{t("deleteAccount")}</h2>
+            <h2 className="font-display text-sm font-semibold text-error">
+              {t("deleteAccount")}
+            </h2>
             <p className="pt-1 text-sm leading-5 text-text-secondary">
-              Permanently remove your account and all associated data. This action cannot be reversed.
+              Permanently remove your account and all associated data. This
+              action cannot be reversed.
             </p>
           </div>
         </div>
-        <DeleteAccount deleting={deleting} onDelete={removeAccount} label={t("deleteAccount")} cancel={t("cancel")} trash />
+        <DeleteAccount
+          deleting={deleting}
+          onDelete={removeAccount}
+          label={t("deleteAccount")}
+          cancel={t("cancel")}
+          trash
+        />
       </section>
     </SettingsPage>
   );
@@ -256,7 +299,14 @@ function DeleteAccount({
   return (
     <Dialog>
       <DialogTrigger asChild>
-        <Button variant="ghost" className={trash ? "mt-3 px-0 text-error hover:bg-error-tint hover:text-error" : "text-error hover:bg-error-tint hover:text-error"}>
+        <Button
+          variant="ghost"
+          className={
+            trash
+              ? "mt-3 px-0 text-error hover:bg-error-tint hover:text-error"
+              : "text-error hover:bg-error-tint hover:text-error"
+          }
+        >
           {trash && <Trash2 className="size-4" aria-hidden />}
           {label}
         </Button>
@@ -265,7 +315,8 @@ function DeleteAccount({
         <DialogHeader>
           <DialogTitle>Delete your account?</DialogTitle>
           <DialogDescription>
-            This permanently removes your progress, phrases and subscription. You can&apos;t undo this.
+            This permanently removes your progress, phrases and subscription.
+            You can&apos;t undo this.
           </DialogDescription>
         </DialogHeader>
         <DialogFooter>

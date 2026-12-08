@@ -1,6 +1,15 @@
 "use client";
 
-import { AlarmClock, ArrowLeft, ArrowRight, Check, Clock, Mail, RotateCw, X } from "lucide-react";
+import {
+  AlarmClock,
+  ArrowLeft,
+  ArrowRight,
+  Check,
+  Clock,
+  Mail,
+  RotateCw,
+  X,
+} from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { RadioGroup as RadioGroupPrimitive } from "radix-ui";
@@ -84,7 +93,7 @@ export default function SignupPage() {
       setEmailError("");
       if (failed) router.replace("/signup");
     });
-  }, []);
+  }, [router, t]);
 
   const sendLink = async () => {
     setSending(true);
@@ -119,7 +128,9 @@ export default function SignupPage() {
     setSaving(true);
     setEmailError("");
     const supabase = createClient();
-    const { data: { user } } = await supabase.auth.getUser();
+    const {
+      data: { user },
+    } = await supabase.auth.getUser();
     if (!user) {
       setSaving(false);
       setEmailError(t("signSignInAgain"));
@@ -145,8 +156,12 @@ export default function SignupPage() {
     // The guide language chosen in the lesson (or guessed from the browser).
     patch.language = locale;
 
-    let { error } = await supabase.from("profiles").update(patch).eq("id", user.id);
+    const { error } = await supabase
+      .from("profiles")
+      .update(patch)
+      .eq("id", user.id);
     // Retry without travel_notify if that column write fails (legacy)
+    // let { error } = await supabase.from("profiles").update(patch).eq("id", user.id);
     // if (error && patch.travel_notify) {
     //   const { travel_notify: _travelNotify, ...rest } = patch;
     //   const retry = await supabase.from("profiles").update(rest).eq("id", user.id);
@@ -200,9 +215,15 @@ export default function SignupPage() {
         <div className="flex flex-col gap-4 pt-1">
           {step === "start" && (
             <div className="flex items-center gap-3 rounded-2xl border border-line bg-white p-3 md:border-0 md:p-4 md:shadow-[0_1px_3px_rgba(0,0,0,0.06)]">
-              <Avatar src={characters.yuki.avatar} alt="Yuki Tanaka" size={44} />
+              <Avatar
+                src={characters.yuki.avatar}
+                alt="Yuki Tanaka"
+                size={44}
+              />
               <div className="flex min-w-0 flex-1 flex-col gap-0.5">
-                <p className="font-display text-[15px] font-semibold text-text-primary">{t("signLessonComplete")}</p>
+                <p className="font-display text-[15px] font-semibold text-text-primary">
+                  {t("signLessonComplete")}
+                </p>
                 <p className="flex items-center gap-2">
                   <Stars value={2} size={12} />
                   <span className="hidden rounded-full bg-action-accent/15 px-1.5 py-px font-display text-[11px] leading-4 font-bold text-brand-secondary-text md:inline">
@@ -210,19 +231,31 @@ export default function SignupPage() {
                   </span>
                 </p>
               </div>
-              <span className="font-display text-[13px] font-bold text-brand-secondary-text md:hidden">+60 XP</span>
+              <span className="font-display text-[13px] font-bold text-brand-secondary-text md:hidden">
+                +60 XP
+              </span>
             </div>
           )}
 
           {(step === "email" || step === "sent") && (
             <div className="flex items-center gap-3 rounded-2xl border border-line bg-white p-3 md:hidden">
               <span className="relative shrink-0">
-                <Avatar src={characters.yuki.avatar} alt="Yuki Tanaka" size={44} />
+                <Avatar
+                  src={characters.yuki.avatar}
+                  alt="Yuki Tanaka"
+                  size={44}
+                />
                 <span className="absolute -right-0.5 -bottom-0.5 size-3 rounded-full border-2 border-white bg-success" />
               </span>
               <div className="min-w-0 flex-1">
-                <p className="font-display text-[15px] leading-5 font-semibold text-text-primary">{lessonTitle}</p>
-                {lessonName ? <p className="text-sm leading-5 text-text-secondary">{lessonName}</p> : null}
+                <p className="font-display text-[15px] leading-5 font-semibold text-text-primary">
+                  {lessonTitle}
+                </p>
+                {lessonName ? (
+                  <p className="text-sm leading-5 text-text-secondary">
+                    {lessonName}
+                  </p>
+                ) : null}
               </div>
               <div className="flex flex-col items-end gap-1">
                 <Stars value={2} size={12} />
@@ -258,7 +291,9 @@ export default function SignupPage() {
               <div className="flex flex-col gap-2">
                 <span className="flex items-center gap-2">
                   <Avatar src={characters.hana.avatar} alt="Hana" size={32} />
-                  <span className="font-display text-xs leading-4 font-bold tracking-[0.6px] text-text-secondary">HANA</span>
+                  <span className="font-display text-xs leading-4 font-bold tracking-[0.6px] text-text-secondary">
+                    HANA
+                  </span>
                 </span>
                 <div className="flex flex-col gap-1.5 pl-8">
                   <GuideBubble size="sm" tail="tl">
@@ -301,29 +336,51 @@ export default function SignupPage() {
               >
                 {goals.map((minutes) => {
                   const selected = goal === minutes;
-                  const goalLabel = minutes === "5" ? t("signCasual") : minutes === "15" ? t("signSerious") : t("signRegular");
+                  const goalLabel =
+                    minutes === "5"
+                      ? t("signCasual")
+                      : minutes === "15"
+                        ? t("signSerious")
+                        : t("signRegular");
                   return (
                     <RadioGroupPrimitive.Item
                       key={minutes}
                       value={minutes}
                       className={cn(
                         "relative flex h-14 items-center justify-between rounded-2xl border px-4 text-left outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 md:h-[82px] md:flex-col md:items-start md:justify-center",
-                        selected ? "border-brand-primary bg-surface-tint max-md:border-2" : "border-line bg-white hover:bg-surface-page"
+                        selected
+                          ? "border-brand-primary bg-surface-tint max-md:border-2"
+                          : "border-line bg-white hover:bg-surface-page",
                       )}
                     >
                       <span className="font-display text-[15px] font-semibold text-text-primary md:hidden">
                         {minutes} {t("signMin")} – {goalLabel}
                       </span>
                       <span className="hidden items-baseline font-display md:flex">
-                        <span className="text-xl leading-7 font-bold text-text-primary">{minutes}</span>
-                        <span className="text-sm text-text-secondary">{t("signMin")}</span>
+                        <span className="text-xl leading-7 font-bold text-text-primary">
+                          {minutes}
+                        </span>
+                        <span className="text-sm text-text-secondary">
+                          {t("signMin")}
+                        </span>
                       </span>
-                      <span className={cn("hidden text-sm leading-5 md:inline", selected ? "font-semibold text-text-primary" : "text-text-secondary")}>
+                      <span
+                        className={cn(
+                          "hidden text-sm leading-5 md:inline",
+                          selected
+                            ? "font-semibold text-text-primary"
+                            : "text-text-secondary",
+                        )}
+                      >
                         {goalLabel}
                       </span>
                       {selected && (
                         <span className="flex size-5 items-center justify-center rounded-full bg-brand-primary text-white md:absolute md:top-4 md:right-4 md:size-4">
-                          <Check className="size-3 md:size-2.5" strokeWidth={3.5} aria-hidden />
+                          <Check
+                            className="size-3 md:size-2.5"
+                            strokeWidth={3.5}
+                            aria-hidden
+                          />
                         </span>
                       )}
                     </RadioGroupPrimitive.Item>
@@ -337,10 +394,15 @@ export default function SignupPage() {
                     <AlarmClock className="size-[18px]" aria-hidden />
                   </span>
                   <div>
-                    <Label htmlFor="reminder" className="text-[15px] font-normal">
+                    <Label
+                      htmlFor="reminder"
+                      className="text-[15px] font-normal"
+                    >
                       {t("signRemind")}
                     </Label>
-                    <p className="text-xs leading-4 text-text-secondary">{t("signByEmail")}</p>
+                    <p className="text-xs leading-4 text-text-secondary">
+                      {t("signByEmail")}
+                    </p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
@@ -359,7 +421,11 @@ export default function SignupPage() {
                     </select>
                     <Clock className="size-3" aria-hidden />
                   </label>
-                  <Switch id="reminder" checked={reminder} onCheckedChange={setReminder} />
+                  <Switch
+                    id="reminder"
+                    checked={reminder}
+                    onCheckedChange={setReminder}
+                  />
                 </div>
               </div>
             </>
@@ -383,18 +449,34 @@ export default function SignupPage() {
               )}
               <p className="pt-1 text-center text-xs leading-[18px] text-text-secondary">
                 {t("signAgree")}{" "}
-                <Link href="/terms" className="underline underline-offset-2">{t("terms")}</Link> {t("signAnd")}{" "}
-                <Link href="/privacy" className="underline underline-offset-2">{t("signPrivacyPolicy")}</Link>.
+                <Link href="/terms" className="underline underline-offset-2">
+                  {t("terms")}
+                </Link>{" "}
+                {t("signAnd")}{" "}
+                <Link href="/privacy" className="underline underline-offset-2">
+                  {t("signPrivacyPolicy")}
+                </Link>
+                .
               </p>
               <p className="text-sm text-text-primary">
                 {t("signHaveAccount")}{" "}
-                <Link href="/signup?login=1" onClick={() => setStep("email")} className="font-semibold text-text-accent md:font-bold md:text-text-primary md:underline md:underline-offset-2">{t("signLogIn")}</Link>
+                <Link
+                  href="/signup?login=1"
+                  onClick={() => setStep("email")}
+                  className="font-semibold text-text-accent md:font-bold md:text-text-primary md:underline md:underline-offset-2"
+                >
+                  {t("signLogIn")}
+                </Link>
               </p>
             </>
           )}
 
           {step === "email" && (
-            <form onSubmit={submitEmail} noValidate className="flex w-full flex-col gap-3 md:rounded-2xl md:bg-surface-tint md:p-6">
+            <form
+              onSubmit={submitEmail}
+              noValidate
+              className="flex w-full flex-col gap-3 md:rounded-2xl md:bg-surface-tint md:p-6"
+            >
               <label className="flex h-[52px] items-center gap-3 rounded-[12px] border border-line bg-white px-4 focus-within:ring-2 focus-within:ring-brand-primary/30 md:border-0">
                 <Mail className="size-4 text-icon-default" aria-hidden />
                 <span className="sr-only">{t("email")}</span>
@@ -425,7 +507,11 @@ export default function SignupPage() {
                   {emailError}
                 </p>
               )}
-              <PrimaryButton type="submit" className="font-bold" disabled={sending}>
+              <PrimaryButton
+                type="submit"
+                className="font-bold"
+                disabled={sending}
+              >
                 {sending ? t("signSending") : t("signSendLink")}
                 <ArrowRight className="size-4" aria-hidden />
               </PrimaryButton>
@@ -437,7 +523,9 @@ export default function SignupPage() {
                 <ArrowLeft className="size-3.5" aria-hidden />
                 {t("signOtherOptions")}
               </button>
-              <p className="text-center text-sm text-text-secondary md:hidden">{t("signNoPassword")}</p>
+              <p className="text-center text-sm text-text-secondary md:hidden">
+                {t("signNoPassword")}
+              </p>
             </form>
           )}
 
@@ -460,7 +548,9 @@ export default function SignupPage() {
                   <RotateCw className="hidden size-3.5 md:block" aria-hidden />
                   {resent ? t("signResent") : t("signResend")}
                 </button>
-                <span aria-hidden className="text-text-secondary md:hidden">·</span>
+                <span aria-hidden className="text-text-secondary md:hidden">
+                  ·
+                </span>
                 <button
                   type="button"
                   onClick={() => setStep("email")}
@@ -496,7 +586,13 @@ export default function SignupPage() {
   );
 }
 
-function HanaSays({ label, children }: { label?: boolean | "mobile"; children: React.ReactNode }) {
+function HanaSays({
+  label,
+  children,
+}: {
+  label?: boolean | "mobile";
+  children: React.ReactNode;
+}) {
   return (
     <div className="flex items-start gap-3">
       <Avatar src={characters.hana.avatar} alt="Hana" size={40} />
@@ -505,7 +601,7 @@ function HanaSays({ label, children }: { label?: boolean | "mobile"; children: R
           <span
             className={cn(
               "font-display text-xs leading-4 font-bold tracking-[0.6px] text-text-secondary",
-              label === "mobile" && "md:hidden"
+              label === "mobile" && "md:hidden",
             )}
           >
             HANA
@@ -528,14 +624,18 @@ function SentBubble({ children }: { children: React.ReactNode }) {
   );
 }
 
-function PrimaryButton({ children, className, ...props }: React.ComponentProps<"button">) {
+function PrimaryButton({
+  children,
+  className,
+  ...props
+}: React.ComponentProps<"button">) {
   return (
     <button
       type="button"
       {...props}
       className={cn(
         "flex h-[52px] w-full items-center justify-center gap-2 rounded-[12px] bg-brand-primary font-display text-[15px] font-medium text-white outline-none hover:bg-brand-primary/90 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
-        className
+        className,
       )}
     >
       {children}
@@ -578,7 +678,9 @@ function SocialButton({
       className="flex h-[52px] w-full items-center justify-center gap-3 rounded-[12px] border border-line bg-white font-display text-[15px] font-medium text-text-primary outline-none hover:bg-surface-page focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:opacity-60 md:border-0 md:font-normal md:shadow-[0_1px_3px_rgba(0,0,0,0.06)]"
     >
       {provider === "Google" ? <GoogleIcon /> : <FacebookIcon />}
-      {pending ? t("signOpening", { provider }) : t("signContinueWith", { provider })}
+      {pending
+        ? t("signOpening", { provider })
+        : t("signContinueWith", { provider })}
     </button>
   );
 }
@@ -586,10 +688,22 @@ function SocialButton({
 function GoogleIcon() {
   return (
     <svg viewBox="0 0 24 24" className="size-5" aria-hidden>
-      <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.76h3.56c2.08-1.92 3.28-4.74 3.28-8.09Z" />
-      <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.56-2.76c-.98.66-2.23 1.06-3.72 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84A11 11 0 0 0 12 23Z" />
-      <path fill="#FBBC05" d="M5.84 14.11A6.6 6.6 0 0 1 5.5 12c0-.73.13-1.44.34-2.11V7.05H2.18A11 11 0 0 0 1 12c0 1.78.43 3.45 1.18 4.95l3.66-2.84Z" />
-      <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.05l3.66 2.84C6.71 7.31 9.14 5.38 12 5.38Z" />
+      <path
+        fill="#4285F4"
+        d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.76h3.56c2.08-1.92 3.28-4.74 3.28-8.09Z"
+      />
+      <path
+        fill="#34A853"
+        d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.56-2.76c-.98.66-2.23 1.06-3.72 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84A11 11 0 0 0 12 23Z"
+      />
+      <path
+        fill="#FBBC05"
+        d="M5.84 14.11A6.6 6.6 0 0 1 5.5 12c0-.73.13-1.44.34-2.11V7.05H2.18A11 11 0 0 0 1 12c0 1.78.43 3.45 1.18 4.95l3.66-2.84Z"
+      />
+      <path
+        fill="#EA4335"
+        d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.05l3.66 2.84C6.71 7.31 9.14 5.38 12 5.38Z"
+      />
     </svg>
   );
 }
@@ -598,7 +712,10 @@ function FacebookIcon() {
   return (
     <svg viewBox="0 0 24 24" className="size-5" aria-hidden>
       <circle cx="12" cy="12" r="12" fill="#1877F2" />
-      <path fill="#fff" d="M15.12 15.47 15.6 12.4h-2.94v-2c0-.84.41-1.66 1.73-1.66h1.34V6.13s-1.22-.21-2.38-.21c-2.43 0-4.02 1.47-4.02 4.14v2.34H6.66v3.07h2.67V24h3.33v-8.53h2.46Z" />
+      <path
+        fill="#fff"
+        d="M15.12 15.47 15.6 12.4h-2.94v-2c0-.84.41-1.66 1.73-1.66h1.34V6.13s-1.22-.21-2.38-.21c-2.43 0-4.02 1.47-4.02 4.14v2.34H6.66v3.07h2.67V24h3.33v-8.53h2.46Z"
+      />
     </svg>
   );
 }

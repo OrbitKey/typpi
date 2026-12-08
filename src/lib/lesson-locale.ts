@@ -1,5 +1,5 @@
 import { lessonLocalePacks } from "@/content/lessons/i18n";
-import type { Exchange, Lesson, LocalizedString, QuizQuestion, SectionReview } from "@/content/lessons/types";
+import type { Exchange, Lesson, LocalizedString, SectionReview } from "@/content/lessons/types";
 import { isLocale, type Locale } from "@/lib/i18n";
 
 /**

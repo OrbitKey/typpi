@@ -2,7 +2,14 @@
 
 import { ArrowRight } from "lucide-react";
 import { useRouter } from "next/navigation";
-import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import {
+  Fragment,
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 
 import { AppRail } from "@/components/app/app-rail";
 import { ChatList } from "@/components/lesson/chat-list";
@@ -80,7 +87,9 @@ function foldKana(text: string) {
   return [...text]
     .map((char) => {
       const code = char.codePointAt(0) ?? 0;
-      return code >= 0x30a1 && code <= 0x30f6 ? String.fromCodePoint(code - 0x60) : char;
+      return code >= 0x30a1 && code <= 0x30f6
+        ? String.fromCodePoint(code - 0x60)
+        : char;
     })
     .join("");
 }
@@ -109,10 +118,19 @@ type Played = {
 };
 
 /** Plays every exchange of a JSON lesson. `/lesson` opens section 1, lesson 1. */
-export function LessonPlayer({ lesson: rawLesson, onFinish }: { lesson: Lesson; onFinish?: (xp: number) => void }) {
+export function LessonPlayer({
+  lesson: rawLesson,
+  onFinish,
+}: {
+  lesson: Lesson;
+  onFinish?: (xp: number) => void;
+}) {
   const router = useRouter();
   const { locale } = useLocale();
-  const lesson = useMemo(() => resolveLesson(rawLesson, locale), [rawLesson, locale]);
+  const lesson = useMemo(
+    () => resolveLesson(rawLesson, locale),
+    [rawLesson, locale],
+  );
   const partner = partnerFor(lesson);
   const hana = characters.hana;
   const total = lesson.exchanges.length;
@@ -138,11 +156,18 @@ export function LessonPlayer({ lesson: rawLesson, onFinish }: { lesson: Lesson; 
   const advance = (played: Played, gained: number) => {
     if (step.current !== index) return;
     step.current = index + 1;
-    track("exchange_complete", { n: index + 1, section: lesson.section.number, lesson: lesson.lesson.number });
+    track("exchange_complete", {
+      n: index + 1,
+      section: lesson.section.number,
+      lesson: lesson.lesson.number,
+    });
     setHistory((items) => [...items, played]);
     setXp((value) => value + gained);
     if (index + 1 >= total) {
-      track("lesson_complete", { section: lesson.section.number, lesson: lesson.lesson.number });
+      track("lesson_complete", {
+        section: lesson.section.number,
+        lesson: lesson.lesson.number,
+      });
       if (onFinish) {
         onFinish(xp + gained);
       } else {
@@ -166,7 +191,11 @@ export function LessonPlayer({ lesson: rawLesson, onFinish }: { lesson: Lesson; 
       <ChatList
         unit={`Section ${lesson.section.number}`}
         unitTitle={lesson.section.title}
-        scenarioProgress={isReview ? lesson.lesson.title : `Lesson ${lesson.lesson.number} · ${lesson.lesson.title}`}
+        scenarioProgress={
+          isReview
+            ? lesson.lesson.title
+            : `Lesson ${lesson.lesson.number} · ${lesson.lesson.title}`
+        }
         activeName={partner.name}
         activeAvatar={partner.avatar ?? ""}
         activePreview={partner.role}
@@ -218,7 +247,7 @@ export function LessonPlayer({ lesson: rawLesson, onFinish }: { lesson: Lesson; 
                       }
                     : null,
                 },
-                gained
+                gained,
               )
             }
           />
@@ -263,7 +292,7 @@ function ExchangeTurn({
   const [hints, setHints] = useState(0);
   const [showReact, setShowReact] = useState(false);
 
-  const useHint = useCallback(() => {
+  const handleHint = useCallback(() => {
     setHints((value) => {
       if (value >= 3) return value;
       track("hint_used", { n: value + 1, exchange: exchange.id });
@@ -271,31 +300,53 @@ function ExchangeTurn({
     });
   }, [exchange.id]);
 
-  const options: KanjiOption[] = (exchange.choice?.options ?? []).map((option) => ({
-    kanji: option.text,
-    meaning: option.meaning,
-    correct: option.correct,
-    why: option.why,
-  }));
-  const typedKana = syllables.slice(0, syl).map((item) => item.kana).join("");
+  const options: KanjiOption[] = (exchange.choice?.options ?? []).map(
+    (option) => ({
+      kanji: option.text,
+      meaning: option.meaning,
+      correct: option.correct,
+      why: option.why,
+    }),
+  );
+  const typedKana = syllables
+    .slice(0, syl)
+    .map((item) => item.kana)
+    .join("");
   const current = syllables[syl];
-  const spells = current ? spellings(current, syllables[syl + 1]) : [];
-  const expectedKey = current ? spells.find((item) => item.startsWith(buf) && item.length > buf.length)?.[buf.length] : undefined;
+  // const spells = current ? spellings(current, syllables[syl + 1]) : [];
+
+  const spells = useMemo(
+    () => (current ? spellings(current, syllables[syl + 1]) : []),
+    [current, syllables, syl],
+  );
+
+  const expectedKey = current
+    ? spells.find((item) => item.startsWith(buf) && item.length > buf.length)?.[
+        buf.length
+      ]
+    : undefined;
   const earned = Math.max(0, 10 - hints * 2);
 
   const finishSyllable = useCallback(
     (nextSyl: number) => {
-      const kana = syllables.slice(0, nextSyl).map((item) => item.kana).join("");
+      const kana = syllables
+        .slice(0, nextSyl)
+        .map((item) => item.kana)
+        .join("");
       setBuf("");
       setSyl(nextSyl);
-      if (exchange.choice && !choiceDone && foldKana(kana).endsWith(foldKana(exchange.choice.kana))) {
+      if (
+        exchange.choice &&
+        !choiceDone &&
+        foldKana(kana).endsWith(foldKana(exchange.choice.kana))
+      ) {
         setPhase("choice");
         setChoiceFocus(0);
         return;
       }
       if (nextSyl >= syllables.length) setPhase("sent");
     },
-    [syllables, exchange.choice, choiceDone]
+    [syllables, exchange.choice, choiceDone],
   );
 
   const typeKey = useCallback(
@@ -310,7 +361,7 @@ function ExchangeTurn({
       if (spells.some((item) => item === next)) finishSyllable(syl + 1);
       else setBuf(next);
     },
-    [phase, current, error, buf, spells, finishSyllable, syl, onFirstKeystroke]
+    [phase, current, error, buf, spells, finishSyllable, syl, onFirstKeystroke],
   );
 
   const choose = useCallback(
@@ -325,7 +376,7 @@ function ExchangeTurn({
         setChoiceWrong(option);
       }
     },
-    [options, syl, syllables.length]
+    [options, syl, syllables.length],
   );
 
   const onKey = useCallback(
@@ -340,16 +391,20 @@ function ExchangeTurn({
           }
           return;
         }
-        if (key === "Enter" && expectedKey && "!?,.".includes(expectedKey)) return typeKey(expectedKey);
+        if (key === "Enter" && expectedKey && "!?,.".includes(expectedKey))
+          return typeKey(expectedKey);
         if (key.length === 1) typeKey(key);
       } else if (phase === "choice") {
-        if (/^[1-9]$/.test(key) && Number(key) <= options.length) choose(Number(key) - 1);
+        if (/^[1-9]$/.test(key) && Number(key) <= options.length)
+          choose(Number(key) - 1);
         else if (key === " " || key === "ArrowRight" || key === "ArrowDown") {
           setChoiceWrong(null);
           setChoiceFocus((value) => (value + 1) % options.length);
         } else if (key === "ArrowLeft" || key === "ArrowUp") {
           setChoiceWrong(null);
-          setChoiceFocus((value) => (value - 1 + options.length) % options.length);
+          setChoiceFocus(
+            (value) => (value - 1 + options.length) % options.length,
+          );
         } else if (key === "Enter") {
           if (choiceWrong !== null) setChoiceWrong(null);
           else choose(choiceFocus);
@@ -361,34 +416,56 @@ function ExchangeTurn({
         }
       }
     },
-    [phase, error, buf, syl, expectedKey, typeKey, options.length, choose, choiceWrong, choiceFocus]
+    [
+      phase,
+      error,
+      buf,
+      syl,
+      expectedKey,
+      typeKey,
+      options.length,
+      choose,
+      choiceWrong,
+      choiceFocus,
+    ],
   );
 
   useEffect(() => {
     const handler = (event: KeyboardEvent) => {
       const target = event.target as HTMLElement;
-      if (target.closest('input, textarea, [contenteditable], [role="dialog"]')) return;
+      if (target.closest('input, textarea, [contenteditable], [role="dialog"]'))
+        return;
       if (event.metaKey || event.ctrlKey || event.altKey) return;
       if (event.key === "Tab" && phase !== "sent") {
         event.preventDefault();
-        useHint();
+        handleHint();
         return;
       }
       const key = event.key.length === 1 ? event.key.toLowerCase() : event.key;
-      const choiceKey = phase === "choice" && (/^[1-9]$/.test(key) || key === " ");
+      const choiceKey =
+        phase === "choice" && (/^[1-9]$/.test(key) || key === " ");
       if (
         /^[a-z!?.,-]$/.test(key) ||
         choiceKey ||
-        ["Backspace", "Enter", "Escape", "ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"].includes(key)
+        [
+          "Backspace",
+          "Enter",
+          "Escape",
+          "ArrowLeft",
+          "ArrowRight",
+          "ArrowUp",
+          "ArrowDown",
+        ].includes(key)
       ) {
-        if ((key === "Enter" || key === " ") && target.closest("button")) return;
+        if ((key === "Enter" || key === " ") && target.closest("button"))
+          return;
         event.preventDefault();
         onKey(key);
       }
     };
     window.addEventListener("keydown", handler);
     return () => window.removeEventListener("keydown", handler);
-  }, [onKey, phase, useHint]);
+  }, [onKey, phase, handleHint]);
 
   useEffect(() => {
     if (phase !== "sent") return;
@@ -425,7 +502,13 @@ function ExchangeTurn({
                 showTranslation={translations}
                 withChips={false}
               />
-              <SentBubble text={item.reply} sentAt="" stamp={["よく", "できた"]} xp={0} praise="" />
+              <SentBubble
+                text={item.reply}
+                sentAt=""
+                stamp={["よく", "できた"]}
+                xp={0}
+                praise=""
+              />
               {item.react ? (
                 <CharacterMessage
                   avatar={avatar}
@@ -439,67 +522,118 @@ function ExchangeTurn({
               ) : null}
             </Fragment>
           ))}
-      {exchange.character.segments.some((part) => part.text) ? (
-        <CharacterMessage
-          avatar={avatar}
-          name={partner.name}
-          lines={[exchange.character.segments]}
-          romaji={exchange.character.romaji}
-          translation={localizeDisplay(exchange.character.translation)}
-          showTranslation={translations}
-        />
-      ) : null}
-      <TaskBubble avatar={hana.avatar ?? ""} goal={localizeDisplay(exchange.guidance)} glossary={[]} xp={earned} done={phase === "sent"} />
-      {phase === "sent" ? (
-        <SentBubble text={exchange.reply.text} sentAt="" stamp={["よく", "できた"]} xp={earned} praise={localizeDisplay(exchange.reply.translation)} />
-      ) : (
-        <DraftBubble
-          error={!!error || choiceWrong !== null}
-          errorTip={
-            error
-              ? `Press ${(expectedKey ?? "").toUpperCase()} – not ${error.toUpperCase()}.`
-              : wrong?.why
-          }
-          onRetry={error ? () => setError(null) : wrong ? () => setChoiceWrong(null) : undefined}
-        >
-          <span lang="ja" className={phase === "choice" ? "underline decoration-text-primary underline-offset-[6px]" : undefined}>
-            {typedKana}
-          </span>
-          {phase === "typing" ? (
-            <>
-              <span aria-hidden className="mx-px inline-block h-5 w-0.5 translate-y-[3px] animate-pulse bg-action-accent" />
-              {syllables.slice(syl).map((item, itemIndex) => (
-                <span key={itemIndex} lang="ja" className={cn("text-slate-400", itemIndex === 0 && !error && "underline decoration-action-accent decoration-2 underline-offset-[6px]")}>
-                  {item.kana}
-                </span>
-              ))}
-            </>
+          {exchange.character.segments.some((part) => part.text) ? (
+            <CharacterMessage
+              avatar={avatar}
+              name={partner.name}
+              lines={[exchange.character.segments]}
+              romaji={exchange.character.romaji}
+              translation={localizeDisplay(exchange.character.translation)}
+              showTranslation={translations}
+            />
           ) : null}
-        </DraftBubble>
-      )}
-      {phase !== "sent" && hints > 0 && current ? (
-        <HintMessage avatar={hana.avatar ?? ""} index={hints} max={3} cost={2}>
-          The next sound is <span lang="ja">{current.kana}</span> — press {spells[0]}.
-        </HintMessage>
-      ) : null}
-      {phase === "sent" && exchange.react && !showReact ? <TypingMessage avatar={avatar} name={partner.name} /> : null}
-      {phase === "sent" && showReact && exchange.react ? (
-        <CharacterMessage
-          avatar={avatar}
-          name={partner.name}
-          lines={[[{ text: exchange.react.text }]]}
-          romaji={exchange.react.romaji ?? ""}
-          translation={localizeDisplay(exchange.react.translation ?? "")}
-          showTranslation={translations}
-          withChips={false}
-        />
-      ) : null}
-
+          <TaskBubble
+            avatar={hana.avatar ?? ""}
+            goal={localizeDisplay(exchange.guidance)}
+            glossary={[]}
+            xp={earned}
+            done={phase === "sent"}
+          />
+          {phase === "sent" ? (
+            <SentBubble
+              text={exchange.reply.text}
+              sentAt=""
+              stamp={["よく", "できた"]}
+              xp={earned}
+              praise={localizeDisplay(exchange.reply.translation)}
+            />
+          ) : (
+            <DraftBubble
+              error={!!error || choiceWrong !== null}
+              errorTip={
+                error
+                  ? `Press ${(expectedKey ?? "").toUpperCase()} – not ${error.toUpperCase()}.`
+                  : wrong?.why
+              }
+              onRetry={
+                error
+                  ? () => setError(null)
+                  : wrong
+                    ? () => setChoiceWrong(null)
+                    : undefined
+              }
+            >
+              <span
+                lang="ja"
+                className={
+                  phase === "choice"
+                    ? "underline decoration-text-primary underline-offset-[6px]"
+                    : undefined
+                }
+              >
+                {typedKana}
+              </span>
+              {phase === "typing" ? (
+                <>
+                  <span
+                    aria-hidden
+                    className="mx-px inline-block h-5 w-0.5 translate-y-[3px] animate-pulse bg-action-accent"
+                  />
+                  {syllables.slice(syl).map((item, itemIndex) => (
+                    <span
+                      key={itemIndex}
+                      lang="ja"
+                      className={cn(
+                        "text-slate-400",
+                        itemIndex === 0 &&
+                          !error &&
+                          "underline decoration-action-accent decoration-2 underline-offset-[6px]",
+                      )}
+                    >
+                      {item.kana}
+                    </span>
+                  ))}
+                </>
+              ) : null}
+            </DraftBubble>
+          )}
+          {phase !== "sent" && hints > 0 && current ? (
+            <HintMessage
+              avatar={hana.avatar ?? ""}
+              index={hints}
+              max={3}
+              cost={2}
+            >
+              The next sound is <span lang="ja">{current.kana}</span> — press{" "}
+              {spells[0]}.
+            </HintMessage>
+          ) : null}
+          {phase === "sent" && exchange.react && !showReact ? (
+            <TypingMessage avatar={avatar} name={partner.name} />
+          ) : null}
+          {phase === "sent" && showReact && exchange.react ? (
+            <CharacterMessage
+              avatar={avatar}
+              name={partner.name}
+              lines={[[{ text: exchange.react.text }]]}
+              romaji={exchange.react.romaji ?? ""}
+              translation={localizeDisplay(exchange.react.translation ?? "")}
+              showTranslation={translations}
+              withChips={false}
+            />
+          ) : null}
         </div>
       </div>
       <footer className="border-t border-slate-200 bg-white px-3 pt-2.5 pb-[max(0.5rem,env(safe-area-inset-bottom))] md:px-8 md:pt-[17px] md:pb-4">
         <div className="mx-auto flex w-full max-w-[760px] flex-col gap-3">
-          <TaskCard className="hidden md:flex" goal={localizeDisplay(exchange.guidance)} glossary={[]} xp={earned} hintCost={2} done={phase === "sent"} />
+          <TaskCard
+            className="hidden md:flex"
+            goal={localizeDisplay(exchange.guidance)}
+            glossary={[]}
+            xp={earned}
+            hintCost={2}
+            done={phase === "sent"}
+          />
           {phase === "sent" && (showReact || !exchange.react) ? (
             <div className="flex justify-end">
               <button
@@ -526,14 +660,31 @@ function ExchangeTurn({
                 >
                   {syllables.map((item, itemIndex) => (
                     <Fragment key={itemIndex}>
-                      {itemIndex > 0 ? <span className="text-slate-400">·</span> : null}
-                      <span className={itemIndex < syl ? "font-bold text-text-primary" : itemIndex === syl ? "text-action-accent" : "text-slate-400"}>
-                        {itemIndex === syl ? `${buf}${item.romaji.slice(buf.length)}` : item.romaji}
+                      {itemIndex > 0 ? (
+                        <span className="text-slate-400">·</span>
+                      ) : null}
+                      <span
+                        className={
+                          itemIndex < syl
+                            ? "font-bold text-text-primary"
+                            : itemIndex === syl
+                              ? "text-action-accent"
+                              : "text-slate-400"
+                        }
+                      >
+                        {itemIndex === syl
+                          ? `${buf}${item.romaji.slice(buf.length)}`
+                          : item.romaji}
                       </span>
                     </Fragment>
                   ))}
                 </RomajiBar>
-                <HintButton used={hints} max={3} onClick={useHint} className="hidden md:flex" />
+                <HintButton
+                  used={hints}
+                  max={3}
+                  onClick={handleHint}
+                  className="hidden md:flex"
+                />
                 <ActionButton
                   label="Send"
                   enabled={phase === "choice" && choiceWrong === null}
@@ -547,7 +698,9 @@ function ExchangeTurn({
                   options={options}
                   focused={choiceFocus}
                   wrong={choiceWrong}
-                  onFocusOption={(option) => choiceWrong === null && setChoiceFocus(option)}
+                  onFocusOption={(option) =>
+                    choiceWrong === null && setChoiceFocus(option)
+                  }
                   onChoose={choose}
                 />
               ) : null}
@@ -576,7 +729,8 @@ function ExchangeTurn({
                 guidance={
                   expectedKey ? (
                     <>
-                      Press <KeyCap>{expectedKey.toUpperCase()}</KeyCap> on your keyboard or tap above
+                      Press <KeyCap>{expectedKey.toUpperCase()}</KeyCap> on your
+                      keyboard or tap above
                     </>
                   ) : undefined
                 }

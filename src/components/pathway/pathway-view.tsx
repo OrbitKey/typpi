@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 // import { Compass } from "lucide-react"; // Travel notify — no Travel section in current course
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { startTransition, useEffect, useState } from "react";
 
 import { AppRail } from "@/components/app/app-rail";
 import { useLocale } from "@/components/i18n/locale-provider";
@@ -44,7 +44,7 @@ import { cn } from "@/lib/utils";
 export function PathwayView() {
   const [accountPlan, setAccountPlan] = useState<PlanId | null>(null);
   const [firstName, setFirstName] = useState("");
-  const [partOfDay] = useState<PartOfDay>(() => partOfDayFor(new Date()));
+  const [partOfDay, setPartOfDay] = useState<PartOfDay>("pathAfternoon");
   // Travel notify — kept for when Travel returns
   // const [travelNotify, setTravelNotify] = useState(false);
   // const [notifyError, setNotifyError] = useState("");
@@ -87,7 +87,9 @@ export function PathwayView() {
   // };
 
   useEffect(() => {
-    // setPartOfDay(partOfDayFor(new Date()));
+    startTransition(() => {
+      setPartOfDay(partOfDayFor(new Date()));
+    });
     let cancelled = false;
     syncBillingPlan()
       .catch(() => null)
